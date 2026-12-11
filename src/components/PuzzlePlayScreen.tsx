@@ -369,7 +369,7 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
       {noHintsNotice && !isOnline && (
         <div className="rounded-2xl bg-amber-50 border border-amber-200 px-4 py-2.5 text-sm font-semibold text-amber-900 flex items-center gap-2 shadow-xs">
           <WifiOff className="w-4 h-4 shrink-0 text-amber-600" />
-          <span>No hints left right now. Connect to the internet to watch a short rewarded ad for +2 hints!</span>
+          <span>No hints left right now. Connect to the internet to watch a short ad for 1 hint!</span>
         </div>
       )}
 
@@ -417,7 +417,7 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
               <div className="w-8 h-8 rounded-xl bg-amber-200/80 flex items-center justify-center shrink-0">
                 <Star className="w-4 h-4 fill-amber-500 text-amber-600" />
               </div>
-              <span>Need help? Watch a short ad to unlock +2 free hints!</span>
+              <span>Need help? Watch a short ad to unlock 1 free hint!</span>
             </div>
             <button
               type="button"
@@ -425,7 +425,7 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
               className="btn-tactile min-h-[40px] px-4 rounded-xl bg-yellow-300 text-slate-950 font-bold text-xs inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 hover:bg-yellow-200 shadow-xs"
             >
               <Gift className="w-4 h-4" />
-              <span>Watch Ad (+2 Hints)</span>
+              <span>Watch Ad (1 Hint)</span>
             </button>
           </div>
         )}
@@ -458,9 +458,9 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
 
       <RewardedAdModal
         open={showHintsAdModal}
-        rewardTitle="+2 Free Hints"
+        rewardTitle="1 Free Hint"
         onComplete={() => {
-          onAddHints(2);
+          onAddHints(1);
           setNoHintsNotice(false);
           setShowHintsAdModal(false);
         }}

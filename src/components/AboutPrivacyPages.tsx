@@ -96,7 +96,7 @@ export const PrivacyPolicyPage: React.FC<PageProps> = ({ onBack }) => (
         </div>
         <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/70">
           <p className="font-bold text-slate-900 mb-0.5">Kid-Safe Advertising</p>
-          <p className="text-sm text-slate-600">When offline, no ads are ever shown. When online, only a single family-safe footer banner and optional short rewarded hint previews appear—never full-screen interstitials, autoplay videos, or external tracking links.</p>
+          <p className="text-sm text-slate-600">When offline, no ads are ever shown. When online, only child-safe AdMob banner ads and optional short rewarded hint ads appear—never full-screen interstitials, never App Open ads, and never interrupting play.</p>
         </div>
       </div>
     </div>
