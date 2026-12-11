@@ -62,7 +62,7 @@ import { PuzzlePlayScreen } from './components/PuzzlePlayScreen';
 import { SettingsScreen } from './components/SettingsScreen';
 import { ParentsArea } from './components/ParentsArea';
 import { AboutPage, PrivacyPolicyPage } from './components/AboutPrivacyPages';
-import { FamilyBannerAd } from './components/FamilyBannerAd';
+import { FamilyBannerAd, AppOpenAd } from './components/FamilyBannerAd';
 import { OfflineNoticeCard } from './components/OfflineNoticeCard';
 import { PWAInstallButton } from './components/PWAInstallButton';
 import { ProfileSetupModal } from './components/ProfileSetupModal';
@@ -1108,6 +1108,7 @@ export default function App() {
           })}
         </div>
       </nav>
+      <AppOpenAd isOnline={isOnline} />
     </div>
   );
 }

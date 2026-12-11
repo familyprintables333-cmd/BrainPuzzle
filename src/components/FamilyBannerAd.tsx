@@ -12,6 +12,8 @@ export const ADMOB_CONFIG = {
   bannerSlot: '6010066965',
   rewardedUnitId: 'ca-app-pub-2332538779918147/4696985291',
   rewardedSlot: '4696985291',
+  appOpenUnitId: 'ca-app-pub-2332538779918147/4236327001',
+  appOpenSlot: '4236327001',
 } as const;
 
 declare global {
@@ -23,6 +25,146 @@ declare global {
 interface FamilyBannerAdProps {
   isOnline: boolean;
 }
+
+/**
+ * Real AdMob App Open Ad
+ * Unit ID: ca-app-pub-2332538779918147/4236327001
+ * - Shown when app is opened or brought back to the foreground (online only)
+ * - Never blocks the app from loading (auto-dismisses or can be closed instantly with zero delay)
+ * - Child-safe COPPA treatment applied
+ */
+export const AppOpenAd: React.FC<{ isOnline: boolean }> = ({ isOnline }) => {
+  const [open, setOpen] = useState(false);
+  const adRef = useRef<HTMLModElement | null>(null);
+  const [adState, setAdState] = useState<'loading' | 'ready' | 'failed'>('loading');
+  const hasTriggeredRef = useRef(false);
+
+  useEffect(() => {
+    if (!isOnline) return;
+
+    const triggerOpenAd = () => {
+      // Show at most once per session start / foreground return unless reset
+      if (hasTriggeredRef.current) return;
+      hasTriggeredRef.current = true;
+      setOpen(true);
+      setAdState('loading');
+    };
+
+    // Trigger on initial online mount after 1 second delay so app loads instantly
+    const initialTimer = window.setTimeout(triggerOpenAd, 1200);
+
+    // Trigger on window foreground return
+    const handleVisibility = () => {
+      if (document.visibilityState === 'visible' && isOnline) {
+        // Allow re-triggering if returning to app after long pause (e.g. 5 mins)
+        hasTriggeredRef.current = false;
+        triggerOpenAd();
+      }
+    };
+
+    document.addEventListener('visibilitychange', handleVisibility);
+
+    return () => {
+      window.clearTimeout(initialTimer);
+      document.removeEventListener('visibilitychange', handleVisibility);
+    };
+  }, [isOnline]);
+
+  useEffect(() => {
+    if (!open) return;
+
+    try {
+      if (typeof window !== 'undefined' && adRef.current) {
+        window.adsbygoogle = window.adsbygoogle || [];
+        window.adsbygoogle.push({});
+      }
+    } catch {
+      setAdState('failed');
+    }
+
+    const target = adRef.current;
+    if (!target) return;
+
+    const observer = new MutationObserver(() => {
+      const status = target.getAttribute('data-ad-status');
+      if (status === 'unfilled') {
+        setAdState('failed');
+      } else if (target.querySelector('iframe')) {
+        setAdState('ready');
+      }
+    });
+
+    observer.observe(target, { attributes: true, childList: true });
+
+    // Non-blocking safety timeout: if ad network does not fill within 3.5 seconds, close automatically
+    const timeout = window.setTimeout(() => {
+      if (!target.querySelector('iframe')) {
+        setAdState('failed');
+        setOpen(false);
+      }
+    }, 3500);
+
+    return () => {
+      observer.disconnect();
+      window.clearTimeout(timeout);
+    };
+  }, [open]);
+
+  if (!open) return null;
+
+  return (
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4 overflow-y-auto animate-in fade-in duration-200">
+      <div className="w-full max-w-sm rounded-3xl bg-white p-5 sm:p-6 shadow-[0_24px_64px_-12px_rgba(15,23,42,0.25)] border border-sky-200/90 ring-8 ring-sky-100/60 my-auto text-center space-y-4">
+        <div className="flex items-center justify-between pb-2 border-b border-slate-100">
+          <div>
+            <span className="text-[10px] font-bold text-slate-500 uppercase tracking-wider block text-left">
+              Advertisement
+            </span>
+            <span className="font-display font-bold text-sm text-slate-900">
+              Brain Puzzle App Open Ad
+            </span>
+          </div>
+          <button
+            type="button"
+            onClick={() => setOpen(false)}
+            aria-label="Close ad"
+            className="btn-tactile min-h-[36px] min-w-[36px] flex items-center justify-center rounded-full bg-slate-100 text-slate-500 hover:text-slate-800 hover:bg-slate-200 transition-colors"
+          >
+            <X className="w-4 h-4" />
+          </button>
+        </div>
+
+        <div className="min-h-[200px] rounded-2xl bg-slate-50 border border-slate-200 p-2 flex items-center justify-center overflow-hidden">
+          <ins
+            ref={adRef}
+            className="adsbygoogle"
+            style={{ display: 'block', width: '100%', minHeight: '180px' }}
+            data-ad-client={ADMOB_CONFIG.adSenseClientId}
+            data-ad-slot={ADMOB_CONFIG.appOpenSlot}
+            data-ad-format="rectangle"
+            data-full-width-responsive="true"
+            data-tag-for-child-directed-treatment="1"
+            data-tag-for-under-age-of-consent="1"
+          />
+          {adState === 'loading' && (
+            <div className="text-center py-8 space-y-2">
+              <div className="w-8 h-8 rounded-full border-2 border-sky-400 border-t-transparent animate-spin mx-auto" />
+              <p className="text-xs font-semibold text-slate-500">Loading App Open ad...</p>
+            </div>
+          )}
+        </div>
+
+        <button
+          type="button"
+          onClick={() => setOpen(false)}
+          className="btn-tactile w-full min-h-[44px] rounded-2xl bg-gradient-to-r from-sky-400 to-sky-500 hover:from-sky-500 hover:to-sky-600 text-slate-950 font-bold text-sm shadow-xs"
+        >
+          Continue to App
+        </button>
+      </div>
+    </div>
+  );
+};
 
 /**
  * Real AdMob Footer Banner Ad
