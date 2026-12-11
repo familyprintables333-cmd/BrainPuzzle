@@ -1,0 +1,8 @@
+{
+  "name": "Remix Brain Puzzle",
+  "description": "Play. Think. Grow. A cheerful, kid-friendly brain puzzles and riddles app for children ages 4 to 10.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

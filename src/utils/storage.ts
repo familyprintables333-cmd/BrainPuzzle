@@ -1,0 +1,178 @@
+import { AppProgressState, DifficultyLevel, PuzzleCategory } from '../types/puzzle';
+
+const STORAGE_KEY = 'brain_puzzle_progress_v3';
+const LEGACY_STORAGE_KEY = 'brain_puzzle_progress_v2';
+
+export const PUZZLES_PER_CATEGORY_LEVEL = 10;
+export const TOTAL_PER_LEVEL = 90; // 9 categories × 10 puzzles per level
+export const TOTAL_PUZZLES_ALL = 270; // 90 × 3 levels
+
+const CATEGORY_SLUGS: Record<PuzzleCategory, string> = {
+  Jigsaw: 'jigsaw',
+  Memory: 'memory',
+  'Spot the Difference': 'spot',
+  Mazes: 'maze',
+  Riddles: 'riddles',
+  'Odd One Out': 'odd',
+  'Shadow Match': 'shadow',
+  Stories: 'story',
+  Recognize: 'recognize',
+};
+
+const DEFAULT_STATE: AppProgressState = {
+  profile: null,
+  entries: {},
+  favourites: [],
+  earnedRanks: [],
+  dailyCompletedDates: [],
+  hintTokens: 5,
+  settings: {
+    soundEnabled: true,
+    voiceEnabled: true,
+  },
+};
+
+export function loadProgress(): AppProgressState {
+  if (typeof window === 'undefined') return DEFAULT_STATE;
+  try {
+    const raw = window.localStorage.getItem(STORAGE_KEY);
+    if (!raw) {
+      const legacyRaw = window.localStorage.getItem(LEGACY_STORAGE_KEY);
+      if (legacyRaw) {
+        const legacy = JSON.parse(legacyRaw) as Partial<AppProgressState>;
+        return {
+          ...DEFAULT_STATE,
+          profile: legacy.profile ?? null,
+          settings: {
+            soundEnabled: legacy.settings?.soundEnabled ?? true,
+            voiceEnabled: legacy.settings?.voiceEnabled ?? true,
+          },
+        };
+      }
+      return DEFAULT_STATE;
+    }
+
+    const parsed = JSON.parse(raw) as Partial<AppProgressState>;
+    return {
+      profile: parsed.profile ?? null,
+      entries: parsed.entries ?? {},
+      favourites: Array.isArray(parsed.favourites) ? parsed.favourites : [],
+      earnedRanks: Array.isArray(parsed.earnedRanks) ? parsed.earnedRanks : [],
+      dailyCompletedDates: Array.isArray(parsed.dailyCompletedDates)
+        ? parsed.dailyCompletedDates
+        : [],
+      hintTokens: typeof parsed.hintTokens === 'number' ? parsed.hintTokens : 5,
+      settings: {
+        soundEnabled: parsed.settings?.soundEnabled ?? true,
+        voiceEnabled: parsed.settings?.voiceEnabled ?? true,
+      },
+    };
+  } catch {
+    return DEFAULT_STATE;
+  }
+}
+
+export function saveProgress(state: AppProgressState): void {
+  if (typeof window === 'undefined') return;
+  try {
+    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  } catch {
+    // Storage quota full or disabled
+  }
+}
+
+export function resetProgress(keepProfile = false): AppProgressState {
+  const current = loadProgress();
+  const fresh: AppProgressState = {
+    profile: keepProfile ? current.profile : null,
+    entries: {},
+    favourites: [],
+    earnedRanks: [],
+    dailyCompletedDates: [],
+    hintTokens: 5,
+    settings: {
+      soundEnabled: true,
+      voiceEnabled: true,
+    },
+  };
+  saveProgress(fresh);
+  return fresh;
+}
+
+export function getTodayKey(): string {
+  const d = new Date();
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${y}-${m}-${day}`;
+}
+
+export function getSuggestedLevelForAge(age: number): DifficultyLevel {
+  if (age <= 5) return 'basic';
+  if (age <= 7) return 'intermediate';
+  return 'difficult';
+}
+
+export function getTotalStars(state: AppProgressState): number {
+  return Object.values(state.entries).reduce(
+    (sum, entry) => sum + (entry.bestStars ?? 0),
+    0
+  );
+}
+
+export function getPuzzleStars(state: AppProgressState, puzzleId: string): number {
+  return state.entries[puzzleId]?.bestStars ?? 0;
+}
+
+export function getCompletedCountForLevel(
+  state: AppProgressState,
+  level: DifficultyLevel
+): number {
+  return Object.values(state.entries).filter(
+    (entry) => entry.level === level && (entry.bestStars ?? 0) > 0
+  ).length;
+}
+
+export function getCategoryLevelCompletedCount(
+  state: AppProgressState,
+  category: PuzzleCategory,
+  level: DifficultyLevel
+): number {
+  const slug = CATEGORY_SLUGS[category];
+  return Object.values(state.entries).filter(
+    (entry) =>
+      entry.level === level &&
+      (entry.bestStars ?? 0) > 0 &&
+      entry.puzzleId.startsWith(`${slug}-${level}-`)
+  ).length;
+}
+
+export function isCategoryLevelComplete(
+  state: AppProgressState,
+  category: PuzzleCategory,
+  level: DifficultyLevel
+): boolean {
+  return getCategoryLevelCompletedCount(state, category, level) >= PUZZLES_PER_CATEGORY_LEVEL;
+}
+
+export function isCategoryLevelUnlocked(
+  state: AppProgressState,
+  category: PuzzleCategory,
+  level: DifficultyLevel
+): boolean {
+  if (level === 'basic') return true;
+  if (level === 'intermediate') return isCategoryLevelComplete(state, category, 'basic');
+  return isCategoryLevelComplete(state, category, 'intermediate');
+}
+
+export function getCategoryUnlockHint(level: DifficultyLevel): string {
+  if (level === 'intermediate') return 'Complete Basic to unlock';
+  if (level === 'difficult') return 'Complete Intermediate to unlock';
+  return 'Open and ready to play';
+}
+
+export function getLevelAgeLabel(level: DifficultyLevel): string {
+  if (level === 'basic') return 'Ages 4 to 5';
+  if (level === 'intermediate') return 'Ages 6 to 7';
+  return 'Ages 8 to 10';
+}

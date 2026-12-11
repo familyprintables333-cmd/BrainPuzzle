@@ -1,0 +1,104 @@
+import React from 'react';
+import { ArrowLeft, ShieldCheck, Sparkles } from 'lucide-react';
+import { MASCOT_IMAGE } from '../data/puzzlesCatalog';
+
+interface PageProps {
+  onBack: () => void;
+}
+
+export const AboutPage: React.FC<PageProps> = ({ onBack }) => (
+  <div className="space-y-6 pb-8">
+    <div className="flex items-center gap-3">
+      <button
+        type="button"
+        onClick={onBack}
+        className="btn-tactile min-h-[44px] px-4 rounded-2xl bg-white border border-slate-200 text-slate-800 font-bold text-sm flex items-center gap-1.5 hover:bg-sky-50 hover:border-sky-300 shadow-xs"
+      >
+        <ArrowLeft className="w-4 h-4 text-sky-600" />
+        <span>Back</span>
+      </button>
+      <h1 className="font-display font-bold text-2xl sm:text-3xl text-slate-900">About Brain Puzzle</h1>
+    </div>
+
+    <div className="card-depth rounded-3xl bg-white border border-slate-200/80 p-6 sm:p-8 space-y-5 shadow-sm">
+      <div className="flex items-center gap-4 pb-4 border-b border-slate-100">
+        <img
+          src={MASCOT_IMAGE}
+          alt="Brain Puzzle mascot"
+          referrerPolicy="no-referrer"
+          className="w-16 h-16 rounded-2xl object-cover ring-2 ring-sky-200 shadow-xs"
+        />
+        <div>
+          <h2 className="font-display font-bold text-xl sm:text-2xl text-slate-900">Brain Puzzle</h2>
+          <p className="text-sm font-bold text-sky-600">Play. Think. Grow.</p>
+        </div>
+      </div>
+
+      <p className="text-base text-slate-700 leading-relaxed font-medium">
+        Brain Puzzle is a cheerful, free learning playground designed for children ages 4 to 10, along with parents and teachers.
+      </p>
+
+      <div className="space-y-3 text-sm sm:text-base text-slate-700">
+        <div className="flex items-start gap-3 p-3.5 rounded-2xl bg-amber-50/70 border border-amber-200/60">
+          <Sparkles className="w-5 h-5 text-amber-500 shrink-0 mt-0.5 fill-amber-300" />
+          <span>Nine unique puzzle categories with three sequential levels: Basic (4 to 5), Intermediate (6 to 7), and Difficult (8 to 10) — 270 original 3D puzzles in total.</span>
+        </div>
+        <div className="flex items-start gap-3 p-3.5 rounded-2xl bg-emerald-50/70 border border-emerald-200/60">
+          <Sparkles className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5 fill-emerald-300" />
+          <span>Basic puzzles, Picture Story Builder, and Recognize &amp; Name work offline anytime after your first visit.</span>
+        </div>
+        <div className="flex items-start gap-3 p-3.5 rounded-2xl bg-sky-50/70 border border-sky-200/60">
+          <Sparkles className="w-5 h-5 text-sky-500 shrink-0 mt-0.5 fill-sky-300" />
+          <span>100% free with zero sign-ups, zero paid upgrades, and zero pop-up or interstitial ads.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+);
+
+export const PrivacyPolicyPage: React.FC<PageProps> = ({ onBack }) => (
+  <div className="space-y-6 pb-8">
+    <div className="flex items-center gap-3">
+      <button
+        type="button"
+        onClick={onBack}
+        className="btn-tactile min-h-[44px] px-4 rounded-2xl bg-white border border-slate-200 text-slate-800 font-bold text-sm flex items-center gap-1.5 hover:bg-sky-50 hover:border-sky-300 shadow-xs"
+      >
+        <ArrowLeft className="w-4 h-4 text-sky-600" />
+        <span>Back</span>
+      </button>
+      <h1 className="font-display font-bold text-2xl sm:text-3xl text-slate-900">Kids Privacy Policy</h1>
+    </div>
+
+    <div className="card-depth rounded-3xl bg-white border border-emerald-200/80 p-6 sm:p-8 space-y-5 shadow-sm">
+      <div className="flex items-center gap-3 text-emerald-900 pb-4 border-b border-emerald-100">
+        <div className="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+          <ShieldCheck className="w-7 h-7" />
+        </div>
+        <div>
+          <h2 className="font-display font-bold text-xl sm:text-2xl text-slate-900">Zero Data Collected</h2>
+          <p className="text-xs sm:text-sm font-semibold text-emerald-700">COPPA compliant · Safe for kids and classrooms</p>
+        </div>
+      </div>
+
+      <div className="space-y-3.5 text-sm sm:text-base text-slate-700 leading-relaxed font-medium">
+        <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/70">
+          <p className="font-bold text-slate-900 mb-0.5">No Accounts or Sign-Up</p>
+          <p className="text-sm text-slate-600">Brain Puzzle never asks for email addresses, passwords, phone numbers, real photos, or locations.</p>
+        </div>
+        <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/70">
+          <p className="font-bold text-slate-900 mb-0.5">Saved Only on Your Device</p>
+          <p className="text-sm text-slate-600">Your child&apos;s first name, age, chosen 3D avatar, stars, rank badges, unlocked stickers, favourites, and sound preferences are stored strictly on this device only.</p>
+        </div>
+        <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/70">
+          <p className="font-bold text-slate-900 mb-0.5">Microphone Use (Optional)</p>
+          <p className="text-sm text-slate-600">In the Picture Story Builder, if you choose &ldquo;Tell your story&rdquo; and allow microphone access, your voice stays strictly inside your own browser session to play back to you and is never uploaded or stored on any server.</p>
+        </div>
+        <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/70">
+          <p className="font-bold text-slate-900 mb-0.5">Kid-Safe Advertising</p>
+          <p className="text-sm text-slate-600">When offline, no ads are ever shown. When online, only a single family-safe footer banner and optional short rewarded hint previews appear—never full-screen interstitials, autoplay videos, or external tracking links.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+);
