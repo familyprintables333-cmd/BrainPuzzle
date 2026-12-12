@@ -129,7 +129,7 @@ export function getCompletedCountForLevel(
   level: DifficultyLevel
 ): number {
   return Object.values(state.entries).filter(
-    (entry) => entry.level === level && (entry.bestStars ?? 0) > 0
+    (entry) => entry.level === level
   ).length;
 }
 
@@ -142,7 +142,6 @@ export function getCategoryLevelCompletedCount(
   return Object.values(state.entries).filter(
     (entry) =>
       entry.level === level &&
-      (entry.bestStars ?? 0) > 0 &&
       entry.puzzleId.startsWith(`${slug}-${level}-`)
   ).length;
 }

@@ -9,12 +9,14 @@ import {
 } from '../types/puzzle';
 import { CATEGORY_CARDS, isPuzzleOfflineReady } from '../data/puzzlesCatalog';
 import {
+  getCategoryLevelCompletedCount,
   getCategoryUnlockHint,
   isCategoryLevelUnlocked,
   PUZZLES_PER_CATEGORY_LEVEL,
 } from '../utils/storage';
 import { OfflineNoticeCard } from './OfflineNoticeCard';
 import { PuzzleVictoryModal } from './PuzzleVictoryModal';
+import { LevelCompletionModal } from './LevelCompletionModal';
 import { RewardedAdModal } from './FamilyBannerAd';
 import { JigsawGame } from '../games/JigsawGame';
 import { MemoryGame } from '../games/MemoryGame';
@@ -79,6 +81,7 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
     stars: number;
     sticker: StickerItem | null;
     rank: RankBadgeItem | null;
+    isLevelFinished?: boolean;
   } | null>(null);
   const [showHintsAdModal, setShowHintsAdModal] = useState(false);
   const [noHintsNotice, setNoHintsNotice] = useState(false);
@@ -157,8 +160,26 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
   };
 
   const handleGameComplete = (stars: number) => {
+    const prevCount = getCategoryLevelCompletedCount(progress, puzzle.category, level);
     const { sticker, rank } = onRecordWin(puzzle.id, level, stars);
-    setVictoryData({ stars, sticker, rank });
+
+    const tempProgress = {
+      ...progress,
+      entries: {
+        ...progress.entries,
+        [puzzle.id]: {
+          puzzleId: puzzle.id,
+          bestStars: Math.max(progress.entries[puzzle.id]?.bestStars ?? 0, stars),
+          level,
+          lastPlayedAt: Date.now(),
+          timesPlayed: 1,
+        },
+      },
+    };
+    const newCount = getCategoryLevelCompletedCount(tempProgress, puzzle.category, level);
+    const isLevelFinished = prevCount < PUZZLES_PER_CATEGORY_LEVEL && newCount >= PUZZLES_PER_CATEGORY_LEVEL;
+
+    setVictoryData({ stars, sticker, rank, isLevelFinished });
   };
 
   const renderGame = () => {
@@ -431,7 +452,7 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
         )}
 
       <PuzzleVictoryModal
-        open={victoryData !== null}
+        open={victoryData !== null && !victoryData.isLevelFinished}
         stars={victoryData?.stars ?? 3}
         title="Awesome Job!"
         message={`You finished ${puzzle.title} (${levelDisplayTitle})!`}
@@ -453,6 +474,36 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
         onBack={() => {
           setVictoryData(null);
           onBack();
+        }}
+      />
+
+      <LevelCompletionModal
+        open={victoryData !== null && Boolean(victoryData.isLevelFinished)}
+        level={level}
+        category={puzzle.category}
+        stars={victoryData?.stars ?? 3}
+        unlockedSticker={victoryData?.sticker}
+        unlockedRank={victoryData?.rank}
+        onMoveToNextLevel={() => {
+          const nextLevel = level === 'basic' ? 'intermediate' : 'difficult';
+          const nextFirst = allPuzzles.find(
+            (p) => p.category === puzzle.category && p.level === nextLevel && p.packIndex === 1
+          );
+          if (nextFirst) {
+            setVictoryData(null);
+            onSelectPuzzle(nextFirst);
+          } else {
+            setVictoryData(null);
+            onBack();
+          }
+        }}
+        onBackToCategories={() => {
+          setVictoryData(null);
+          onBack();
+        }}
+        onPlayAgain={() => {
+          setVictoryData(null);
+          setGameKey((k) => k + 1);
         }}
       />
 
