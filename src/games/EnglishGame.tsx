@@ -1,14 +1,14 @@
 import React, { useEffect, useState } from 'react';
 import { CheckCircle2, XCircle } from 'lucide-react';
 import { DifficultyLevel } from '../types/puzzle';
-import { soundFX } from '../utils/sound';
+import { soundFX, stopSpeaking } from '../utils/sound';
 
 interface EnglishGameProps {
   puzzleId: string;
   variantSeed: number;
   level: DifficultyLevel;
   soundEnabled: boolean;
-  voiceEnabled: boolean;
+  voiceEnabled?: boolean;
   onComplete: (stars: number) => void;
   onUseHint: () => boolean;
 }
@@ -65,7 +65,6 @@ export const EnglishGame: React.FC<EnglishGameProps> = ({
   variantSeed,
   level,
   soundEnabled,
-  voiceEnabled,
   onComplete,
 }) => {
   const list = ENGLISH_QUESTIONS_BY_LEVEL[level];
@@ -75,6 +74,13 @@ export const EnglishGame: React.FC<EnglishGameProps> = ({
   const [selectedOpt, setSelectedOpt] = useState<number | null>(null);
   const [isCorrect, setIsCorrect] = useState<boolean | null>(null);
   const [attempts, setAttempts] = useState(0);
+
+  useEffect(() => {
+    stopSpeaking();
+    return () => {
+      stopSpeaking();
+    };
+  }, []);
 
   useEffect(() => {
     setSelectedOpt(null);
@@ -91,10 +97,6 @@ export const EnglishGame: React.FC<EnglishGameProps> = ({
 
     if (correct) {
       soundFX.win(soundEnabled);
-      if (voiceEnabled && 'speechSynthesis' in window) {
-        const utter = new SpeechSynthesisUtterance(question.explanation);
-        window.speechSynthesis.speak(utter);
-      }
       const stars = attempts === 0 ? 3 : attempts === 1 ? 2 : 1;
       onComplete(stars);
     } else {

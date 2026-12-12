@@ -345,6 +345,20 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = ({
           <ChevronRight className="w-5 h-5 text-slate-400 shrink-0" />
         </button>
       </section>
+
+      <div className="pt-2 pb-2 text-center space-y-0.5">
+        <img
+          src="/assets/aistudio/zeenix-logo-circular-profile_8105af0f.png"
+          alt="Zeenix Technologies"
+          className="w-11 h-11 rounded-full object-cover mx-auto mb-2 shadow-xs ring-1 ring-slate-200/70 select-none"
+        />
+        <p className="text-xs text-slate-400 font-medium">
+          © 2026 Zeenix Technologies — Innovating Beyond Limits.
+        </p>
+        <p className="text-[11px] text-slate-400/90 font-normal">
+          Worldwide: United States of America, United Kingdom, Canada, Australia, Brazil, Turkey.
+        </p>
+      </div>
     </div>
   );
 };
