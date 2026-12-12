@@ -51,12 +51,18 @@ export const PuzzleCard: React.FC<PuzzleCardProps> = ({
         }`}
       >
         {/* 3D Image Artwork Frame */}
-        <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden flex items-center justify-center border border-slate-100 shadow-inner bg-slate-50">
+        <div
+          className={`relative w-full aspect-[4/3] rounded-2xl overflow-hidden flex items-center justify-center border border-slate-100 shadow-inner ${
+            puzzle.category === 'Colouring Fun' ? 'bg-white p-2.5' : 'bg-slate-50'
+          }`}
+        >
           <img
             src={puzzle.coverImage}
             alt={puzzle.title}
             referrerPolicy="no-referrer"
-            className={`w-full h-full object-cover transition-transform duration-300 ${
+            className={`w-full h-full transition-transform duration-300 ${
+              puzzle.category === 'Colouring Fun' ? 'object-contain' : 'object-cover'
+            } ${
               isLocked
                 ? 'grayscale-[50%] brightness-75'
                 : 'group-hover:scale-[1.04]'

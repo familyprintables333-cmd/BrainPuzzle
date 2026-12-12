@@ -860,12 +860,18 @@ export default function App() {
                       className="card-depth rounded-3xl bg-gradient-to-br from-amber-50/90 via-white to-sky-50/90 border border-amber-200/90 p-5 sm:p-6 shadow-[0_12px_32px_-6px_rgba(245,158,11,0.15)] relative overflow-hidden"
                     >
                       <div className="flex flex-col sm:flex-row items-center gap-5">
-                        <div className="relative w-full sm:w-48 aspect-[4/3] rounded-2xl overflow-hidden ring-4 ring-white shadow-md shrink-0 bg-slate-100">
+                        <div
+                          className={`relative w-full sm:w-48 aspect-[4/3] rounded-2xl overflow-hidden ring-4 ring-white shadow-md shrink-0 ${
+                            dailyPuzzle.category === 'Colouring Fun' ? 'bg-white p-2' : 'bg-slate-100'
+                          }`}
+                        >
                           <img
                             src={dailyPuzzle.coverImage}
                             alt={dailyPuzzle.title}
                             referrerPolicy="no-referrer"
-                            className="w-full h-full object-cover"
+                            className={`w-full h-full ${
+                              dailyPuzzle.category === 'Colouring Fun' ? 'object-contain' : 'object-cover'
+                            }`}
                           />
                         </div>
 

@@ -1,5 +1,425 @@
 [
   {
+    "id": "maths-difficult-1",
+    "packIndex": 1,
+    "level": "difficult",
+    "title": "Addition within 100",
+    "subtitle": "What is 45 + 23 = ?",
+    "category": "Maths Fun",
+    "themeColor": "sky",
+    "coverIllustration": "sailboat",
+    "coverImage": "/src/assets/images/3d_scenes/scene2_palm_sailboat.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 20
+  },
+  {
+    "id": "maths-difficult-2",
+    "packIndex": 2,
+    "level": "difficult",
+    "title": "Subtraction within 100",
+    "subtitle": "What is 78 - 34 = ?",
+    "category": "Maths Fun",
+    "themeColor": "green",
+    "coverIllustration": "mushroom",
+    "coverImage": "/src/assets/images/3d_scenes/scene2_hedgehog_book.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 21
+  },
+  {
+    "id": "maths-difficult-3",
+    "packIndex": 3,
+    "level": "difficult",
+    "title": "Times Table 2",
+    "subtitle": "2 × 4 = ?",
+    "category": "Maths Fun",
+    "themeColor": "green",
+    "coverIllustration": "bird",
+    "coverImage": "/src/assets/images/3d_scenes/scene2_koala_branch.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 22
+  },
+  {
+    "id": "maths-difficult-4",
+    "packIndex": 4,
+    "level": "difficult",
+    "title": "Times Table 5",
+    "subtitle": "5 × 6 = ?",
+    "category": "Maths Fun",
+    "themeColor": "coral",
+    "coverIllustration": "airplane",
+    "coverImage": "/src/assets/images/3d_scenes/scene2_biplane_clouds.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 23
+  },
+  {
+    "id": "maths-difficult-5",
+    "packIndex": 5,
+    "level": "difficult",
+    "title": "Missing Number Sequence",
+    "subtitle": "12, 16, 20, _",
+    "category": "Maths Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "cherry",
+    "coverImage": "/src/assets/images/3d_scenes/scene2_twilight_treehouse.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 24
+  },
+  {
+    "id": "maths-difficult-6",
+    "packIndex": 6,
+    "level": "difficult",
+    "title": "Word Problem: Apples",
+    "subtitle": "10 apples, give 3 away. How many left?",
+    "category": "Maths Fun",
+    "themeColor": "green",
+    "coverIllustration": "apple",
+    "coverImage": "/src/assets/images/3d_scenes/scene_meadow_basket.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 25
+  },
+  {
+    "id": "maths-difficult-7",
+    "packIndex": 7,
+    "level": "difficult",
+    "title": "Word Problem: Cookies",
+    "subtitle": "4 kids have 2 cookies each. Total?",
+    "category": "Maths Fun",
+    "themeColor": "sky",
+    "coverIllustration": "umbrella",
+    "coverImage": "/src/assets/images/3d_scenes/scene_rainy_umbrellas.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 26
+  },
+  {
+    "id": "maths-difficult-8",
+    "packIndex": 8,
+    "level": "difficult",
+    "title": "Halves with Pictures",
+    "subtitle": "Half of 8 apples = ?",
+    "category": "Maths Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "carrot",
+    "coverImage": "/src/assets/images/3d_scenes/scene_veggie_garden.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 27
+  },
+  {
+    "id": "maths-difficult-9",
+    "packIndex": 9,
+    "level": "difficult",
+    "title": "Quarters with Pictures",
+    "subtitle": "Quarter of 12 stars = ?",
+    "category": "Maths Fun",
+    "themeColor": "green",
+    "coverIllustration": "butterfly",
+    "coverImage": "/src/assets/images/3d_scenes/scene_butterfly_dome.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 28
+  },
+  {
+    "id": "maths-difficult-10",
+    "packIndex": 10,
+    "level": "difficult",
+    "title": "Times Table 10",
+    "subtitle": "10 × 7 = ?",
+    "category": "Maths Fun",
+    "themeColor": "sky",
+    "coverIllustration": "boat",
+    "coverImage": "/src/assets/images/3d_scenes/scene_harbor_tugboat.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 29
+  },
+  {
+    "id": "english-difficult-1",
+    "packIndex": 1,
+    "level": "difficult",
+    "title": "Spelling 5-Letter Word",
+    "subtitle": "Spell P-L-A-N-T",
+    "category": "English Fun",
+    "themeColor": "green",
+    "coverIllustration": "flower",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_21.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 20
+  },
+  {
+    "id": "english-difficult-2",
+    "packIndex": 2,
+    "level": "difficult",
+    "title": "Spelling Tiger",
+    "subtitle": "Choose correct spelling of Tiger",
+    "category": "English Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "lion",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_22.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 21
+  },
+  {
+    "id": "english-difficult-3",
+    "packIndex": 3,
+    "level": "difficult",
+    "title": "Synonyms: Fast",
+    "subtitle": "Which word is a synonym for Fast?",
+    "category": "English Fun",
+    "themeColor": "sky",
+    "coverIllustration": "bus",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_23.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 22
+  },
+  {
+    "id": "english-difficult-4",
+    "packIndex": 4,
+    "level": "difficult",
+    "title": "Sentence: Milk",
+    "subtitle": "The cat drinks...",
+    "category": "English Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "cat",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_24.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 23
+  },
+  {
+    "id": "english-difficult-5",
+    "packIndex": 5,
+    "level": "difficult",
+    "title": "Sentence: Sky",
+    "subtitle": "The bird flies in the...",
+    "category": "English Fun",
+    "themeColor": "sky",
+    "coverIllustration": "bird",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_25.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 24
+  },
+  {
+    "id": "english-difficult-6",
+    "packIndex": 6,
+    "level": "difficult",
+    "title": "Word Meaning: Tiny",
+    "subtitle": "What does Tiny mean?",
+    "category": "English Fun",
+    "themeColor": "green",
+    "coverIllustration": "mouse",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_26.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 25
+  },
+  {
+    "id": "english-difficult-7",
+    "packIndex": 7,
+    "level": "difficult",
+    "title": "Word Meaning: Brave",
+    "subtitle": "What does Brave mean?",
+    "category": "English Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "crown",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_27.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 26
+  },
+  {
+    "id": "english-difficult-8",
+    "packIndex": 8,
+    "level": "difficult",
+    "title": "Alphabetical First",
+    "subtitle": "Which word comes first alphabetically?",
+    "category": "English Fun",
+    "themeColor": "coral",
+    "coverIllustration": "apple",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_28.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 27
+  },
+  {
+    "id": "english-difficult-9",
+    "packIndex": 9,
+    "level": "difficult",
+    "title": "Alphabetical Last",
+    "subtitle": "Which word comes last alphabetically?",
+    "category": "English Fun",
+    "themeColor": "coral",
+    "coverIllustration": "zebra",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_29.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 28
+  },
+  {
+    "id": "english-difficult-10",
+    "packIndex": 10,
+    "level": "difficult",
+    "title": "Compound Words",
+    "subtitle": "Sun + Flower makes...",
+    "category": "English Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "sun",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_30.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 29
+  },
+  {
+    "id": "colouring-difficult-1",
+    "packIndex": 1,
+    "level": "difficult",
+    "title": "Royal Castle",
+    "subtitle": "Colour the grand castle",
+    "category": "Colouring Fun",
+    "themeColor": "coral",
+    "coverIllustration": "castle",
+    "coverImage": "/colouring/colouring-royal-castle.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 20
+  },
+  {
+    "id": "colouring-difficult-2",
+    "packIndex": 2,
+    "level": "difficult",
+    "title": "Choo Choo Train",
+    "subtitle": "Colour the steam locomotive",
+    "category": "Colouring Fun",
+    "themeColor": "sky",
+    "coverIllustration": "train",
+    "coverImage": "/colouring/colouring-choo-choo-train.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 21
+  },
+  {
+    "id": "colouring-difficult-3",
+    "packIndex": 3,
+    "level": "difficult",
+    "title": "Friendly Dinosaur",
+    "subtitle": "Colour the friendly dino",
+    "category": "Colouring Fun",
+    "themeColor": "green",
+    "coverIllustration": "dinosaur",
+    "coverImage": "/colouring/colouring-friendly-dinosaur.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 22
+  },
+  {
+    "id": "colouring-difficult-4",
+    "packIndex": 4,
+    "level": "difficult",
+    "title": "Giant Panda",
+    "subtitle": "Colour the gentle panda",
+    "category": "Colouring Fun",
+    "themeColor": "green",
+    "coverIllustration": "panda",
+    "coverImage": "/colouring/colouring-giant-panda.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 23
+  },
+  {
+    "id": "colouring-difficult-5",
+    "packIndex": 5,
+    "level": "difficult",
+    "title": "Toy Robot",
+    "subtitle": "Colour the clockwork toy robot",
+    "category": "Colouring Fun",
+    "themeColor": "sky",
+    "coverIllustration": "train",
+    "coverImage": "/colouring/colouring-toy-robot.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 24
+  },
+  {
+    "id": "colouring-difficult-6",
+    "packIndex": 6,
+    "level": "difficult",
+    "title": "Gentle Whale",
+    "subtitle": "Colour the ocean whale",
+    "category": "Colouring Fun",
+    "themeColor": "sky",
+    "coverIllustration": "dolphin",
+    "coverImage": "/colouring/colouring-gentle-whale.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 25
+  },
+  {
+    "id": "colouring-difficult-7",
+    "packIndex": 7,
+    "level": "difficult",
+    "title": "Majestic Tiger",
+    "subtitle": "Colour the striped tiger",
+    "category": "Colouring Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "lion",
+    "coverImage": "/colouring/colouring-majestic-tiger.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 26
+  },
+  {
+    "id": "colouring-difficult-8",
+    "packIndex": 8,
+    "level": "difficult",
+    "title": "Tall Giraffe",
+    "subtitle": "Colour the tall savanna giraffe",
+    "category": "Colouring Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "giraffe",
+    "coverImage": "/colouring/colouring-tall-giraffe.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 27
+  },
+  {
+    "id": "colouring-difficult-9",
+    "packIndex": 9,
+    "level": "difficult",
+    "title": "Pirate Galleon",
+    "subtitle": "Colour the pirate ship",
+    "category": "Colouring Fun",
+    "themeColor": "coral",
+    "coverIllustration": "crown",
+    "coverImage": "/colouring/colouring-pirate-galleon.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 28
+  },
+  {
+    "id": "colouring-difficult-10",
+    "packIndex": 10,
+    "level": "difficult",
+    "title": "Magical Unicorn",
+    "subtitle": "Colour the magical unicorn",
+    "category": "Colouring Fun",
+    "themeColor": "coral",
+    "coverIllustration": "crown",
+    "coverImage": "/colouring/colouring-magical-unicorn.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 29
+  },
+  {
     "id": "jigsaw-difficult-1",
     "packIndex": 1,
     "level": "difficult",
@@ -10,7 +430,7 @@
     "coverIllustration": "dinosaur",
     "coverImage": "/src/assets/images/3d_scenes/scene_dino_waterfall.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 20
   },
   {
@@ -24,7 +444,7 @@
     "coverIllustration": "castle",
     "coverImage": "/src/assets/images/3d_scenes/scene_fairytale_castle.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 21
   },
   {
@@ -38,7 +458,7 @@
     "coverIllustration": "star",
     "coverImage": "/src/assets/images/3d_scenes/scene_crystal_cavern.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 22
   },
   {
@@ -52,7 +472,7 @@
     "coverIllustration": "sun",
     "coverImage": "/src/assets/images/3d_scenes/scene_desert_oasis.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 23
   },
   {
@@ -66,7 +486,7 @@
     "coverIllustration": "tree",
     "coverImage": "/src/assets/images/3d_scenes/scene_mountain_waterfall.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 24
   },
   {
@@ -80,7 +500,7 @@
     "coverIllustration": "elephant",
     "coverImage": "/src/assets/images/3d_scenes/scene_watering_hole.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 25
   },
   {
@@ -94,7 +514,7 @@
     "coverIllustration": "penguin",
     "coverImage": "/src/assets/images/3d_scenes/scene2_polar_aurora.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 26
   },
   {
@@ -108,7 +528,7 @@
     "coverIllustration": "butterfly",
     "coverImage": "/src/assets/images/3d_scenes/scene2_lavender_windmill.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 27
   },
   {
@@ -122,7 +542,7 @@
     "coverIllustration": "crown",
     "coverImage": "/src/assets/images/3d_scenes/scene2_crystal_cave.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 28
   },
   {
@@ -136,7 +556,7 @@
     "coverIllustration": "balloon",
     "coverImage": "/src/assets/images/3d_scenes/scene2_park_carousel.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 29
   },
   {
@@ -150,7 +570,7 @@
     "coverIllustration": "elephant",
     "coverImage": "/src/assets/images/3d_covers/cover_memory_21.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 20
   },
   {
@@ -164,7 +584,7 @@
     "coverIllustration": "octopus",
     "coverImage": "/src/assets/images/3d_covers/cover_memory_22.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 21
   },
   {
@@ -178,7 +598,7 @@
     "coverIllustration": "watermelon",
     "coverImage": "/src/assets/images/3d_covers/cover_memory_23.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 22
   },
   {
@@ -192,7 +612,7 @@
     "coverIllustration": "train",
     "coverImage": "/src/assets/images/3d_covers/cover_memory_24.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 23
   },
   {
@@ -206,7 +626,7 @@
     "coverIllustration": "umbrella",
     "coverImage": "/src/assets/images/3d_covers/cover_memory_25.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 24
   },
   {
@@ -220,7 +640,7 @@
     "coverIllustration": "ladybug",
     "coverImage": "/src/assets/images/3d_covers/cover_memory_26.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 25
   },
   {
@@ -234,7 +654,7 @@
     "coverIllustration": "teddy",
     "coverImage": "/src/assets/images/3d_covers/cover_memory_27.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 26
   },
   {
@@ -248,7 +668,7 @@
     "coverIllustration": "cake",
     "coverImage": "/src/assets/images/3d_covers/cover_memory_28.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 27
   },
   {
@@ -262,7 +682,7 @@
     "coverIllustration": "castle",
     "coverImage": "/src/assets/images/3d_covers/cover_memory_29.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 28
   },
   {
@@ -276,7 +696,7 @@
     "coverIllustration": "penguin",
     "coverImage": "/src/assets/images/3d_covers/cover_memory_30.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 29
   },
   {
@@ -290,7 +710,7 @@
     "coverIllustration": "moon",
     "coverImage": "/src/assets/images/3d_scenes/scene_moon_base.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 20
   },
   {
@@ -304,7 +724,7 @@
     "coverIllustration": "cake",
     "coverImage": "/src/assets/images/3d_scenes/scene_bakery_cupcakes.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 21
   },
   {
@@ -318,7 +738,7 @@
     "coverIllustration": "boat",
     "coverImage": "/src/assets/images/3d_scenes/scene2_harbor_tug.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 22
   },
   {
@@ -332,7 +752,7 @@
     "coverIllustration": "cat",
     "coverImage": "/src/assets/images/3d_scenes/scene2_kitten_easel.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 23
   },
   {
@@ -346,7 +766,7 @@
     "coverIllustration": "dinosaur",
     "coverImage": "/src/assets/images/3d_scenes/scene2_dino_valley.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 24
   },
   {
@@ -360,7 +780,7 @@
     "coverIllustration": "duck",
     "coverImage": "/src/assets/images/3d_scenes/scene2_duckling_pond.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 25
   },
   {
@@ -374,7 +794,7 @@
     "coverIllustration": "bee",
     "coverImage": "/src/assets/images/3d_scenes/scene2_bee_sunflower.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 26
   },
   {
@@ -388,7 +808,7 @@
     "coverIllustration": "owl",
     "coverImage": "/src/assets/images/3d_scenes/scene2_owl_moon.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 27
   },
   {
@@ -402,7 +822,7 @@
     "coverIllustration": "dolphin",
     "coverImage": "/src/assets/images/3d_scenes/scene2_dolphin_wave.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 28
   },
   {
@@ -416,7 +836,7 @@
     "coverIllustration": "drum",
     "coverImage": "/src/assets/images/3d_scenes/scene2_circus_tent.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 29
   },
   {
@@ -430,7 +850,7 @@
     "coverIllustration": "dinosaur",
     "coverImage": "/src/assets/images/3d_covers/cover_maze_21.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 20
   },
   {
@@ -444,7 +864,7 @@
     "coverIllustration": "train",
     "coverImage": "/src/assets/images/3d_covers/cover_maze_22.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 21
   },
   {
@@ -458,7 +878,7 @@
     "coverIllustration": "helicopter",
     "coverImage": "/src/assets/images/3d_covers/cover_maze_23.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 22
   },
   {
@@ -472,7 +892,7 @@
     "coverIllustration": "lion",
     "coverImage": "/src/assets/images/3d_covers/cover_maze_24.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 23
   },
   {
@@ -486,7 +906,7 @@
     "coverIllustration": "fire_truck",
     "coverImage": "/src/assets/images/3d_covers/cover_maze_25.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 24
   },
   {
@@ -500,7 +920,7 @@
     "coverIllustration": "zebra",
     "coverImage": "/src/assets/images/3d_covers/cover_maze_26.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 25
   },
   {
@@ -514,7 +934,7 @@
     "coverIllustration": "elephant",
     "coverImage": "/src/assets/images/3d_covers/cover_maze_27.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 26
   },
   {
@@ -528,7 +948,7 @@
     "coverIllustration": "bird",
     "coverImage": "/src/assets/images/3d_covers/cover_maze_28.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 27
   },
   {
@@ -542,7 +962,7 @@
     "coverIllustration": "airplane",
     "coverImage": "/src/assets/images/3d_covers/cover_maze_29.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 28
   },
   {
@@ -556,7 +976,7 @@
     "coverIllustration": "cow",
     "coverImage": "/src/assets/images/3d_covers/cover_maze_30.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 29
   },
   {
@@ -570,7 +990,7 @@
     "coverIllustration": "moon",
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_21.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 20
   },
   {
@@ -584,7 +1004,7 @@
     "coverIllustration": "panda",
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_22.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 21
   },
   {
@@ -598,7 +1018,7 @@
     "coverIllustration": "octopus",
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_23.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 22
   },
   {
@@ -612,7 +1032,7 @@
     "coverIllustration": "castle",
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_24.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 23
   },
   {
@@ -626,7 +1046,7 @@
     "coverIllustration": "guitar",
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_25.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 24
   },
   {
@@ -640,7 +1060,7 @@
     "coverIllustration": "penguin",
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_26.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 25
   },
   {
@@ -654,7 +1074,7 @@
     "coverIllustration": "rainbow",
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_27.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 26
   },
   {
@@ -668,7 +1088,7 @@
     "coverIllustration": "fire_truck",
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_28.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 27
   },
   {
@@ -682,7 +1102,7 @@
     "coverIllustration": "dinosaur",
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_29.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 28
   },
   {
@@ -696,7 +1116,7 @@
     "coverIllustration": "cherry",
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_30.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 29
   },
   {
@@ -710,7 +1130,7 @@
     "coverIllustration": "dolphin",
     "coverImage": "/src/assets/images/3d_covers/cover_odd_21.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 20
   },
   {
@@ -724,7 +1144,7 @@
     "coverIllustration": "octopus",
     "coverImage": "/src/assets/images/3d_covers/cover_odd_22.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 21
   },
   {
@@ -738,7 +1158,7 @@
     "coverIllustration": "sun",
     "coverImage": "/src/assets/images/3d_covers/cover_odd_23.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 22
   },
   {
@@ -752,7 +1172,7 @@
     "coverIllustration": "dinosaur",
     "coverImage": "/src/assets/images/3d_covers/cover_odd_24.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 23
   },
   {
@@ -766,7 +1186,7 @@
     "coverIllustration": "mushroom",
     "coverImage": "/src/assets/images/3d_covers/cover_odd_25.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 24
   },
   {
@@ -780,7 +1200,7 @@
     "coverIllustration": "cherry",
     "coverImage": "/src/assets/images/3d_covers/cover_odd_26.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 25
   },
   {
@@ -794,7 +1214,7 @@
     "coverIllustration": "snowman",
     "coverImage": "/src/assets/images/3d_covers/cover_odd_27.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 26
   },
   {
@@ -808,7 +1228,7 @@
     "coverIllustration": "carrot",
     "coverImage": "/src/assets/images/3d_covers/cover_odd_28.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 27
   },
   {
@@ -822,7 +1242,7 @@
     "coverIllustration": "owl",
     "coverImage": "/src/assets/images/3d_covers/cover_odd_29.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 28
   },
   {
@@ -836,7 +1256,7 @@
     "coverIllustration": "panda",
     "coverImage": "/src/assets/images/3d_covers/cover_odd_30.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 29
   },
   {
@@ -850,7 +1270,7 @@
     "coverIllustration": "teddy",
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_21.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 20
   },
   {
@@ -864,7 +1284,7 @@
     "coverIllustration": "balloon",
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_22.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 21
   },
   {
@@ -878,7 +1298,7 @@
     "coverIllustration": "helicopter",
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_23.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 22
   },
   {
@@ -892,7 +1312,7 @@
     "coverIllustration": "carrot",
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_24.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 23
   },
   {
@@ -906,7 +1326,7 @@
     "coverIllustration": "cherry",
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_25.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 24
   },
   {
@@ -920,7 +1340,7 @@
     "coverIllustration": "cupcake",
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_26.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 25
   },
   {
@@ -934,7 +1354,7 @@
     "coverIllustration": "book",
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_27.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 26
   },
   {
@@ -948,7 +1368,7 @@
     "coverIllustration": "cake",
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_28.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 27
   },
   {
@@ -962,7 +1382,7 @@
     "coverIllustration": "grapes",
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_29.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 28
   },
   {
@@ -976,7 +1396,7 @@
     "coverIllustration": "train",
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_30.jpg",
     "offlineAlways": false,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 29
   },
   {
@@ -990,7 +1410,7 @@
     "coverIllustration": "crown",
     "coverImage": "/src/assets/images/3d_scenes/scene_pirate_cove.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 20
   },
   {
@@ -1004,7 +1424,7 @@
     "coverIllustration": "lion",
     "coverImage": "/src/assets/images/3d_scenes/scene_festival_tent.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 21
   },
   {
@@ -1018,7 +1438,7 @@
     "coverIllustration": "star",
     "coverImage": "/src/assets/images/3d_scenes/scene_milkyway_camp.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 22
   },
   {
@@ -1032,7 +1452,7 @@
     "coverIllustration": "flower",
     "coverImage": "/src/assets/images/3d_scenes/scene_lantern_lake.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 23
   },
   {
@@ -1046,7 +1466,7 @@
     "coverIllustration": "train",
     "coverImage": "/src/assets/images/3d_scenes/scene_robot_workshop.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 24
   },
   {
@@ -1060,7 +1480,7 @@
     "coverIllustration": "moon",
     "coverImage": "/src/assets/images/3d_scenes/scene_rooftop_telescope.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 25
   },
   {
@@ -1074,7 +1494,7 @@
     "coverIllustration": "penguin",
     "coverImage": "/src/assets/images/3d_scenes/scene_ski_lodge.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 26
   },
   {
@@ -1088,7 +1508,7 @@
     "coverIllustration": "airplane",
     "coverImage": "/src/assets/images/3d_scenes/scene2_biplane_clouds.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 27
   },
   {
@@ -1102,7 +1522,7 @@
     "coverIllustration": "cherry",
     "coverImage": "/src/assets/images/3d_scenes/scene2_twilight_treehouse.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 28
   },
   {
@@ -1116,7 +1536,7 @@
     "coverIllustration": "frog",
     "coverImage": "/src/assets/images/3d_scenes/scene2_toucan_falls.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 29
   },
   {
@@ -1130,7 +1550,7 @@
     "coverIllustration": "moon",
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_21.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 20
   },
   {
@@ -1144,7 +1564,7 @@
     "coverIllustration": "dinosaur",
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_22.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 21
   },
   {
@@ -1158,7 +1578,7 @@
     "coverIllustration": "bee",
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_23.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 22
   },
   {
@@ -1172,7 +1592,7 @@
     "coverIllustration": "dolphin",
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_24.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 23
   },
   {
@@ -1186,7 +1606,7 @@
     "coverIllustration": "tree",
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_25.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 24
   },
   {
@@ -1200,7 +1620,7 @@
     "coverIllustration": "fire_truck",
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_26.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 25
   },
   {
@@ -1214,7 +1634,7 @@
     "coverIllustration": "sailboat",
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_27.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 26
   },
   {
@@ -1228,7 +1648,7 @@
     "coverIllustration": "cupcake",
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_28.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 27
   },
   {
@@ -1242,7 +1662,7 @@
     "coverIllustration": "crown",
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_29.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 28
   },
   {
@@ -1256,7 +1676,7 @@
     "coverIllustration": "banana",
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_30.jpg",
     "offlineAlways": true,
-    "ageHint": "Ages 8 to 10",
+    "ageHint": "",
     "variantSeed": 29
   }
 ]
