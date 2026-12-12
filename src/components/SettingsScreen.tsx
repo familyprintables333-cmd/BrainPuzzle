@@ -322,7 +322,7 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = ({
             </div>
             <div>
               <p className="font-display font-bold text-base text-slate-900">About Brain Puzzle</p>
-              <p className="text-xs text-slate-600">Play. Think. Grow. Ages 4 to 10</p>
+              <p className="text-xs text-slate-600">Play. Think. Grow.</p>
             </div>
           </div>
           <ChevronRight className="w-5 h-5 text-slate-400 shrink-0" />

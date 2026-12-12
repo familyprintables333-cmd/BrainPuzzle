@@ -523,12 +523,7 @@ const PACKS_BY_CATEGORY_AND_LEVEL: Record<
 };
 
 export function buildCatalogForLevel(level: DifficultyLevel): PuzzleItem[] {
-  const ageHint =
-    level === 'basic'
-      ? 'Ages 4 to 5'
-      : level === 'intermediate'
-      ? 'Ages 6 to 7'
-      : 'Ages 8 to 10';
+  const ageHint = '';
   const variantOffset = level === 'basic' ? 0 : level === 'intermediate' ? 10 : 20;
 
   const items: PuzzleItem[] = [];

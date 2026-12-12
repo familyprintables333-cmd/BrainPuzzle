@@ -35,13 +35,13 @@ export const AboutPage: React.FC<PageProps> = ({ onBack }) => (
       </div>
 
       <p className="text-base text-slate-700 leading-relaxed font-medium">
-        Brain Puzzle is a cheerful, free learning playground designed for children ages 4 to 10, along with parents and teachers.
+        Brain Puzzle is a cheerful, free learning playground designed for children, along with parents and teachers.
       </p>
 
       <div className="space-y-3 text-sm sm:text-base text-slate-700">
         <div className="flex items-start gap-3 p-3.5 rounded-2xl bg-amber-50/70 border border-amber-200/60">
           <Star className="w-5 h-5 text-amber-500 shrink-0 mt-0.5 fill-amber-300" />
-          <span>Nine unique puzzle categories with three sequential levels: Basic (4 to 5), Intermediate (6 to 7), and Difficult (8 to 10) — 270 original 3D puzzles in total.</span>
+          <span>Nine unique puzzle categories with three sequential levels: Basic, Intermediate, and Difficult — 270 original 3D puzzles in total.</span>
         </div>
         <div className="flex items-start gap-3 p-3.5 rounded-2xl bg-emerald-50/70 border border-emerald-200/60">
           <Puzzle className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5 fill-emerald-300" />

@@ -94,10 +94,10 @@ const CATEGORY_THEME_STYLES: Record<
   },
 };
 
-const LEVEL_DEFINITIONS: { id: DifficultyLevel; title: string; ageLabel: string }[] = [
-  { id: 'basic', title: 'Basic', ageLabel: 'Ages 4 to 5' },
-  { id: 'intermediate', title: 'Intermediate', ageLabel: 'Ages 6 to 7' },
-  { id: 'difficult', title: 'Difficult', ageLabel: 'Ages 8 to 10' },
+const LEVEL_DEFINITIONS: { id: DifficultyLevel; title: string }[] = [
+  { id: 'basic', title: 'Basic' },
+  { id: 'intermediate', title: 'Intermediate' },
+  { id: 'difficult', title: 'Difficult' },
 ];
 
 export default function App() {
@@ -490,45 +490,25 @@ export default function App() {
           )}
         </div>
 
-        {/* Elevated Category Hero Banner */}
-        <div className="rounded-3xl bg-gradient-to-br from-white via-sky-50/60 to-white border border-sky-200/80 p-5 sm:p-6 card-depth flex flex-col sm:flex-row items-center gap-5 relative overflow-hidden">
-          <div className="relative w-full sm:w-44 h-40 sm:h-36 rounded-2xl overflow-hidden ring-4 ring-white shadow-md shrink-0 bg-slate-100">
-            <img
-              src={meta.image}
-              alt={meta.title}
-              className="w-full h-full object-cover"
-            />
-          </div>
-
-          <div className="flex-1 text-center sm:text-left min-w-0">
-            <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2 mb-2">
-              <span
-                className={`rounded-xl px-3 py-1 text-xs font-bold inline-flex items-center gap-1 shadow-xs ${
-                  meta.offlineAlways
-                    ? 'bg-emerald-500 text-white'
-                    : 'bg-sky-100 text-sky-900 border border-sky-200/80'
-                }`}
-              >
-                {meta.offlineAlways ? 'All Levels Offline' : 'Basic Offline · Higher Levels Online'}
-              </span>
-              <span className="rounded-xl bg-white border border-slate-200 px-3 py-1 text-xs font-bold text-slate-800 tabular-nums shadow-xs">
-                {totalDone} / {totalPuzzles} Solved ({completionPct}%)
-              </span>
+        {/* Clean Progress Header */}
+        <div className="card-depth rounded-3xl bg-white border border-slate-200/80 p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div className="flex items-center gap-3.5">
+            <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-sky-400 to-sky-500 text-slate-950 flex items-center justify-center font-display font-bold text-xl shadow-xs shrink-0">
+              {meta.title.charAt(0)}
             </div>
-
-            <h1 className="font-display font-bold text-2xl sm:text-3xl text-slate-900">
-              {meta.title}
-            </h1>
-            <p className="mt-1 text-sm sm:text-base text-slate-600 max-w-xl">{meta.subtitle}</p>
-
-            {/* Overall Category Progress Bar */}
-            <div className="mt-4 max-w-md mx-auto sm:mx-0">
-              <div className="w-full h-2.5 rounded-full bg-slate-200/80 overflow-hidden border border-slate-200">
-                <div
-                  className="h-full rounded-full bg-gradient-to-r from-sky-400 via-emerald-400 to-teal-400 transition-all duration-500"
-                  style={{ width: `${completionPct}%` }}
-                />
-              </div>
+            <div>
+              <h1 className="font-display font-bold text-xl sm:text-2xl text-slate-900">{meta.title}</h1>
+              <p className="text-xs sm:text-sm text-slate-600 font-semibold">
+                {totalDone} / {totalPuzzles} Solved ({completionPct}%)
+              </p>
+            </div>
+          </div>
+          <div className="w-full sm:w-64 shrink-0">
+            <div className="w-full h-2.5 rounded-full bg-slate-200/80 overflow-hidden border border-slate-200">
+              <div
+                className="h-full rounded-full bg-gradient-to-r from-sky-400 via-emerald-400 to-teal-400 transition-all duration-500"
+                style={{ width: `${completionPct}%` }}
+              />
             </div>
           </div>
         </div>
@@ -582,12 +562,9 @@ export default function App() {
                         <h2 className="font-display font-bold text-xl sm:text-2xl text-slate-900">
                           {lvlDef.title}
                         </h2>
-                        <span className="text-xs font-bold text-slate-700 bg-slate-100 border border-slate-200/80 rounded-xl px-2.5 py-0.5 shadow-xs">
-                          {lvlDef.ageLabel}
-                        </span>
                         {isSuggested && (
                           <span className="text-xs font-bold text-amber-950 bg-gradient-to-r from-yellow-300 to-amber-300 rounded-xl px-2.5 py-0.5 shadow-xs">
-                            Suggested for your age
+                            Suggested
                           </span>
                         )}
                       </div>

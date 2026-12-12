@@ -17,9 +17,9 @@ interface ProfileSetupModalProps {
 const AGES = [4, 5, 6, 7, 8, 9, 10];
 
 const LEVEL_NAMES = {
-  basic: 'Basic (4 to 5)',
-  intermediate: 'Intermediate (6 to 7)',
-  difficult: 'Difficult (8 to 10)',
+  basic: 'Basic',
+  intermediate: 'Intermediate',
+  difficult: 'Difficult',
 };
 
 export const ProfileSetupModal: React.FC<ProfileSetupModalProps> = ({

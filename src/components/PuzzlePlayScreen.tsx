@@ -48,10 +48,10 @@ interface PuzzlePlayScreenProps {
   ) => { sticker: StickerItem | null; rank: RankBadgeItem | null };
 }
 
-const LEVELS: { id: DifficultyLevel; label: string; age: string }[] = [
-  { id: 'basic', label: 'Basic', age: 'Ages 4 to 5' },
-  { id: 'intermediate', label: 'Intermediate', age: 'Ages 6 to 7' },
-  { id: 'difficult', label: 'Difficult', age: 'Ages 8 to 10' },
+const LEVELS: { id: DifficultyLevel; label: string }[] = [
+  { id: 'basic', label: 'Basic' },
+  { id: 'intermediate', label: 'Intermediate' },
+  { id: 'difficult', label: 'Difficult' },
 ];
 
 const CATEGORY_TITLES: Record<string, string> = Object.fromEntries(
@@ -358,7 +358,7 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
               </span>
               <span className="text-[10px] sm:text-[11px] opacity-85 text-center leading-tight mt-0.5">
                 {unlocked
-                  ? `${lvl.age} · ${offlineReady ? 'Offline' : 'Online'}`
+                  ? (offlineReady ? 'Offline Ready' : 'Online')
                   : getCategoryUnlockHint(lvl.id)}
               </span>
             </button>

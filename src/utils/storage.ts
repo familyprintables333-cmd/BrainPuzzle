@@ -172,7 +172,7 @@ export function getCategoryUnlockHint(level: DifficultyLevel): string {
 }
 
 export function getLevelAgeLabel(level: DifficultyLevel): string {
-  if (level === 'basic') return 'Ages 4 to 5';
-  if (level === 'intermediate') return 'Ages 6 to 7';
-  return 'Ages 8 to 10';
+  if (level === 'basic') return 'Basic';
+  if (level === 'intermediate') return 'Intermediate';
+  return 'Difficult';
 }
