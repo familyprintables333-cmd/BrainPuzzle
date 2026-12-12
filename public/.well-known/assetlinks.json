@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.brainpuzzle.app",
+      "sha256_cert_fingerprints": [
+        "DC:D9:2B:E5:82:81:F6:C1:30:DA:D4:D3:E6:4C:1F:A2:05:FC:6A:F1:9F:69:2B:BA:1C:7E:C5:1E:91:38:97:2F"
+      ]
+    }
+  }
+]
