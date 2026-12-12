@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowLeft, ShieldCheck, Sparkles } from 'lucide-react';
+import { ArrowLeft, ShieldCheck, Star, Heart, Puzzle } from 'lucide-react';
 import { MASCOT_IMAGE } from '../data/puzzlesCatalog';
 
 interface PageProps {
@@ -40,15 +40,15 @@ export const AboutPage: React.FC<PageProps> = ({ onBack }) => (
 
       <div className="space-y-3 text-sm sm:text-base text-slate-700">
         <div className="flex items-start gap-3 p-3.5 rounded-2xl bg-amber-50/70 border border-amber-200/60">
-          <Sparkles className="w-5 h-5 text-amber-500 shrink-0 mt-0.5 fill-amber-300" />
+          <Star className="w-5 h-5 text-amber-500 shrink-0 mt-0.5 fill-amber-300" />
           <span>Nine unique puzzle categories with three sequential levels: Basic (4 to 5), Intermediate (6 to 7), and Difficult (8 to 10) — 270 original 3D puzzles in total.</span>
         </div>
         <div className="flex items-start gap-3 p-3.5 rounded-2xl bg-emerald-50/70 border border-emerald-200/60">
-          <Sparkles className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5 fill-emerald-300" />
+          <Puzzle className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5 fill-emerald-300" />
           <span>Basic puzzles, Picture Story Builder, and Recognize &amp; Name work offline anytime after your first visit.</span>
         </div>
         <div className="flex items-start gap-3 p-3.5 rounded-2xl bg-sky-50/70 border border-sky-200/60">
-          <Sparkles className="w-5 h-5 text-sky-500 shrink-0 mt-0.5 fill-sky-300" />
+          <Heart className="w-5 h-5 text-sky-500 shrink-0 mt-0.5 fill-sky-300" />
           <span>100% free with zero sign-ups, zero paid upgrades, and zero pop-up or interstitial ads.</span>
         </div>
       </div>

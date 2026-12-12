@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Mic, Square, Volume2, RotateCcw, Sparkles, Play } from 'lucide-react';
+import { Mic, Square, Volume2, RotateCcw, Star, Play } from 'lucide-react';
 import { DifficultyLevel } from '../types/puzzle';
 import { getStoryDeckForPack, StoryCard } from '../data/puzzleContent';
 import { KidIllustration } from '../components/KidIllustrations';
@@ -253,7 +253,7 @@ export const StoryBuilderGame: React.FC<StoryBuilderGameProps> = ({
                 onClick={handleCompleteStory}
                 className="tap-bounce min-h-[48px] px-5 rounded-2xl bg-emerald-400 text-slate-950 font-bold text-base flex items-center justify-center gap-2 hover:bg-emerald-300 shadow-sm"
               >
-                <Sparkles className="w-5 h-5" />
+                <Star className="w-5 h-5 fill-slate-950" />
                 <span>{tellDone ? 'Collect Stars!' : 'Finish Story'}</span>
               </button>
             </div>

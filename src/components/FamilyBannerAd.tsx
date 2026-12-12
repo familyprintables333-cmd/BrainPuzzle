@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { AlertCircle, Gift, Sparkles, X } from 'lucide-react';
+import { AlertCircle, Clock, Gift, X } from 'lucide-react';
 
 /**
  * Verified Real AdMob unit IDs from Brain Puzzle AdMob account (created 2026-12-11)
@@ -423,7 +423,7 @@ export const RewardedAdModal: React.FC<RewardedAdModalProps> = ({
             {/* Bottom Reward Status & Claim Button */}
             {adState === 'ready' && viewTimer > 0 && (
               <div className="w-full min-h-[44px] rounded-2xl bg-slate-100 text-slate-700 font-bold flex items-center justify-center gap-2 px-3 text-xs border border-slate-200">
-                <Sparkles className="w-4 h-4 text-amber-500 fill-amber-300" />
+                <Clock className="w-4 h-4 text-amber-500" />
                 <span>Watching ad for {rewardTitle} ({viewTimer}s)...</span>
               </div>
             )}

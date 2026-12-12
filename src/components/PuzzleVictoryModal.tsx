@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowLeft, ArrowRight, Award, RotateCcw, Sparkles, Star } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Award, RotateCcw, Star } from 'lucide-react';
 import { RankBadgeItem, StickerItem } from '../types/puzzle';
 
 interface PuzzleVictoryModalProps {
@@ -69,7 +69,7 @@ export const PuzzleVictoryModal: React.FC<PuzzleVictoryModalProps> = ({
             </div>
             <div>
               <p className="text-xs font-bold text-amber-800 flex items-center gap-1">
-                <Sparkles className="w-3.5 h-3.5 fill-amber-400" />
+                <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-500" />
                 <span>Level Complete! Rank Earned!</span>
               </p>
               <p className="font-display font-bold text-base text-slate-950">{unlockedRank.title}</p>
@@ -89,7 +89,7 @@ export const PuzzleVictoryModal: React.FC<PuzzleVictoryModalProps> = ({
             </div>
             <div className="text-left">
               <p className="text-xs font-bold text-sky-700 flex items-center gap-1">
-                <Sparkles className="w-3 h-3 fill-sky-400" />
+                <Star className="w-3 h-3 fill-sky-400 text-sky-500" />
                 <span>New 3D Sticker Unlocked!</span>
               </p>
               <p className="font-display font-bold text-base text-slate-900">{unlockedSticker.name}</p>

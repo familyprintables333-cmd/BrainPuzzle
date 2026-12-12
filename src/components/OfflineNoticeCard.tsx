@@ -1,5 +1,5 @@
 import React from 'react';
-import { WifiOff, Sparkles } from 'lucide-react';
+import { WifiOff, Play } from 'lucide-react';
 
 interface OfflineNoticeCardProps {
   title?: string;
@@ -29,7 +29,7 @@ export const OfflineNoticeCard: React.FC<OfflineNoticeCardProps> = ({
           onClick={onSwitchToBasic}
           className="btn-tactile mt-5 inline-flex items-center justify-center gap-2 min-h-[48px] px-6 rounded-2xl bg-gradient-to-r from-emerald-400 to-emerald-500 hover:from-emerald-500 hover:to-emerald-600 text-slate-950 font-bold text-base shadow-[0_4px_14px_rgba(16,185,129,0.3)]"
         >
-          <Sparkles className="w-5 h-5 fill-emerald-100" />
+          <Play className="w-5 h-5 fill-emerald-100" />
           <span>{basicButtonLabel}</span>
         </button>
       )}

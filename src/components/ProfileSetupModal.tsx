@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Check, Sparkles, UserCheck, X } from 'lucide-react';
+import { Check, Star, UserCheck, X } from 'lucide-react';
 import { ChildProfile } from '../types/puzzle';
 import { AVATAR_OPTIONS } from '../data/avatars';
 import { getSuggestedLevelForAge } from '../utils/storage';
@@ -79,7 +79,7 @@ export const ProfileSetupModal: React.FC<ProfileSetupModalProps> = ({
         <div className="flex items-start justify-between gap-3">
           <div className="flex items-center gap-3.5">
             <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-300 to-yellow-400 text-slate-950 flex items-center justify-center shrink-0 shadow-xs ring-1 ring-black/5">
-              <Sparkles className="w-6 h-6 fill-amber-100" />
+              <Star className="w-6 h-6 fill-amber-100" />
             </div>
             <div>
               <h2 id="profile-setup-title" className="font-display font-bold text-xl sm:text-2xl text-slate-900">
