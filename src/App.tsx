@@ -922,7 +922,7 @@ export default function App() {
                         </div>
                         <span className="inline-flex items-center gap-1.5 text-xs font-bold text-sky-800 bg-white border border-sky-200/80 rounded-xl px-3 py-1.5 shadow-xs">
                           <Globe className="w-3.5 h-3.5 text-sky-500" />
-                          <span>9 Categories · 30 Puzzles Each</span>
+                          <span>12 Categories · 30 Activities Each</span>
                         </span>
                       </div>
 

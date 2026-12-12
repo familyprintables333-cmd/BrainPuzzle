@@ -4,8 +4,8 @@ const STORAGE_KEY = 'brain_puzzle_progress_v3';
 const LEGACY_STORAGE_KEY = 'brain_puzzle_progress_v2';
 
 export const PUZZLES_PER_CATEGORY_LEVEL = 10;
-export const TOTAL_PER_LEVEL = 90; // 9 categories × 10 puzzles per level
-export const TOTAL_PUZZLES_ALL = 270; // 90 × 3 levels
+export const TOTAL_PER_LEVEL = 120; // 12 categories × 10 puzzles per level
+export const TOTAL_PUZZLES_ALL = 360; // 120 × 3 levels
 
 const CATEGORY_SLUGS: Record<PuzzleCategory, string> = {
   Jigsaw: 'jigsaw',
@@ -17,6 +17,9 @@ const CATEGORY_SLUGS: Record<PuzzleCategory, string> = {
   'Shadow Match': 'shadow',
   Stories: 'story',
   Recognize: 'recognize',
+  'English Fun': 'english',
+  'Maths Fun': 'maths',
+  'Colouring Fun': 'colouring',
 };
 
 const DEFAULT_STATE: AppProgressState = {

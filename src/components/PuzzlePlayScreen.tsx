@@ -27,6 +27,9 @@ import { OddOneOutGame } from '../games/OddOneOutGame';
 import { ShadowMatchGame } from '../games/ShadowMatchGame';
 import { StoryBuilderGame } from '../games/StoryBuilderGame';
 import { RecognizeGame } from '../games/RecognizeGame';
+import { EnglishGame } from '../games/EnglishGame';
+import { MathsGame } from '../games/MathsGame';
+import { ColouringGame } from '../games/ColouringGame';
 import { soundFX } from '../utils/sound';
 
 interface PuzzlePlayScreenProps {
@@ -280,6 +283,45 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
             soundEnabled={soundEnabled}
             voiceEnabled={voiceEnabled}
             onComplete={handleGameComplete}
+          />
+        );
+      case 'English Fun':
+        return (
+          <EnglishGame
+            key={key}
+            puzzleId={puzzle.id}
+            variantSeed={puzzle.variantSeed}
+            level={level}
+            soundEnabled={soundEnabled}
+            voiceEnabled={voiceEnabled}
+            onComplete={handleGameComplete}
+            onUseHint={handleUseHint}
+          />
+        );
+      case 'Maths Fun':
+        return (
+          <MathsGame
+            key={key}
+            puzzleId={puzzle.id}
+            variantSeed={puzzle.variantSeed}
+            level={level}
+            soundEnabled={soundEnabled}
+            voiceEnabled={voiceEnabled}
+            onComplete={handleGameComplete}
+            onUseHint={handleUseHint}
+          />
+        );
+      case 'Colouring Fun':
+        return (
+          <ColouringGame
+            key={key}
+            puzzleId={puzzle.id}
+            variantSeed={puzzle.variantSeed}
+            level={level}
+            soundEnabled={soundEnabled}
+            voiceEnabled={voiceEnabled}
+            onComplete={handleGameComplete}
+            onUseHint={handleUseHint}
           />
         );
       case 'Recognize':

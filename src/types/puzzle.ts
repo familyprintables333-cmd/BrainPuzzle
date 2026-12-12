@@ -9,7 +9,10 @@ export type PuzzleCategory =
   | 'Odd One Out'
   | 'Shadow Match'
   | 'Stories'
-  | 'Recognize';
+  | 'Recognize'
+  | 'English Fun'
+  | 'Maths Fun'
+  | 'Colouring Fun';
 
 export type NavTab = 'home' | 'puzzles' | 'favourites' | 'settings';
 
