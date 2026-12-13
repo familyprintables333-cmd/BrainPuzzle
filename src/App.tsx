@@ -62,7 +62,7 @@ import {
   HomeBenefits,
   HomeFooter,
   HomeHero,
-  HomeHowItWorks,
+  HomeKidsBanner,
   HomeWhyParentsLoveIt,
   PuzzlesDailyCard,
 } from './components/HomeSections';
@@ -657,8 +657,8 @@ export default function App() {
                 {/* 2. EDUCATIONAL BENEFITS (categories live in Puzzles tab) */}
                 <HomeBenefits />
 
-                {/* 3. HOW TO USE */}
-                <HomeHowItWorks />
+                {/* 3. 3D KIDS BANNER */}
+                <HomeKidsBanner />
 
                 {/* 4. WHY PARENTS LOVE IT */}
                 <HomeWhyParentsLoveIt />

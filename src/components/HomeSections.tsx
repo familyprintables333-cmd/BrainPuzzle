@@ -310,91 +310,44 @@ export const HomeBenefits: React.FC = () => {
   );
 };
 
-export const HomeHowItWorks: React.FC = () => {
-  const steps = [
-    {
-      step: '1',
-      title: 'Tap Start Playing',
-      desc: 'Open the Puzzles section with one tap.',
-      Icon: LayoutGrid,
-      iconBg: 'bg-sky-100 text-sky-600 border-sky-200',
-      stepBg: 'bg-[#38BDF8] text-slate-950',
-    },
-    {
-      step: '2',
-      title: 'Pick a category & level',
-      desc: 'Choose from 13 topics, then start with Basic.',
-      Icon: Layers,
-      iconBg: 'bg-yellow-100 text-amber-700 border-amber-200',
-      stepBg: 'bg-[#FACC15] text-slate-950',
-    },
-    {
-      step: '3',
-      title: 'Play & earn stars',
-      desc: 'Solve activities and unlock the next level.',
-      Icon: Trophy,
-      iconBg: 'bg-emerald-100 text-emerald-700 border-emerald-200',
-      stepBg: 'bg-[#4ADE80] text-slate-950',
-    },
-  ];
-
-  return (
-    <section aria-label="How to Use Brain Puzzle" className="space-y-3">
-      <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <h2 className="font-display font-semibold text-[28px] text-[#17365D]">How to Use Brain Puzzle</h2>
-        <p className="text-sm text-slate-600">Three simple steps to learn and play.</p>
-      </div>
-
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-        {steps.map(({ step, title, desc, Icon, iconBg, stepBg }) => (
-          <div
-            key={step}
-            className="rounded-2xl bg-white border border-slate-200/80 px-4 py-3.5 flex items-center gap-3.5 shadow-xs"
-          >
-            <div className="relative shrink-0">
-              <div className={`w-11 h-11 rounded-2xl border flex items-center justify-center ${iconBg}`}>
-                <Icon className="w-5 h-5" />
-              </div>
-              <span
-                className={`absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full font-display font-bold text-[11px] flex items-center justify-center ring-2 ring-white shadow-xs ${stepBg}`}
-              >
-                {step}
-              </span>
-            </div>
-            <div className="min-w-0">
-              <h3 className="font-display font-bold text-base text-slate-900 leading-snug">{title}</h3>
-              <p className="text-xs text-slate-600 leading-snug mt-0.5">{desc}</p>
-            </div>
-          </div>
-        ))}
-      </div>
-    </section>
-  );
-};
+export const HomeKidsBanner: React.FC = () => (
+  <section aria-label="Happy learning for children" className="overflow-hidden rounded-[28px] border border-amber-200 shadow-sm bg-[#FFF3C4]">
+    <img
+      src="/src/assets/images/kids-banner.jpg"
+      alt="Happy 3D cartoon children learning with puzzles, colours and numbers"
+      loading="lazy"
+      className="w-full aspect-[16/7] sm:aspect-[16/6] object-cover select-none"
+    />
+    <div className="px-5 py-4 text-center">
+      <p className="font-display font-semibold text-xl text-[#17365D]">Learn, play and shine — every single day!</p>
+      <p className="mt-1 text-sm text-slate-600">Bright puzzles that make children smile while their minds grow stronger.</p>
+    </div>
+  </section>
+);
 
 export const HomeWhyParentsLoveIt: React.FC = () => {
   const pillars = [
     {
-      title: 'Safe & Ad-Light',
-      desc: 'A quiet footer banner and optional hint rewards only, with zero pop-up ads.',
+      title: 'Safe, Calm Play',
+      desc: 'A gentle, child-friendly space with no pop-up ads interrupting your little learner.',
       Icon: ShieldCheck,
       iconClass: 'bg-sky-100 text-sky-600 border-sky-200',
     },
     {
       title: 'Works Offline',
-      desc: 'Basic puzzles, Maths Fun, English Fun, and Colouring Fun stay playable without Wi-Fi.',
+      desc: 'Puzzles stay ready to play at home, in class or on the go — even without Wi-Fi.',
       Icon: WifiOff,
       iconClass: 'bg-emerald-100 text-emerald-700 border-emerald-200',
     },
     {
-      title: 'No Sign-Up Needed',
-      desc: 'Start right away with no accounts, emails, or passwords. Progress stays on device.',
+      title: 'Ready in Seconds',
+      desc: 'No accounts or passwords — children tap, play and start learning straight away.',
       Icon: UserCheck,
       iconClass: 'bg-rose-100 text-rose-600 border-rose-200',
     },
     {
-      title: 'Builds Real Skills',
-      desc: 'Encourages counting, reading, colour creativity, logic, and steady memory practice.',
+      title: 'Skills That Grow',
+      desc: 'Counting, reading, colours, logic and memory grow step by step, level by level.',
       Icon: BookOpen,
       iconClass: 'bg-yellow-100 text-amber-700 border-amber-200',
     },
@@ -404,7 +357,7 @@ export const HomeWhyParentsLoveIt: React.FC = () => {
     <section aria-label="Why Parents Love It" className="space-y-4">
       <div>
         <h2 className="font-display font-semibold text-[28px] text-[#17365D]">Why Parents Love It</h2>
-        <p className="text-sm text-slate-600">Thoughtfully built for calm, independent play at home or in class.</p>
+        <p className="mt-1 text-[15px] leading-relaxed text-slate-600">Made with love for curious young minds — safe, joyful learning that parents can trust and children will ask for again.</p>
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
