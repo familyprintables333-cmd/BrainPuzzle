@@ -30,6 +30,7 @@ import { RecognizeGame } from '../games/RecognizeGame';
 import { EnglishGame } from '../games/EnglishGame';
 import { MathsGame } from '../games/MathsGame';
 import { ColouringGame } from '../games/ColouringGame';
+import { CrosswordGame } from '../games/CrosswordGame';
 import { soundFX } from '../utils/sound';
 
 interface PuzzlePlayScreenProps {
@@ -324,6 +325,19 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
             onUseHint={handleUseHint}
           />
         );
+      case 'Crossword Fun':
+        return (
+          <CrosswordGame
+            key={key}
+            puzzleId={puzzle.id}
+            variantSeed={puzzle.variantSeed}
+            level={level}
+            soundEnabled={soundEnabled}
+            voiceEnabled={voiceEnabled}
+            onComplete={handleGameComplete}
+            onUseHint={handleUseHint}
+          />
+        );
       case 'Recognize':
       default:
         return (
@@ -460,7 +474,7 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
         ) : blockedOffline ? (
           <OfflineNoticeCard
             title={`${levelDisplayTitle} Level Needs Internet`}
-            description="Intermediate and Difficult puzzles need an internet connection. Basic puzzles, Picture Story Builder, and Recognize & Name work offline anytime!"
+            description="Intermediate and Difficult puzzles need an internet connection. Basic puzzles, Crossword Fun, Picture Story Builder, and Recognize & Name work offline anytime!"
             onSwitchToBasic={() => handleSwitchLevel('basic')}
             basicButtonLabel="Play Basic Offline"
           />

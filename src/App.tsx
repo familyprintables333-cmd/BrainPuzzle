@@ -662,7 +662,7 @@ export default function App() {
           <div className="mb-4 rounded-2xl bg-sky-50/90 border border-sky-200 px-4 py-2.5 flex items-center justify-between gap-2 shadow-xs">
             <div className="flex items-center gap-2 text-sm font-bold text-sky-900">
               <WifiOff className="w-4 h-4 text-sky-600 shrink-0" />
-              <span>Offline Mode · Basic puzzles, Picture Story Builder &amp; Recognize &amp; Name are ready!</span>
+              <span>Offline Mode · Basic puzzles, Crossword Fun, Picture Story Builder &amp; Recognize &amp; Name are ready!</span>
             </div>
           </div>
         )}
@@ -710,7 +710,7 @@ export default function App() {
                     </div>
                     <span className="inline-flex items-center gap-1.5 text-xs font-bold text-sky-800 bg-white border border-sky-200/80 rounded-xl px-3 py-1.5 shadow-xs">
                       <Globe className="w-3.5 h-3.5 text-sky-500" />
-                      <span>12 Categories · 30 Activities Each</span>
+                      <span>13 Categories · 30 Activities Each</span>
                     </span>
                   </div>
 

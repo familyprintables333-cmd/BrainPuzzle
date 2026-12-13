@@ -62,7 +62,7 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = ({
         <p className="text-sm text-slate-600 mt-0.5">
           {isOnline
             ? 'Connected to internet · All puzzle packs ready'
-            : 'Offline mode · Basic, Picture Story Builder & Recognize & Name ready'}
+            : 'Offline mode · Basic, Crossword Fun, Picture Story Builder & Recognize & Name ready'}
         </p>
       </div>
 

@@ -10,7 +10,7 @@ interface OfflineNoticeCardProps {
 
 export const OfflineNoticeCard: React.FC<OfflineNoticeCardProps> = ({
   title = 'Needs Internet',
-  description = 'Intermediate and Difficult puzzles need an internet connection. Basic puzzles, Picture Story Builder, and Recognize & Name work offline anytime!',
+  description = 'Intermediate and Difficult puzzles need an internet connection. Basic puzzles, Crossword Fun, Picture Story Builder, and Recognize & Name work offline anytime!',
   onSwitchToBasic,
   basicButtonLabel = 'Play Basic Offline',
 }) => {

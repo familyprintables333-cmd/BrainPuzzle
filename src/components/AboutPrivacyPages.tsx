@@ -41,11 +41,11 @@ export const AboutPage: React.FC<PageProps> = ({ onBack }) => (
       <div className="space-y-3 text-sm sm:text-base text-slate-700">
         <div className="flex items-start gap-3 p-3.5 rounded-2xl bg-amber-50/70 border border-amber-200/60">
           <Star className="w-5 h-5 text-amber-500 shrink-0 mt-0.5 fill-amber-300" />
-          <span>Twelve unique activity categories with three sequential levels: Basic, Intermediate, and Difficult — 360 original 3D puzzles &amp; activities in total.</span>
+          <span>Thirteen unique activity categories with three sequential levels: Basic, Intermediate, and Difficult — 390 original 3D puzzles &amp; activities in total.</span>
         </div>
         <div className="flex items-start gap-3 p-3.5 rounded-2xl bg-emerald-50/70 border border-emerald-200/60">
           <Puzzle className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5 fill-emerald-300" />
-          <span>Basic puzzles, Picture Story Builder, and Recognize &amp; Name work offline anytime after your first visit.</span>
+          <span>Basic puzzles, Crossword Fun, Picture Story Builder, and Recognize &amp; Name work offline anytime after your first visit.</span>
         </div>
         <div className="flex items-start gap-3 p-3.5 rounded-2xl bg-sky-50/70 border border-sky-200/60">
           <Heart className="w-5 h-5 text-sky-500 shrink-0 mt-0.5 fill-sky-300" />

@@ -266,7 +266,7 @@ export const HomeHowItWorks: React.FC = () => {
     {
       step: '1',
       title: 'Pick a category',
-      desc: 'Choose from 12 fun learning topics.',
+      desc: 'Choose from 13 fun learning topics.',
       Icon: LayoutGrid,
       iconBg: 'bg-sky-100 text-sky-600 border-sky-200',
       stepBg: 'bg-[#38BDF8] text-slate-950',
