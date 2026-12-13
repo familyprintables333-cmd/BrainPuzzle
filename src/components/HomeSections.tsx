@@ -393,7 +393,10 @@ export const HomeFooter: React.FC<HomeFooterProps> = ({ onNavigateTab }) => {
   return (
     <footer className="space-y-6 pt-2">
       {/* Brain Puzzle Intro Footer + Quick Links */}
-      <div className="rounded-3xl bg-white/95 border border-sky-200/80 p-5 sm:p-7 shadow-xs space-y-5">
+      <div
+        id="footer-about-brain-puzzle"
+        className="scroll-mt-6 rounded-3xl bg-white/95 border border-sky-200/80 p-5 sm:p-7 shadow-xs space-y-5"
+      >
         <div className="flex flex-col sm:flex-row sm:items-start gap-4">
           <img
             src="/icon.svg"
@@ -417,7 +420,7 @@ export const HomeFooter: React.FC<HomeFooterProps> = ({ onNavigateTab }) => {
         {/* Quick Links Row */}
         <nav
           aria-label="Footer quick links"
-          className="pt-4 border-t border-slate-100 flex flex-wrap items-center justify-center sm:justify-start gap-2 sm:gap-5"
+          className="pt-4 border-t border-slate-100 flex flex-wrap items-center justify-center sm:justify-start gap-2 sm:gap-4"
         >
           {links.map(({ tab, label }) => (
             <button
@@ -429,6 +432,30 @@ export const HomeFooter: React.FC<HomeFooterProps> = ({ onNavigateTab }) => {
               {label}
             </button>
           ))}
+          <a
+            href="/privacy.html"
+            className="min-h-[38px] px-3 rounded-xl text-sm font-bold text-slate-700 hover:text-sky-700 hover:bg-sky-50 transition-colors inline-flex items-center"
+          >
+            Privacy Policy
+          </a>
+          <a
+            href="/terms.html"
+            className="min-h-[38px] px-3 rounded-xl text-sm font-bold text-slate-700 hover:text-sky-700 hover:bg-sky-50 transition-colors inline-flex items-center"
+          >
+            Terms &amp; Conditions
+          </a>
+          <button
+            type="button"
+            onClick={() => {
+              document.getElementById('footer-about-brain-puzzle')?.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start',
+              });
+            }}
+            className="min-h-[38px] px-3 rounded-xl text-sm font-bold text-slate-700 hover:text-sky-700 hover:bg-sky-50 transition-colors"
+          >
+            About Brain Puzzle
+          </button>
         </nav>
       </div>
 

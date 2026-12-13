@@ -72,7 +72,7 @@ export const PuzzleCard: React.FC<PuzzleCardProps> = ({
           {/* Frosted Offline or Online Tag */}
           <span
             className={`absolute top-2.5 left-2.5 glass-pill px-2.5 py-1 text-[11px] font-bold rounded-xl shadow-xs inline-flex items-center gap-1 ${
-              offlineReady ? 'text-emerald-700' : 'text-sky-700'
+              offlineReady ? 'text-slate-900' : 'text-sky-700'
             }`}
           >
             {!offlineReady && <Globe className="w-3 h-3 text-sky-500" />}
