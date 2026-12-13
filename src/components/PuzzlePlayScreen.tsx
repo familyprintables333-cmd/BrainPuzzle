@@ -420,7 +420,7 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
               </span>
               <span className="text-[10px] sm:text-[11px] opacity-85 text-center leading-tight mt-0.5">
                 {unlocked
-                  ? (offlineReady ? 'Offline Ready' : 'Online')
+                  ? (offlineReady ? '' : 'Online')
                   : getCategoryUnlockHint(lvl.id)}
               </span>
             </button>
@@ -499,10 +499,7 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
         message={`You finished ${puzzle.title} (${levelDisplayTitle})!`}
         unlockedSticker={victoryData?.sticker}
         unlockedRank={victoryData?.rank}
-        onPlayAgain={() => {
-          setVictoryData(null);
-          setGameKey((k) => k + 1);
-        }}
+        category={puzzle.category}
         onNextPuzzle={
           nextPuzzleTarget
             ? () => {
@@ -541,10 +538,6 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
         onBackToCategories={() => {
           setVictoryData(null);
           onBack();
-        }}
-        onPlayAgain={() => {
-          setVictoryData(null);
-          setGameKey((k) => k + 1);
         }}
       />
 

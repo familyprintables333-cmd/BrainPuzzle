@@ -1,5 +1,6 @@
 import React from 'react';
-import { ArrowRight, Award, CheckCircle2, RotateCcw, Star } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Award, Star } from 'lucide-react';
+import { CelebrationSprinkles, praiseFor } from './Celebration';
 import { DifficultyLevel, PuzzleCategory, RankBadgeItem, StickerItem } from '../types/puzzle';
 import { RANK_BADGES } from '../data/puzzlesCatalog';
 import { getPuzzlesPerCategoryForLevel } from '../utils/storage';
@@ -13,7 +14,6 @@ interface LevelCompletionModalProps {
   unlockedRank?: RankBadgeItem | null;
   onMoveToNextLevel?: () => void;
   onBackToCategories: () => void;
-  onPlayAgain: () => void;
 }
 
 const LEVEL_DISPLAY_NAMES: Record<DifficultyLevel, string> = {
@@ -30,7 +30,6 @@ export const LevelCompletionModal: React.FC<LevelCompletionModalProps> = ({
   unlockedRank,
   onMoveToNextLevel,
   onBackToCategories,
-  onPlayAgain,
 }) => {
   if (!open) return null;
 
@@ -40,7 +39,20 @@ export const LevelCompletionModal: React.FC<LevelCompletionModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4 overflow-y-auto">
-      <div className="w-full max-w-md rounded-3xl bg-white p-6 sm:p-8 text-center shadow-[0_24px_64px_-12px_rgba(15,23,42,0.25)] border border-amber-200/90 ring-8 ring-amber-100/60 my-auto animate-in fade-in zoom-in-95 duration-200 space-y-5">
+      <div className="relative w-full max-w-md rounded-3xl bg-white p-6 sm:p-8 text-center shadow-[0_24px_64px_-12px_rgba(15,23,42,0.25)] border border-amber-200/90 ring-8 ring-amber-100/60 my-auto animate-in fade-in zoom-in-95 duration-200 space-y-5">
+        <CelebrationSprinkles />
+        {/* Small back link at the top */}
+        <div className="relative flex justify-start -mt-3 -ml-3">
+          <button
+            type="button"
+            onClick={onBackToCategories}
+            className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-xs font-bold text-slate-500 hover:bg-slate-100 hover:text-slate-700"
+          >
+            <ArrowLeft className="w-3.5 h-3.5" />
+            <span>Back to Categories</span>
+          </button>
+        </div>
+
         {/* Celebration Stars & Trophy Icon */}
         <div className="flex items-center justify-center gap-2">
           {[1, 2, 3].map((idx) => (
@@ -61,6 +73,9 @@ export const LevelCompletionModal: React.FC<LevelCompletionModalProps> = ({
           <h2 className="font-display font-bold mt-2 text-2xl sm:text-3xl text-slate-900">
             You completed {levelName}!
           </h2>
+          <p className="relative mt-2 font-display text-lg sm:text-xl font-bold text-amber-600">
+            {praiseFor(category + levelName, category === 'Colouring Fun')}
+          </p>
           <p className="mt-1 text-sm sm:text-base font-semibold text-slate-600">
             {level === 'difficult'
               ? `Amazing job! You finished the entire ${category} category and earned top honors.`
@@ -89,38 +104,21 @@ export const LevelCompletionModal: React.FC<LevelCompletionModalProps> = ({
               onClick={onMoveToNextLevel}
               className="btn-tactile w-full min-h-[52px] rounded-2xl bg-gradient-to-r from-amber-400 to-yellow-400 hover:from-amber-500 hover:to-yellow-500 text-slate-950 font-bold text-base flex items-center justify-center gap-2 shadow-[0_4px_14px_rgba(245,158,11,0.35)]"
             >
-              <span>Move to {nextLevelName}</span>
+              <span>Next</span>
               <ArrowRight className="w-5 h-5" />
             </button>
           ) : (
             <button
               type="button"
               onClick={onBackToCategories}
-              className="btn-tactile w-full min-h-[52px] rounded-2xl bg-gradient-to-r from-emerald-400 to-emerald-500 hover:from-emerald-500 hover:to-emerald-600 text-slate-950 font-bold text-base flex items-center justify-center gap-2 shadow-[0_4px_14px_rgba(16,185,129,0.3)]"
+              className="btn-tactile w-full min-h-[52px] rounded-2xl bg-gradient-to-r from-amber-400 to-yellow-400 hover:from-amber-500 hover:to-yellow-500 text-slate-950 font-bold text-base flex items-center justify-center gap-2 shadow-[0_4px_14px_rgba(245,158,11,0.35)]"
             >
-              <span>Back to Categories</span>
-              <CheckCircle2 className="w-5 h-5" />
+              <span>Next</span>
+              <ArrowRight className="w-5 h-5" />
             </button>
           )}
 
-          {level !== 'difficult' && (
-            <button
-              type="button"
-              onClick={onBackToCategories}
-              className="btn-tactile w-full min-h-[46px] rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-sm flex items-center justify-center gap-2 border border-slate-200"
-            >
-              <span>Back to Categories</span>
-            </button>
-          )}
 
-          <button
-            type="button"
-            onClick={onPlayAgain}
-            className="btn-tactile w-full min-h-[44px] rounded-2xl bg-transparent hover:bg-slate-50 text-slate-600 font-semibold text-xs flex items-center justify-center gap-1.5"
-          >
-            <RotateCcw className="w-4 h-4" />
-            <span>Replay this level&apos;s puzzles</span>
-          </button>
         </div>
       </div>
     </div>

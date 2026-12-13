@@ -1,5 +1,6 @@
 import React from 'react';
-import { ArrowLeft, ArrowRight, Award, RotateCcw, Star } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Award, Star } from 'lucide-react';
+import { CelebrationSprinkles, praiseFor } from './Celebration';
 import { RankBadgeItem, StickerItem } from '../types/puzzle';
 
 interface PuzzleVictoryModalProps {
@@ -9,7 +10,7 @@ interface PuzzleVictoryModalProps {
   message: string;
   unlockedSticker?: StickerItem | null;
   unlockedRank?: RankBadgeItem | null;
-  onPlayAgain: () => void;
+  category?: string;
   onNextPuzzle?: () => void;
   nextPuzzleLabel?: string;
   onBack: () => void;
@@ -22,7 +23,7 @@ export const PuzzleVictoryModal: React.FC<PuzzleVictoryModalProps> = ({
   message,
   unlockedSticker,
   unlockedRank,
-  onPlayAgain,
+  category,
   onNextPuzzle,
   nextPuzzleLabel = 'Next Puzzle',
   onBack,
@@ -31,7 +32,20 @@ export const PuzzleVictoryModal: React.FC<PuzzleVictoryModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4 overflow-y-auto">
-      <div className="w-full max-w-sm rounded-3xl bg-white p-6 sm:p-7 text-center shadow-[0_24px_64px_-12px_rgba(15,23,42,0.25)] border border-amber-200/90 ring-8 ring-amber-100/60 my-auto animate-in fade-in zoom-in-95 duration-200">
+      <div className="relative w-full max-w-sm rounded-3xl bg-white p-6 sm:p-7 text-center shadow-[0_24px_64px_-12px_rgba(15,23,42,0.25)] border border-amber-200/90 ring-8 ring-amber-100/60 my-auto animate-in fade-in zoom-in-95 duration-200">
+        <CelebrationSprinkles />
+        {/* Small back link at the top */}
+        <div className="relative flex justify-start -mt-2 -ml-2 mb-1">
+          <button
+            type="button"
+            onClick={onBack}
+            className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-xs font-bold text-slate-500 hover:bg-slate-100 hover:text-slate-700"
+          >
+            <ArrowLeft className="w-3.5 h-3.5" />
+            <span>Back to Category</span>
+          </button>
+        </div>
+
         {/* Animated Celebration Stars */}
         <div className="flex items-center justify-center gap-2.5 pt-1">
           {[1, 2, 3].map((idx) => (
@@ -56,7 +70,10 @@ export const PuzzleVictoryModal: React.FC<PuzzleVictoryModalProps> = ({
         <h2 className="font-display font-bold mt-4 text-2xl sm:text-3xl text-slate-900 leading-tight">
           {title}
         </h2>
-        <p className="mt-1.5 text-sm sm:text-base font-semibold text-slate-600 leading-snug">
+        <p className="relative mt-2 font-display text-lg sm:text-xl font-bold text-amber-600 leading-snug">
+          {praiseFor(title + message, category === 'Colouring Fun')}
+        </p>
+        <p className="mt-1 text-sm sm:text-base font-semibold text-slate-600 leading-snug">
           {message}
         </p>
 
@@ -99,32 +116,16 @@ export const PuzzleVictoryModal: React.FC<PuzzleVictoryModalProps> = ({
 
         {/* Action Buttons */}
         <div className="mt-6 flex flex-col gap-2.5">
-          {onNextPuzzle && (
+          {(
             <button
               type="button"
-              onClick={onNextPuzzle}
+              onClick={onNextPuzzle ?? onBack}
               className="btn-tactile w-full min-h-[48px] rounded-2xl bg-gradient-to-r from-amber-400 to-yellow-400 hover:from-amber-500 hover:to-yellow-500 text-slate-950 font-bold text-base flex items-center justify-center gap-2 shadow-[0_4px_14px_rgba(245,158,11,0.35)]"
             >
-              <span>{nextPuzzleLabel}</span>
+              <span>{onNextPuzzle ? nextPuzzleLabel : 'Next'}</span>
               <ArrowRight className="w-5 h-5" />
             </button>
           )}
-          <button
-            type="button"
-            onClick={onPlayAgain}
-            className="btn-tactile w-full min-h-[48px] rounded-2xl bg-gradient-to-r from-emerald-400 to-emerald-500 hover:from-emerald-500 hover:to-emerald-600 text-slate-950 font-bold text-base flex items-center justify-center gap-2 shadow-[0_4px_14px_rgba(16,185,129,0.3)]"
-          >
-            <RotateCcw className="w-5 h-5" />
-            <span>Play Again</span>
-          </button>
-          <button
-            type="button"
-            onClick={onBack}
-            className="btn-tactile w-full min-h-[48px] rounded-2xl bg-slate-100 text-slate-800 font-bold text-base flex items-center justify-center gap-2 hover:bg-slate-200 border border-slate-200"
-          >
-            <ArrowLeft className="w-5 h-5 text-slate-600" />
-            <span>Back to Category</span>
-          </button>
         </div>
       </div>
     </div>

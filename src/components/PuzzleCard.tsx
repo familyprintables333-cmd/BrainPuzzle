@@ -1,5 +1,5 @@
 import React from 'react';
-import { Globe, Lock, Star, WifiOff } from 'lucide-react';
+import { CheckCircle2, Globe, Lock, WifiOff } from 'lucide-react';
 import { PuzzleItem } from '../types/puzzle';
 import { CATEGORY_CARDS, isPuzzleOfflineReady } from '../data/puzzlesCatalog';
 
@@ -27,6 +27,7 @@ export const PuzzleCard: React.FC<PuzzleCardProps> = ({
   const offlineReady = isPuzzleOfflineReady(puzzle);
   const needsInternetNow = !isOnline && !offlineReady;
   const categoryLabel = CATEGORY_TITLES[puzzle.category] ?? puzzle.category;
+  const isCompleted = earnedStars > 0;
 
   return (
     <div
@@ -65,15 +66,21 @@ export const PuzzleCard: React.FC<PuzzleCardProps> = ({
             }`}
           />
 
-          {/* Frosted Offline or Online Tag */}
-          <span
-            className={`absolute top-2.5 left-2.5 glass-pill px-2.5 py-1 text-[11px] font-bold rounded-xl shadow-xs inline-flex items-center gap-1 ${
-              offlineReady ? 'text-slate-900' : 'text-sky-700'
-            }`}
-          >
-            {!offlineReady && <Globe className="w-3 h-3 text-sky-500" />}
-            <span>{offlineReady ? 'Offline Ready' : 'Online'}</span>
-          </span>
+          {/* Online tag only when internet is needed */}
+          {!offlineReady && (
+            <span className="absolute top-2.5 left-2.5 glass-pill px-2.5 py-1 text-[11px] font-bold rounded-xl shadow-xs inline-flex items-center gap-1 text-sky-700">
+              <Globe className="w-3 h-3 text-sky-500" />
+              <span>Online</span>
+            </span>
+          )}
+
+          {/* Completed badge */}
+          {isCompleted && !isLocked && (
+            <span className="absolute top-2.5 right-2.5 inline-flex items-center gap-1 rounded-xl bg-emerald-500 px-2.5 py-1 text-[11px] font-bold text-white shadow-md">
+              <CheckCircle2 className="w-3.5 h-3.5" />
+              <span>Completed</span>
+            </span>
+          )}
 
           {/* Locked Frost Overlay */}
           {isLocked && (
@@ -116,10 +123,13 @@ export const PuzzleCard: React.FC<PuzzleCardProps> = ({
               <span className="text-slate-700 font-bold">{categoryLabel}</span>
             </div>
 
-            {earnedStars > 0 ? (
-              <span className="inline-flex items-center gap-1 font-bold text-amber-800 tabular-nums shrink-0 bg-amber-50 border border-amber-200/80 px-2 py-0.5 rounded-lg shadow-xs">
-                <Star className="w-3 h-3 fill-yellow-400 text-yellow-500" />
-                <span>{earnedStars}/3</span>
+            {isCompleted ? (
+              <span className="inline-flex items-center gap-1.5 shrink-0">
+                <span className="text-amber-500 text-sm leading-none tracking-tight" aria-label="3 stars earned">★★★</span>
+                <span className="inline-flex items-center gap-1 font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-lg shadow-xs">
+                  <CheckCircle2 className="w-3 h-3" />
+                  <span>Completed</span>
+                </span>
               </span>
             ) : (
               <span className="text-[11px] text-slate-400 font-medium">Ready</span>

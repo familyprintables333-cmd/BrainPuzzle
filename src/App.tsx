@@ -304,19 +304,7 @@ export default function App() {
               />
 
               {/* Status Badges Overlay */}
-              <div className="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-between gap-1.5 pointer-events-none">
-                <span
-                  className="glass-pill rounded-xl px-2.5 py-1 text-xs font-bold inline-flex items-center gap-1 bg-white/95 text-slate-900 shadow-xs"
-                >
-                  {cat.offlineAlways ? (
-                    <span>Offline Ready</span>
-                  ) : (
-                    <>
-                      <Check className="w-3.5 h-3.5 text-sky-600" />
-                      <span>Basic Offline</span>
-                    </>
-                  )}
-                </span>
+              <div className="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-end gap-1.5 pointer-events-none">
 
                 <span className="glass-pill rounded-xl px-2.5 py-1 text-xs font-bold bg-white/95 text-slate-900 shadow-xs tabular-nums">
                   {totalDone}/{totalInCategory}
