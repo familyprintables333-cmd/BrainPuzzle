@@ -386,7 +386,6 @@ export const HomeFooter: React.FC<HomeFooterProps> = ({ onNavigateTab }) => {
   const links: { tab: NavTab; label: string }[] = [
     { tab: 'home', label: 'Home' },
     { tab: 'puzzles', label: 'Puzzles' },
-    { tab: 'favourites', label: 'Favourites' },
     { tab: 'settings', label: 'Settings' },
   ];
 

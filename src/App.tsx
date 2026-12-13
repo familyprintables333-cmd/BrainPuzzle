@@ -855,12 +855,11 @@ export default function App() {
         aria-label="Main navigation"
         className="fixed bottom-0 left-0 right-0 z-40 bg-white/92 backdrop-blur-xl border-t border-slate-200/80 shadow-[0_-8px_24px_-4px_rgba(56,189,248,0.08)] pb-safe"
       >
-        <div className="max-w-xl mx-auto grid grid-cols-4 items-center h-16 px-3 gap-1">
+        <div className="max-w-xl mx-auto grid grid-cols-3 items-center h-16 px-3 gap-1">
           {(
             [
               { id: 'home', label: 'Home', Icon: Home },
               { id: 'puzzles', label: 'Puzzles', Icon: Puzzle },
-              { id: 'favourites', label: 'Favourites', Icon: Heart },
               { id: 'settings', label: 'Settings', Icon: Settings },
             ] as { id: NavTab; label: string; Icon: typeof Home }[]
           ).map(({ id, label, Icon }) => {
