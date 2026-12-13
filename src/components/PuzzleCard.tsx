@@ -76,7 +76,7 @@ export const PuzzleCard: React.FC<PuzzleCardProps> = ({
 
           {/* Completed badge */}
           {isCompleted && !isLocked && (
-            <span className="absolute top-2.5 right-2.5 inline-flex items-center gap-1 rounded-xl bg-emerald-500 px-2.5 py-1 text-[11px] font-bold text-white shadow-md">
+            <span className="completed-badge absolute top-2.5 right-2.5 inline-flex items-center gap-1 overflow-hidden rounded-xl bg-emerald-500 px-2.5 py-1 text-[11px] font-bold text-white shadow-md">
               <CheckCircle2 className="w-3.5 h-3.5" />
               <span>Completed</span>
             </span>
@@ -126,10 +126,7 @@ export const PuzzleCard: React.FC<PuzzleCardProps> = ({
             {isCompleted ? (
               <span className="inline-flex items-center gap-1.5 shrink-0">
                 <span className="text-amber-500 text-sm leading-none tracking-tight" aria-label="3 stars earned">★★★</span>
-                <span className="inline-flex items-center gap-1 font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-lg shadow-xs">
-                  <CheckCircle2 className="w-3 h-3" />
-                  <span>Completed</span>
-                </span>
+                <span className="text-emerald-500 text-sm font-black leading-none tracking-[-0.18em]" aria-label="Completed">✓✓</span>
               </span>
             ) : (
               <span className="text-[11px] text-slate-400 font-medium">Ready</span>

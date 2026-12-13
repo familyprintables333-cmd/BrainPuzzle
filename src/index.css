@@ -189,3 +189,23 @@ input[type="search"]::-webkit-search-cancel-button {
 @media (prefers-reduced-motion: reduce) {
   .celebration-sprinkle, .celebration-star { animation: none !important; opacity: 0.7; }
 }
+
+/* Completed badge: gentle pop + shine */
+.completed-badge { animation: completed-pop 0.7s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.completed-badge::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,0.55) 50%, transparent 70%);
+  transform: translateX(-120%); animation: completed-shine 2.6s ease-in-out 0.5s infinite;
+}
+@keyframes completed-pop {
+  0% { transform: scale(0.6); opacity: 0; }
+  60% { transform: scale(1.12); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes completed-shine {
+  0%, 55% { transform: translateX(-120%); }
+  85%, 100% { transform: translateX(120%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .completed-badge, .completed-badge::after { animation: none !important; }
+}
