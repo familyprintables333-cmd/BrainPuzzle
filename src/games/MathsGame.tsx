@@ -5,6 +5,7 @@ import { soundFX, stopSpeaking } from '../utils/sound';
 
 interface MathsGameProps {
   puzzleId: string;
+  packIndex?: number;
   variantSeed: number;
   level: DifficultyLevel;
   soundEnabled: boolean;
@@ -174,6 +175,41 @@ const MATHS_QUESTIONS_BY_LEVEL: Record<DifficultyLevel, QuestionItem[]> = {
       correctIndex: 0,
       explanation: 'It is 3 o\'clock!',
     },
+    {
+      prompt: 'What is 9 + 6 = ?',
+      visual: { type: 'addition', item: 'pineapple', count: 9, countB: 6 },
+      options: ['14', '15', '16', '13'],
+      correctIndex: 1,
+      explanation: '9 pineapples + 6 pineapples = 15 pineapples!',
+    },
+    {
+      prompt: 'What is 14 - 6 = ?',
+      visual: { type: 'repeat', item: 'crab', count: 8 },
+      options: ['7', '8', '9', '6'],
+      correctIndex: 1,
+      explanation: '14 - 6 = 8 little beach crabs!',
+    },
+    {
+      prompt: 'Double 6 avocados (6 + 6) = ?',
+      visual: { type: 'addition', item: 'avocado', count: 6, countB: 6 },
+      options: ['10', '11', '12', '14'],
+      correctIndex: 2,
+      explanation: '6 avocados + 6 avocados = 12 green avocados!',
+    },
+    {
+      prompt: 'Skip counting by 2: 12, 14, 16, _',
+      visual: { type: 'repeat', item: 'scooter', count: 4 },
+      options: ['17', '18', '19', '20'],
+      correctIndex: 1,
+      explanation: 'Adding 2 each step gives 18!',
+    },
+    {
+      prompt: 'Which number is odd? 4, 8, 11, or 14',
+      visual: { type: 'single', item: 'pumpkin' },
+      options: ['4', '8', '11', '14'],
+      correctIndex: 2,
+      explanation: '11 is an odd number while 4, 8, and 14 are even!',
+    },
   ],
   difficult: [
     {
@@ -246,17 +282,90 @@ const MATHS_QUESTIONS_BY_LEVEL: Record<DifficultyLevel, QuestionItem[]> = {
       correctIndex: 1,
       explanation: '10 × 7 = 70!',
     },
+    {
+      prompt: 'Addition: What is 56 + 27 = ?',
+      visual: { type: 'single', item: 'violin' },
+      options: ['73', '83', '84', '79'],
+      correctIndex: 1,
+      explanation: '50 + 20 = 70, and 6 + 7 = 13. So 56 + 27 = 83!',
+    },
+    {
+      prompt: 'Subtraction: What is 92 - 38 = ?',
+      visual: { type: 'single', item: 'tractor' },
+      options: ['54', '56', '64', '44'],
+      correctIndex: 0,
+      explanation: '92 - 30 = 62, and 62 - 8 = 54!',
+    },
+    {
+      prompt: 'Multiplication table: 3 × 7 = ?',
+      visual: { type: 'repeat', item: 'telescope', count: 7 },
+      options: ['18', '21', '24', '27'],
+      correctIndex: 1,
+      explanation: '3 groups of 7 equals 21!',
+    },
+    {
+      prompt: 'Multiplication table: 4 × 6 = ?',
+      visual: { type: 'repeat', item: 'lantern', count: 6 },
+      options: ['20', '22', '24', '28'],
+      correctIndex: 2,
+      explanation: '4 × 6 = 24 glowing lanterns!',
+    },
+    {
+      prompt: 'Share 18 shells equally among 3 kids (18 ÷ 3) = ?',
+      visual: { type: 'repeat', item: 'submarine', count: 6 },
+      options: ['5', '6', '7', '9'],
+      correctIndex: 1,
+      explanation: '18 ÷ 3 = 6 shells for each child!',
+    },
+    {
+      prompt: 'A baker made 24 croissants and sold 9. How many left?',
+      visual: { type: 'single', item: 'croissant' },
+      options: ['14', '15', '16', '13'],
+      correctIndex: 1,
+      explanation: '24 - 9 = 15 warm croissants left!',
+    },
+    {
+      prompt: 'How many sides does a pentagon have?',
+      visual: { type: 'single', item: 'flamingo' },
+      options: ['4', '5', '6', '8'],
+      correctIndex: 1,
+      explanation: 'A pentagon always has 5 straight sides!',
+    },
+    {
+      prompt: 'Missing number sequence: 35, 42, 49, _',
+      visual: { type: 'repeat', item: 'windmill', count: 4 },
+      options: ['54', '56', '58', '63'],
+      correctIndex: 1,
+      explanation: 'Counting up by 7 each step gives 56!',
+    },
+    {
+      prompt: 'What is half of 30? (30 ÷ 2)',
+      visual: { type: 'compare', item: 'whale', count: 5, countB: 5, labelA: 'Half (15)', labelB: 'Half (15)' },
+      options: ['12', '14', '15', '16'],
+      correctIndex: 2,
+      explanation: 'Half of 30 is 15!',
+    },
+    {
+      prompt: '3 squirrels find 8 acorns each. How many acorns in all?',
+      visual: { type: 'repeat', item: 'acorn', count: 8 },
+      options: ['21', '24', '27', '18'],
+      correctIndex: 1,
+      explanation: '3 × 8 = 24 crunchy acorns in total!',
+    },
   ],
 };
 
 export const MathsGame: React.FC<MathsGameProps> = ({
+  packIndex,
   variantSeed,
   level,
   soundEnabled,
   onComplete,
 }) => {
   const list = MATHS_QUESTIONS_BY_LEVEL[level];
-  const qIndex = variantSeed % list.length;
+  const levelOffset = level === 'basic' ? 0 : level === 'intermediate' ? 10 : 25;
+  const rawIndex = packIndex !== undefined ? packIndex - 1 : Math.max(0, variantSeed - levelOffset);
+  const qIndex = rawIndex % list.length;
   const question = list[qIndex];
 
   const [selectedOpt, setSelectedOpt] = useState<number | null>(null);
@@ -274,7 +383,7 @@ export const MathsGame: React.FC<MathsGameProps> = ({
     setSelectedOpt(null);
     setIsCorrect(null);
     setAttempts(0);
-  }, [variantSeed, level]);
+  }, [packIndex, variantSeed, level]);
 
   const handleSelect = (idx: number) => {
     if (isCorrect === true) return;

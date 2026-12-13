@@ -1,6 +1,6 @@
 import { DifficultyLevel } from '../types/puzzle';
 
-// 1. Memory Match — 30 unique themed decks (0..9 Basic 4 pairs, 10..19 Interm 6 pairs, 20..29 Difficult 8 pairs)
+// 1. Memory Match — 45 unique themed decks (0..9 Basic 4 pairs, 10..24 Interm 6 pairs, 25..44 Difficult 8 pairs)
 export const MEMORY_POOLS: string[][] = [
   // Basic (0..9) — 4 pairs each
   ['cow', 'duck', 'frog', 'rabbit'],
@@ -14,7 +14,7 @@ export const MEMORY_POOLS: string[][] = [
   ['cake', 'cupcake', 'donut', 'cherry'],
   ['rocket', 'helicopter', 'airplane', 'balloon'],
 
-  // Intermediate (10..19) — 6 pairs each
+  // Intermediate (10..24) — 6 pairs each
   ['cat', 'dog', 'cow', 'duck', 'frog', 'rabbit'],
   ['apple', 'banana', 'orange', 'strawberry', 'pear', 'cherry'],
   ['car', 'bus', 'train', 'fire_truck', 'bicycle', 'sailboat'],
@@ -25,8 +25,13 @@ export const MEMORY_POOLS: string[][] = [
   ['butterfly', 'bee', 'ladybug', 'snail', 'flower', 'carrot'],
   ['cake', 'cupcake', 'donut', 'apple', 'banana', 'grapes'],
   ['rocket', 'airplane', 'helicopter', 'balloon', 'kite', 'star'],
+  ['koala', 'hedgehog', 'squirrel', 'deer', 'acorn', 'mushroom'],
+  ['whale', 'crab', 'seahorse', 'submarine', 'dolphin', 'clownfish'],
+  ['pineapple', 'avocado', 'plum', 'croissant', 'milk', 'apple'],
+  ['scooter', 'skateboard', 'tractor', 'windmill', 'bicycle', 'car'],
+  ['trumpet', 'violin', 'paintbrush', 'trophy', 'guitar', 'drum'],
 
-  // Difficult (20..29) — 8 pairs each
+  // Difficult (25..44) — 8 pairs each
   ['lion', 'elephant', 'giraffe', 'zebra', 'panda', 'bear', 'fox', 'dinosaur'],
   ['clownfish', 'dolphin', 'octopus', 'turtle', 'penguin', 'duck', 'frog', 'sailboat'],
   ['apple', 'banana', 'orange', 'strawberry', 'watermelon', 'grapes', 'pear', 'cherry'],
@@ -37,9 +42,19 @@ export const MEMORY_POOLS: string[][] = [
   ['cake', 'cupcake', 'donut', 'cherry', 'apple', 'strawberry', 'pear', 'orange'],
   ['castle', 'crown', 'guitar', 'drum', 'teddy', 'book', 'kite', 'balloon'],
   ['penguin', 'snowman', 'bear', 'owl', 'moon', 'star', 'tree', 'fox'],
+  ['tent', 'backpack', 'lantern', 'compass', 'telescope', 'fox', 'owl', 'bear'],
+  ['crab', 'whale', 'seahorse', 'submarine', 'dolphin', 'octopus', 'turtle', 'sailboat'],
+  ['koala', 'flamingo', 'deer', 'hedgehog', 'squirrel', 'panda', 'lion', 'giraffe'],
+  ['croissant', 'milk', 'pineapple', 'avocado', 'plum', 'pumpkin', 'cake', 'cupcake'],
+  ['tractor', 'windmill', 'acorn', 'pumpkin', 'cow', 'duck', 'carrot', 'pear'],
+  ['trumpet', 'violin', 'guitar', 'drum', 'trophy', 'crown', 'castle', 'star'],
+  ['key', 'clock', 'magnet', 'paintbrush', 'book', 'teddy', 'backpack', 'lantern'],
+  ['scooter', 'skateboard', 'bicycle', 'car', 'bus', 'train', 'airplane', 'helicopter'],
+  ['flamingo', 'penguin', 'duck', 'bird', 'owl', 'butterfly', 'bee', 'ladybug'],
+  ['telescope', 'rocket', 'moon', 'star', 'sun', 'rainbow', 'compass', 'balloon'],
 ];
 
-// 2. Spot the Difference — 30 distinct verified object-patch packs (3 Basic, 5 Interm, 7 Difficult)
+// 2. Spot the Difference — 45 distinct verified object-patch packs (3 Basic, 5 Interm, 7 Difficult)
 export interface SpotDiffPatch {
   id: string;
   x: number;
@@ -194,8 +209,48 @@ export const SPOT_DIFFS_BY_PACK: SpotDiffPatch[][] = [
     { id: 's19-4', x: 54, y: 75, rx: 9, ry: 10, filter: 'hue-rotate(115deg) saturate(1.9)', label: 'Tent door' },
     { id: 's19-5', x: 45, y: 15, rx: 11, ry: 9, filter: 'hue-rotate(220deg) saturate(2)', label: 'Night stars' },
   ],
+  // 20: scene3_spot_toy_workshop
+  [
+    { id: 's30-1', x: 52, y: 17, rx: 11, ry: 10, filter: 'hue-rotate(170deg) saturate(1.9)', label: 'Red biplane' },
+    { id: 's30-2', x: 32, y: 76, rx: 11, ry: 11, filter: 'hue-rotate(140deg) saturate(1.9)', label: 'Blue dump truck' },
+    { id: 's30-3', x: 62, y: 86, rx: 12, ry: 9, filter: 'hue-rotate(200deg) saturate(1.9)', label: 'Pastel xylophone' },
+    { id: 's30-4', x: 77, y: 50, rx: 11, ry: 12, filter: 'hue-rotate(120deg) saturate(1.9)', label: 'Teddy bear' },
+    { id: 's30-5', x: 60, y: 62, rx: 11, ry: 10, filter: 'hue-rotate(155deg) saturate(1.9)', label: 'Toy locomotive' },
+  ],
+  // 21: scene3_spot_pirate_dock
+  [
+    { id: 's31-1', x: 41, y: 9, rx: 8, ry: 8, filter: 'hue-rotate(175deg) saturate(2)', label: 'Pirate skull flag' },
+    { id: 's31-2', x: 34, y: 28, rx: 11, ry: 11, filter: 'hue-rotate(140deg) saturate(1.9)', label: 'Pirate ship sail' },
+    { id: 's31-3', x: 57, y: 61, rx: 13, ry: 12, filter: 'hue-rotate(195deg) saturate(1.9)', label: 'Treasure chest' },
+    { id: 's31-4', x: 76, y: 26, rx: 9, ry: 13, filter: 'hue-rotate(120deg) saturate(1.9)', label: 'Striped lighthouse' },
+    { id: 's31-5', x: 65, y: 34, rx: 8, ry: 8, filter: 'hue-rotate(210deg) saturate(1.9)', label: 'White seagull' },
+  ],
+  // 22: scene3_spot_meadow_picnic
+  [
+    { id: 's32-1', x: 25, y: 19, rx: 10, ry: 11, filter: 'hue-rotate(165deg) saturate(1.9)', label: 'Yellow balloon' },
+    { id: 's32-2', x: 39, y: 13, rx: 10, ry: 11, filter: 'hue-rotate(135deg) saturate(2)', label: 'Red balloon' },
+    { id: 's32-3', x: 46, y: 44, rx: 14, ry: 13, filter: 'hue-rotate(195deg) saturate(1.9)', label: 'Picnic basket' },
+    { id: 's32-4', x: 62, y: 58, rx: 11, ry: 11, filter: 'hue-rotate(120deg) saturate(2)', label: 'Blue teapot' },
+    { id: 's32-5', x: 84, y: 44, rx: 10, ry: 12, filter: 'hue-rotate(215deg) saturate(1.9)', label: 'White bunny' },
+  ],
+  // 23: scene3_spot_harbor_pier
+  [
+    { id: 's33-1', x: 13, y: 24, rx: 9, ry: 14, filter: 'hue-rotate(170deg) saturate(1.9)', label: 'Red lighthouse' },
+    { id: 's33-2', x: 56, y: 33, rx: 9, ry: 11, filter: 'hue-rotate(135deg) saturate(2)', label: 'Tugboat funnel' },
+    { id: 's33-3', x: 37, y: 59, rx: 14, ry: 12, filter: 'hue-rotate(195deg) saturate(1.9)', label: 'Blue tug hull' },
+    { id: 's33-4', x: 71, y: 72, rx: 10, ry: 11, filter: 'hue-rotate(120deg) saturate(2)', label: 'Orange lifebuoy' },
+    { id: 's33-5', x: 83, y: 20, rx: 10, ry: 9, filter: 'hue-rotate(155deg) saturate(1.9)', label: 'Flying pelican' },
+  ],
+  // 24: scene3_spot_farm_tractor
+  [
+    { id: 's34-1', x: 35, y: 32, rx: 14, ry: 13, filter: 'hue-rotate(165deg) saturate(1.9)', label: 'Red barn' },
+    { id: 's34-2', x: 66, y: 56, rx: 15, ry: 14, filter: 'hue-rotate(135deg) saturate(2)', label: 'Blue tractor' },
+    { id: 's34-3', x: 21, y: 56, rx: 11, ry: 12, filter: 'hue-rotate(195deg) saturate(1.9)', label: 'Brown pony' },
+    { id: 's34-4', x: 45, y: 74, rx: 10, ry: 11, filter: 'hue-rotate(120deg) saturate(2)', label: 'Woolly sheep' },
+    { id: 's34-5', x: 84, y: 74, rx: 9, ry: 10, filter: 'hue-rotate(210deg) saturate(1.9)', label: 'Red hen' },
+  ],
 
-  // Difficult 20..29 (7 diffs each)
+  // Difficult 25..44 (7 diffs each)
   // 20: scene_moon_base
   [
     { id: 's20-1', x: 16, y: 61, rx: 11, ry: 10, filter: 'hue-rotate(160deg) saturate(1.9)', label: 'Moon rover' },
@@ -296,9 +351,109 @@ export const SPOT_DIFFS_BY_PACK: SpotDiffPatch[][] = [
     { id: 's29-6', x: 60, y: 55, rx: 9, ry: 12, filter: 'hue-rotate(155deg) saturate(2)', label: 'Blue tent stripe' },
     { id: 's29-7', x: 20, y: 62, rx: 9, ry: 10, filter: 'hue-rotate(180deg) saturate(2)', label: 'Circus lights' },
   ],
+  // 35: scene3_spot_music_stage
+  [
+    { id: 's35-1', x: 20, y: 68, rx: 9, ry: 14, filter: 'hue-rotate(165deg) saturate(1.9)', label: 'Acoustic guitar' },
+    { id: 's35-2', x: 27, y: 45, rx: 10, ry: 10, filter: 'hue-rotate(135deg) saturate(2)', label: 'Brass tambourine' },
+    { id: 's35-3', x: 62, y: 46, rx: 13, ry: 13, filter: 'hue-rotate(195deg) saturate(1.9)', label: 'Stage piano' },
+    { id: 's35-4', x: 74, y: 72, rx: 11, ry: 11, filter: 'hue-rotate(120deg) saturate(2)', label: 'Stage drum' },
+    { id: 's35-5', x: 25, y: 18, rx: 8, ry: 8, filter: 'hue-rotate(215deg) saturate(2)', label: 'Star banner' },
+    { id: 's35-6', x: 45, y: 10, rx: 12, ry: 7, filter: 'hue-rotate(150deg) saturate(1.9)', label: 'Stage arch' },
+    { id: 's35-7', x: 88, y: 28, rx: 8, ry: 10, filter: 'hue-rotate(180deg) saturate(2)', label: 'Party balloon' },
+  ],
+  // 36: scene3_spot_arctic_walrus
+  [
+    { id: 's36-1', x: 26, y: 46, rx: 14, ry: 13, filter: 'hue-rotate(165deg) saturate(1.9)', label: 'Friendly walrus' },
+    { id: 's36-2', x: 74, y: 36, rx: 14, ry: 13, filter: 'hue-rotate(135deg) saturate(2)', label: 'Snow igloo' },
+    { id: 's36-3', x: 26, y: 80, rx: 14, ry: 11, filter: 'hue-rotate(195deg) saturate(1.9)', label: 'Front striped sled' },
+    { id: 's36-4', x: 53, y: 62, rx: 9, ry: 11, filter: 'hue-rotate(120deg) saturate(2)', label: 'Middle penguin' },
+    { id: 's36-5', x: 76, y: 72, rx: 9, ry: 10, filter: 'hue-rotate(215deg) saturate(2)', label: 'Front penguin' },
+    { id: 's36-6', x: 88, y: 54, rx: 8, ry: 10, filter: 'hue-rotate(150deg) saturate(1.9)', label: 'Right penguin' },
+    { id: 's36-7', x: 50, y: 10, rx: 14, ry: 8, filter: 'hue-rotate(180deg) saturate(2)', label: 'Aurora sky' },
+  ],
+  // 37: scene3_spot_mountain_camp
+  [
+    { id: 's37-1', x: 35, y: 52, rx: 15, ry: 15, filter: 'hue-rotate(165deg) saturate(1.9)', label: 'Striped tent' },
+    { id: 's37-2', x: 17, y: 71, rx: 10, ry: 13, filter: 'hue-rotate(135deg) saturate(2)', label: 'Red backpack' },
+    { id: 's37-3', x: 59, y: 77, rx: 10, ry: 11, filter: 'hue-rotate(195deg) saturate(1.9)', label: 'Campfire flame' },
+    { id: 's37-4', x: 84, y: 56, rx: 10, ry: 11, filter: 'hue-rotate(120deg) saturate(2)', label: 'Smiling raccoon' },
+    { id: 's37-5', x: 65, y: 28, rx: 10, ry: 14, filter: 'hue-rotate(215deg) saturate(2)', label: 'Pine tree' },
+    { id: 's37-6', x: 20, y: 10, rx: 10, ry: 7, filter: 'hue-rotate(150deg) saturate(1.9)', label: 'Left cloud' },
+    { id: 's37-7', x: 25, y: 82, rx: 8, ry: 6, filter: 'hue-rotate(180deg) saturate(2)', label: 'Rolled sleeping mat' },
+  ],
+  // 38: scene3_spot_koala_carnival
+  [
+    { id: 's38-1', x: 20, y: 60, rx: 11, ry: 11, filter: 'hue-rotate(165deg) saturate(1.9)', label: 'Koala bear' },
+    { id: 's38-2', x: 48, y: 38, rx: 12, ry: 12, filter: 'hue-rotate(135deg) saturate(2)', label: 'Garden windmill' },
+    { id: 's38-3', x: 78, y: 64, rx: 11, ry: 11, filter: 'hue-rotate(195deg) saturate(1.9)', label: 'Park scooter' },
+    { id: 's38-4', x: 20, y: 24, rx: 10, ry: 10, filter: 'hue-rotate(120deg) saturate(2)', label: 'Sky balloon' },
+    { id: 's38-5', x: 48, y: 76, rx: 10, ry: 10, filter: 'hue-rotate(215deg) saturate(2)', label: 'Gold trophy' },
+    { id: 's38-6', x: 76, y: 30, rx: 10, ry: 10, filter: 'hue-rotate(150deg) saturate(1.9)', label: 'Orange pumpkin' },
+    { id: 's38-7', x: 82, y: 86, rx: 8, ry: 8, filter: 'hue-rotate(180deg) saturate(2)', label: 'Milk bottle' },
+  ],
+  // 39: scene3_spot_coral_expedition
+  [
+    { id: 's39-1', x: 24, y: 42, rx: 13, ry: 13, filter: 'hue-rotate(165deg) saturate(1.9)', label: 'Yellow submarine' },
+    { id: 's39-2', x: 74, y: 26, rx: 12, ry: 12, filter: 'hue-rotate(135deg) saturate(2)', label: 'Blue whale' },
+    { id: 's39-3', x: 18, y: 78, rx: 10, ry: 10, filter: 'hue-rotate(195deg) saturate(1.9)', label: 'Coral seahorse' },
+    { id: 's39-4', x: 50, y: 80, rx: 10, ry: 10, filter: 'hue-rotate(120deg) saturate(2)', label: 'Beach crab' },
+    { id: 's39-5', x: 52, y: 48, rx: 9, ry: 9, filter: 'hue-rotate(215deg) saturate(2)', label: 'Striped clownfish' },
+    { id: 's39-6', x: 82, y: 58, rx: 10, ry: 10, filter: 'hue-rotate(150deg) saturate(1.9)', label: 'Sea turtle' },
+    { id: 's39-7', x: 82, y: 84, rx: 9, ry: 9, filter: 'hue-rotate(180deg) saturate(2)', label: 'Brass compass' },
+  ],
+  // 40: scene3_spot_orchestra_meadow
+  [
+    { id: 's40-1', x: 20, y: 58, rx: 11, ry: 11, filter: 'hue-rotate(165deg) saturate(1.9)', label: 'Wooden violin' },
+    { id: 's40-2', x: 48, y: 36, rx: 11, ry: 11, filter: 'hue-rotate(135deg) saturate(2)', label: 'Golden trumpet' },
+    { id: 's40-3', x: 78, y: 56, rx: 11, ry: 11, filter: 'hue-rotate(195deg) saturate(1.9)', label: 'Acoustic guitar' },
+    { id: 's40-4', x: 48, y: 76, rx: 10, ry: 10, filter: 'hue-rotate(120deg) saturate(2)', label: 'Parade drum' },
+    { id: 's40-5', x: 20, y: 24, rx: 10, ry: 10, filter: 'hue-rotate(215deg) saturate(2)', label: 'Pink flamingo' },
+    { id: 's40-6', x: 80, y: 84, rx: 9, ry: 9, filter: 'hue-rotate(150deg) saturate(1.9)', label: 'Little hedgehog' },
+    { id: 's40-7', x: 76, y: 24, rx: 9, ry: 9, filter: 'hue-rotate(180deg) saturate(2)', label: 'Artist brush' },
+  ],
+  // 41: scene3_spot_fruit_fiesta
+  [
+    { id: 's41-1', x: 22, y: 56, rx: 11, ry: 11, filter: 'hue-rotate(165deg) saturate(1.9)', label: 'Sunny pineapple' },
+    { id: 's41-2', x: 50, y: 46, rx: 10, ry: 10, filter: 'hue-rotate(135deg) saturate(2)', label: 'Green avocado' },
+    { id: 's41-3', x: 78, y: 58, rx: 11, ry: 11, filter: 'hue-rotate(195deg) saturate(1.9)', label: 'Golden croissant' },
+    { id: 's41-4', x: 22, y: 84, rx: 9, ry: 9, filter: 'hue-rotate(120deg) saturate(2)', label: 'Purple plum' },
+    { id: 's41-5', x: 50, y: 80, rx: 10, ry: 10, filter: 'hue-rotate(215deg) saturate(2)', label: 'Red strawberry' },
+    { id: 's41-6', x: 80, y: 84, rx: 10, ry: 10, filter: 'hue-rotate(150deg) saturate(1.9)', label: 'Watermelon slice' },
+    { id: 's41-7', x: 26, y: 24, rx: 9, ry: 9, filter: 'hue-rotate(180deg) saturate(2)', label: 'Buzzing honeybee' },
+  ],
+  // 42: scene3_spot_night_observatory
+  [
+    { id: 's42-1', x: 24, y: 54, rx: 12, ry: 12, filter: 'hue-rotate(165deg) saturate(1.9)', label: 'Brass telescope' },
+    { id: 's42-2', x: 52, y: 74, rx: 10, ry: 10, filter: 'hue-rotate(135deg) saturate(2)', label: 'Camp lantern' },
+    { id: 's42-3', x: 78, y: 58, rx: 12, ry: 12, filter: 'hue-rotate(195deg) saturate(1.9)', label: 'Explorer tent' },
+    { id: 's42-4', x: 22, y: 22, rx: 10, ry: 10, filter: 'hue-rotate(120deg) saturate(2)', label: 'Night owl' },
+    { id: 's42-5', x: 54, y: 28, rx: 10, ry: 10, filter: 'hue-rotate(215deg) saturate(2)', label: 'Space rocket' },
+    { id: 's42-6', x: 22, y: 84, rx: 10, ry: 10, filter: 'hue-rotate(150deg) saturate(1.9)', label: 'Trail backpack' },
+    { id: 's42-7', x: 82, y: 84, rx: 9, ry: 9, filter: 'hue-rotate(180deg) saturate(2)', label: 'Red magnet' },
+  ],
+  // 43: scene3_spot_autumn_woodland
+  [
+    { id: 's43-1', x: 22, y: 54, rx: 12, ry: 12, filter: 'hue-rotate(165deg) saturate(1.9)', label: 'Woodland deer' },
+    { id: 's43-2', x: 52, y: 46, rx: 11, ry: 11, filter: 'hue-rotate(135deg) saturate(2)', label: 'Acorn squirrel' },
+    { id: 's43-3', x: 80, y: 82, rx: 10, ry: 10, filter: 'hue-rotate(195deg) saturate(1.9)', label: 'Oak acorn' },
+    { id: 's43-4', x: 52, y: 80, rx: 10, ry: 10, filter: 'hue-rotate(120deg) saturate(2)', label: 'Harvest pumpkin' },
+    { id: 's43-5', x: 20, y: 82, rx: 10, ry: 10, filter: 'hue-rotate(215deg) saturate(2)', label: 'Spotted mushroom' },
+    { id: 's43-6', x: 78, y: 52, rx: 11, ry: 11, filter: 'hue-rotate(150deg) saturate(1.9)', label: 'Red forest fox' },
+    { id: 's43-7', x: 26, y: 22, rx: 9, ry: 9, filter: 'hue-rotate(180deg) saturate(2)', label: 'Forest songbird' },
+  ],
+  // 44: scene3_spot_castle_courtyard
+  [
+    { id: 's44-1', x: 24, y: 46, rx: 13, ry: 13, filter: 'hue-rotate(165deg) saturate(1.9)', label: 'Royal castle' },
+    { id: 's44-2', x: 52, y: 78, rx: 10, ry: 10, filter: 'hue-rotate(135deg) saturate(2)', label: 'Golden key' },
+    { id: 's44-3', x: 78, y: 34, rx: 10, ry: 10, filter: 'hue-rotate(195deg) saturate(1.9)', label: 'Castle clock' },
+    { id: 's44-4', x: 52, y: 28, rx: 10, ry: 10, filter: 'hue-rotate(120deg) saturate(2)', label: 'Gem crown' },
+    { id: 's44-5', x: 78, y: 66, rx: 11, ry: 11, filter: 'hue-rotate(215deg) saturate(2)', label: 'Cool skateboard' },
+    { id: 's44-6', x: 20, y: 82, rx: 10, ry: 10, filter: 'hue-rotate(150deg) saturate(1.9)', label: 'Storybook' },
+    { id: 's44-7', x: 80, y: 86, rx: 10, ry: 10, filter: 'hue-rotate(180deg) saturate(2)', label: 'Friendly dino' },
+  ],
 ];
 
-// 3. Mazes — 30 distinct player/goal pairs & palettes + verified BFS-solvable grid builder
+// 3. Mazes — 45 distinct player/goal pairs & palettes + verified BFS-solvable grid builder
 export function generateMazeGrid(level: DifficultyLevel, variantSeed: number): number[][] {
   const size = level === 'basic' ? 5 : level === 'intermediate' ? 7 : 9;
   const grid: number[][] = Array.from({ length: size }, () => Array(size).fill(1));
@@ -373,8 +528,13 @@ export const MAZE_ACTOR_PAIRS: {
   { player: 'turtle', goal: 'watermelon', bg: '#ECFDF5', wall: '#10B981', wallShade: '#047857' },
   { player: 'snail', goal: 'strawberry', bg: '#FFF1F2', wall: '#F43F5E', wallShade: '#BE123C' },
   { player: 'bicycle', goal: 'kite', bg: '#F0FDF4', wall: '#22C55E', wallShade: '#15803D' },
+  { player: 'koala', goal: 'windmill', bg: '#F0FDF4', wall: '#34D399', wallShade: '#059669' },
+  { player: 'whale', goal: 'submarine', bg: '#E0F2FE', wall: '#0EA5E9', wallShade: '#0369A1' },
+  { player: 'squirrel', goal: 'acorn', bg: '#FFFBEB', wall: '#F59E0B', wallShade: '#B45309' },
+  { player: 'crab', goal: 'seahorse', bg: '#FFF1F2', wall: '#FB7185', wallShade: '#E11D48' },
+  { player: 'hedgehog', goal: 'pumpkin', bg: '#FFF7ED', wall: '#FB923C', wallShade: '#C2410C' },
 
-  // Difficult 20..29
+  // Difficult 25..44
   { player: 'dinosaur', goal: 'castle', bg: '#ECFDF5', wall: '#10B981', wallShade: '#047857' },
   { player: 'train', goal: 'cupcake', bg: '#FFF1F2', wall: '#FB7185', wallShade: '#E11D48' },
   { player: 'helicopter', goal: 'rainbow', bg: '#EFF6FF', wall: '#3B82F6', wallShade: '#1D4ED8' },
@@ -385,9 +545,19 @@ export const MAZE_ACTOR_PAIRS: {
   { player: 'bird', goal: 'cherry', bg: '#FFF1F2', wall: '#EC4899', wallShade: '#BE185D' },
   { player: 'airplane', goal: 'balloon', bg: '#E0F2FE', wall: '#38BDF8', wallShade: '#0369A1' },
   { player: 'cow', goal: 'pear', bg: '#F0FDF4', wall: '#4ADE80', wallShade: '#15803D' },
+  { player: 'deer', goal: 'tent', bg: '#ECFDF5', wall: '#34D399', wallShade: '#059669' },
+  { player: 'flamingo', goal: 'pineapple', bg: '#FFF1F2', wall: '#F43F5E', wallShade: '#BE123C' },
+  { player: 'scooter', goal: 'trophy', bg: '#EFF6FF', wall: '#60A5FA', wallShade: '#2563EB' },
+  { player: 'skateboard', goal: 'backpack', bg: '#FEFCE8', wall: '#EAB308', wallShade: '#A16207' },
+  { player: 'tractor', goal: 'plum', bg: '#F0FDF4', wall: '#22C55E', wallShade: '#15803D' },
+  { player: 'trumpet', goal: 'violin', bg: '#FFFBEB', wall: '#F59E0B', wallShade: '#B45309' },
+  { player: 'compass', goal: 'telescope', bg: '#EEF2FF', wall: '#6366F1', wallShade: '#4338CA' },
+  { player: 'lantern', goal: 'key', bg: '#FFF7ED', wall: '#F97316', wallShade: '#C2410C' },
+  { player: 'magnet', goal: 'clock', bg: '#FEF2F2', wall: '#F87171', wallShade: '#DC2626' },
+  { player: 'paintbrush', goal: 'croissant', bg: '#F5F3FF', wall: '#A855F7', wallShade: '#7E22CE' },
 ];
 
-// 4. Riddles — 60 completely distinct riddles across 30 packs (2 per pack, 60 unique answers!)
+// 4. Riddles — 90 completely distinct riddles across 45 packs (2 per pack, 90 unique answers!)
 export interface RiddleItem {
   id: string;
   question: string;
@@ -981,8 +1151,153 @@ const RIDDLE_BANK: RiddleItem[] = [
     answer: 'Donut',
     funFact: 'Bakers dip warm donuts into sweet icing before topping with sprinkles!',
   },
+  // Pack 20 (Interm 11)
+  {
+    id: 'rb-61',
+    question: 'I cuddle eucalyptus branches in Australia with soft gray fur and big round ears. What am I?',
+    hintText: 'I love peaceful naps high up in gum trees!',
+    hintIllustration: 'koala',
+    choices: [
+      { label: 'Koala', illustration: 'koala' },
+      { label: 'Panda', illustration: 'panda' },
+      { label: 'Squirrel', illustration: 'squirrel' },
+      { label: 'Bear', illustration: 'bear' },
+    ],
+    answer: 'Koala',
+    funFact: 'Koalas munch fragrant eucalyptus leaves that also give them water!',
+  },
+  {
+    id: 'rb-62',
+    question: 'I curl into a tiny prickly ball when startled and snuffle under garden leaves. What am I?',
+    hintText: 'My nose pokes gently out from cozy spines!',
+    hintIllustration: 'hedgehog',
+    choices: [
+      { label: 'Squirrel', illustration: 'squirrel' },
+      { label: 'Hedgehog', illustration: 'hedgehog' },
+      { label: 'Rabbit', illustration: 'rabbit' },
+      { label: 'Fox', illustration: 'fox' },
+    ],
+    answer: 'Hedgehog',
+    funFact: 'Hedgehogs walk miles through gardens at night hunting crunchy beetles!',
+  },
+  // Pack 21 (Interm 12)
+  {
+    id: 'rb-63',
+    question: 'I am the biggest animal on Earth and spout salty mist into the ocean sky. What am I?',
+    hintText: 'I sing deep songs across blue oceans!',
+    hintIllustration: 'whale',
+    choices: [
+      { label: 'Whale', illustration: 'whale' },
+      { label: 'Dolphin', illustration: 'dolphin' },
+      { label: 'Submarine', illustration: 'submarine' },
+      { label: 'Crab', illustration: 'crab' },
+    ],
+    answer: 'Whale',
+    funFact: 'A blue whale’s heart is nearly as big as a small bumper car!',
+  },
+  {
+    id: 'rb-64',
+    question: 'I scuttle sideways across sandy beaches waving two red pincer claws. What am I?',
+    hintText: 'I carry a sturdy hard shell on my back!',
+    hintIllustration: 'crab',
+    choices: [
+      { label: 'Turtle', illustration: 'turtle' },
+      { label: 'Crab', illustration: 'crab' },
+      { label: 'Seahorse', illustration: 'seahorse' },
+      { label: 'Snail', illustration: 'snail' },
+    ],
+    answer: 'Crab',
+    funFact: 'Crabs communicate by drumming or waving their claws on wet sand!',
+  },
+  // Pack 22 (Interm 13)
+  {
+    id: 'rb-65',
+    question: 'I wear a spiky green leafy crown on top of my sweet golden diamond-patterned fruit. What am I?',
+    hintText: 'Tropical fruit that tastes sunny and tangy!',
+    hintIllustration: 'pineapple',
+    choices: [
+      { label: 'Pineapple', illustration: 'pineapple' },
+      { label: 'Pumpkin', illustration: 'pumpkin' },
+      { label: 'Crown', illustration: 'crown' },
+      { label: 'Pear', illustration: 'pear' },
+    ],
+    answer: 'Pineapple',
+    funFact: 'A pineapple actually grows as dozens of tiny berries joined together!',
+  },
+  {
+    id: 'rb-66',
+    question: 'I am a creamy green fruit hiding one big round brown pit right inside my middle. What am I?',
+    hintText: 'Kids mash me onto warm morning toast!',
+    hintIllustration: 'avocado',
+    choices: [
+      { label: 'Pear', illustration: 'pear' },
+      { label: 'Avocado', illustration: 'avocado' },
+      { label: 'Plum', illustration: 'plum' },
+      { label: 'Watermelon', illustration: 'watermelon' },
+    ],
+    answer: 'Avocado',
+    funFact: 'Avocados grow on warm evergreen trees and are full of healthy energy!',
+  },
+  // Pack 23 (Interm 14)
+  {
+    id: 'rb-67',
+    question: 'I dash up oak trunks with a fluffy curved tail and tuck winter acorns away. What am I?',
+    hintText: 'I leap gracefully from branch to branch!',
+    hintIllustration: 'squirrel',
+    choices: [
+      { label: 'Squirrel', illustration: 'squirrel' },
+      { label: 'Fox', illustration: 'fox' },
+      { label: 'Koala', illustration: 'koala' },
+      { label: 'Deer', illustration: 'deer' },
+    ],
+    answer: 'Squirrel',
+    funFact: 'A squirrel’s bushy tail works like a parachute to help it balance!',
+  },
+  {
+    id: 'rb-68',
+    question: 'I wear a tiny bumpy woodland cap and drop from tall oak trees to grow new forests. What am I?',
+    hintText: 'Squirrels bury me in autumn leaves!',
+    hintIllustration: 'acorn',
+    choices: [
+      { label: 'Mushroom', illustration: 'mushroom' },
+      { label: 'Acorn', illustration: 'acorn' },
+      { label: 'Plum', illustration: 'plum' },
+      { label: 'Carrot', illustration: 'carrot' },
+    ],
+    answer: 'Acorn',
+    funFact: 'One tiny acorn holds everything needed to sprout a giant oak tree!',
+  },
+  // Pack 24 (Interm 15)
+  {
+    id: 'rb-69',
+    question: 'I rumble across farm fields on huge knobby tires helping farmers plant and haul crops. What am I?',
+    hintText: 'Look for my giant back wheels!',
+    hintIllustration: 'tractor',
+    choices: [
+      { label: 'Tractor', illustration: 'tractor' },
+      { label: 'Fire Truck', illustration: 'fire_truck' },
+      { label: 'Train', illustration: 'train' },
+      { label: 'Bus', illustration: 'bus' },
+    ],
+    answer: 'Tractor',
+    funFact: 'Big wide tractor tires keep heavy machines from sinking into soft soil!',
+  },
+  {
+    id: 'rb-70',
+    question: 'My four wooden sails spin round and round whenever fresh breezes blow across tulip fields. What am I?',
+    hintText: 'Look at my spinning blades atop a cozy tower!',
+    hintIllustration: 'windmill',
+    choices: [
+      { label: 'Castle', illustration: 'castle' },
+      { label: 'Windmill', illustration: 'windmill' },
+      { label: 'Helicopter', illustration: 'helicopter' },
+      { label: 'Kite', illustration: 'kite' },
+    ],
+    answer: 'Windmill',
+    funFact: 'Windmills turn blowing wind power into helpful energy for farms!',
+  },
 
-  // Difficult Packs 20..29 (rb-41..rb-60)
+  // Difficult Packs 25..44 (rb-41..rb-60 existing + rb-71..rb-90 new)
   // Pack 20
   {
     id: 'rb-41',
@@ -1273,14 +1588,304 @@ const RIDDLE_BANK: RiddleItem[] = [
     answer: 'Sailboat',
     funFact: 'Sailors angle triangular sails to catch side breezes effortlessly!',
   },
+  // Pack 35 (Diff 11)
+  {
+    id: 'rb-71',
+    question: 'I dive deep beneath ocean waves with glowing round windows and a tall periscope. What am I?',
+    hintText: 'Scientists explore coral trenches inside me!',
+    hintIllustration: 'submarine',
+    choices: [
+      { label: 'Submarine', illustration: 'submarine' },
+      { label: 'Sailboat', illustration: 'sailboat' },
+      { label: 'Whale', illustration: 'whale' },
+      { label: 'Rocket', illustration: 'rocket' },
+    ],
+    answer: 'Submarine',
+    funFact: 'Submarines dive and rise smoothly by adjusting water in ballast tanks!',
+  },
+  {
+    id: 'rb-72',
+    question: 'I curl my tail around sea grass and swim upright like a tiny pony of the coral reef. What am I?',
+    hintText: 'I am actually a delicate curly-tailed fish!',
+    hintIllustration: 'seahorse',
+    choices: [
+      { label: 'Crab', illustration: 'crab' },
+      { label: 'Seahorse', illustration: 'seahorse' },
+      { label: 'Clownfish', illustration: 'clownfish' },
+      { label: 'Octopus', illustration: 'octopus' },
+    ],
+    answer: 'Seahorse',
+    funFact: 'A seahorse flutters a tiny dorsal fin thirty times a second to swim!',
+  },
+  // Pack 36 (Diff 12)
+  {
+    id: 'rb-73',
+    question: 'I balance gracefully on one long slender leg in shallow lagoons wearing bright pink feathers. What am I?',
+    hintText: 'I look tall and pink by tropical water!',
+    hintIllustration: 'flamingo',
+    choices: [
+      { label: 'Flamingo', illustration: 'flamingo' },
+      { label: 'Owl', illustration: 'owl' },
+      { label: 'Duck', illustration: 'duck' },
+      { label: 'Bird', illustration: 'bird' },
+    ],
+    answer: 'Flamingo',
+    funFact: 'Flamingos get their rosy pink feathers from nutrients in lagoon food!',
+  },
+  {
+    id: 'rb-74',
+    question: 'I tread softly through sunny woodland clearings on slender hooves with gentle spots or antlers. What am I?',
+    hintText: 'I leap lightly over fallen moss logs!',
+    hintIllustration: 'deer',
+    choices: [
+      { label: 'Fox', illustration: 'fox' },
+      { label: 'Deer', illustration: 'deer' },
+      { label: 'Giraffe', illustration: 'giraffe' },
+      { label: 'Koala', illustration: 'koala' },
+    ],
+    answer: 'Deer',
+    funFact: 'Baby fawns wear white meadow spots that camouflage them in sunlight!',
+  },
+  // Pack 37 (Diff 13)
+  {
+    id: 'rb-75',
+    question: 'I am a flaky golden crescent pastry baked warm in French morning bakeries. What am I?',
+    hintText: 'My buttery layers curl like a crescent moon!',
+    hintIllustration: 'croissant',
+    choices: [
+      { label: 'Croissant', illustration: 'croissant' },
+      { label: 'Donut', illustration: 'donut' },
+      { label: 'Banana', illustration: 'banana' },
+      { label: 'Cake', illustration: 'cake' },
+    ],
+    answer: 'Croissant',
+    funFact: 'Bakers fold dough and butter over and over to create dozens of airy layers!',
+  },
+  {
+    id: 'rb-76',
+    question: 'Pour me cold beside warm cookies to build strong bones and healthy teeth. What am I?',
+    hintText: 'I come fresh and creamy from dairy farms!',
+    hintIllustration: 'milk',
+    choices: [
+      { label: 'Cupcake', illustration: 'cupcake' },
+      { label: 'Milk', illustration: 'milk' },
+      { label: 'Apple', illustration: 'apple' },
+      { label: 'Orange', illustration: 'orange' },
+    ],
+    answer: 'Milk',
+    funFact: 'Calcium inside every glass of milk helps kids’ bones grow sturdy!',
+  },
+  // Pack 38 (Diff 14)
+  {
+    id: 'rb-77',
+    question: 'I am a smooth deep-purple summer fruit with sweet golden flesh and one pit inside. What am I?',
+    hintText: 'I hang like glossy purple drops on orchard branches!',
+    hintIllustration: 'plum',
+    choices: [
+      { label: 'Plum', illustration: 'plum' },
+      { label: 'Grapes', illustration: 'grapes' },
+      { label: 'Cherry', illustration: 'cherry' },
+      { label: 'Pear', illustration: 'pear' },
+    ],
+    answer: 'Plum',
+    funFact: 'Plums come in purple, gold, and ruby colours when ripe in summer!',
+  },
+  {
+    id: 'rb-78',
+    question: 'I grow big, round, ribbed, and bright orange on trailing autumn farm vines. What am I?',
+    hintText: 'Kids bake pies with me in cool October weather!',
+    hintIllustration: 'pumpkin',
+    choices: [
+      { label: 'Orange', illustration: 'orange' },
+      { label: 'Pumpkin', illustration: 'pumpkin' },
+      { label: 'Carrot', illustration: 'carrot' },
+      { label: 'Watermelon', illustration: 'watermelon' },
+    ],
+    answer: 'Pumpkin',
+    funFact: 'Every pumpkin blossom blooms bright yellow before growing giant fruit!',
+  },
+  // Pack 39 (Diff 15)
+  {
+    id: 'rb-79',
+    question: 'Stand on my deck, hold the tall T-shaped handlebar, and kick your foot to zip along sidewalks. What am I?',
+    hintText: 'A light two-wheel kick ride for parks!',
+    hintIllustration: 'scooter',
+    choices: [
+      { label: 'Scooter', illustration: 'scooter' },
+      { label: 'Bicycle', illustration: 'bicycle' },
+      { label: 'Skateboard', illustration: 'skateboard' },
+      { label: 'Car', illustration: 'car' },
+    ],
+    answer: 'Scooter',
+    funFact: 'Kick scooters fold neatly flat so kids can tuck them in hallways!',
+  },
+  {
+    id: 'rb-80',
+    question: 'Balance on my flat painted wooden deck and roll smoothly on four small urethane wheels. What am I?',
+    hintText: 'No handlebars — just steer by leaning your feet!',
+    hintIllustration: 'skateboard',
+    choices: [
+      { label: 'Train', illustration: 'train' },
+      { label: 'Skateboard', illustration: 'skateboard' },
+      { label: 'Scooter', illustration: 'scooter' },
+      { label: 'Tractor', illustration: 'tractor' },
+    ],
+    answer: 'Skateboard',
+    funFact: 'Always pair knee pads, elbow pads, and a helmet with every skateboard ride!',
+  },
+  // Pack 40 (Diff 16)
+  {
+    id: 'rb-81',
+    question: 'Press my three brass valves and blow steadily to send bright fanfare notes soaring. What am I?',
+    hintText: 'Shiny gold horn that leads joyful brass bands!',
+    hintIllustration: 'trumpet',
+    choices: [
+      { label: 'Trumpet', illustration: 'trumpet' },
+      { label: 'Violin', illustration: 'violin' },
+      { label: 'Drum', illustration: 'drum' },
+      { label: 'Guitar', illustration: 'guitar' },
+    ],
+    answer: 'Trumpet',
+    funFact: 'Unwinding all the brass tubing of a trumpet stretches nearly two metres!',
+  },
+  {
+    id: 'rb-82',
+    question: 'Rest my smooth wooden body under your chin and glide a horsehair bow across four strings. What am I?',
+    hintText: 'Small stringed instrument singing sweet melodies!',
+    hintIllustration: 'violin',
+    choices: [
+      { label: 'Guitar', illustration: 'guitar' },
+      { label: 'Violin', illustration: 'violin' },
+      { label: 'Trumpet', illustration: 'trumpet' },
+      { label: 'Clock', illustration: 'clock' },
+    ],
+    answer: 'Violin',
+    funFact: 'A violinist rubs golden tree resin onto the bow so strings sing clearly!',
+  },
+  // Pack 41 (Diff 17)
+  {
+    id: 'rb-83',
+    question: 'My spinning magnetized needle always points North to guide hikers along winding trails. What am I?',
+    hintText: 'A round pocket direction finder!',
+    hintIllustration: 'compass',
+    choices: [
+      { label: 'Compass', illustration: 'compass' },
+      { label: 'Clock', illustration: 'clock' },
+      { label: 'Magnet', illustration: 'magnet' },
+      { label: 'Key', illustration: 'key' },
+    ],
+    answer: 'Compass',
+    funFact: 'Planet Earth acts like a giant magnet that gently guides every compass needle!',
+  },
+  {
+    id: 'rb-84',
+    question: 'Peek through my glass eyepiece on a clear night to spot moon craters and distant stars close up. What am I?',
+    hintText: 'Stargazers mount my long tube on a tripod!',
+    hintIllustration: 'telescope',
+    choices: [
+      { label: 'Rocket', illustration: 'rocket' },
+      { label: 'Telescope', illustration: 'telescope' },
+      { label: 'Lantern', illustration: 'lantern' },
+      { label: 'Compass', illustration: 'compass' },
+    ],
+    answer: 'Telescope',
+    funFact: 'Big observatory telescopes gather faint starlight from millions of light-years away!',
+  },
+  // Pack 42 (Diff 18)
+  {
+    id: 'rb-85',
+    question: 'Carry me by my top handle so my warm golden bulb lights up dark trails and camp tents. What am I?',
+    hintText: 'A portable glowing lamp behind clear glass!',
+    hintIllustration: 'lantern',
+    choices: [
+      { label: 'Lantern', illustration: 'lantern' },
+      { label: 'Sun', illustration: 'sun' },
+      { label: 'Trophy', illustration: 'trophy' },
+      { label: 'Clock', illustration: 'clock' },
+    ],
+    answer: 'Lantern',
+    funFact: 'Camp lanterns bounce warm light softly inside protective glass shields!',
+  },
+  {
+    id: 'rb-86',
+    question: 'Zip open my fabric doorway and peg my poles in the meadow for a cozy starry sleepover. What am I?',
+    hintText: 'Campers carry me folded inside a pack!',
+    hintIllustration: 'tent',
+    choices: [
+      { label: 'Castle', illustration: 'castle' },
+      { label: 'Tent', illustration: 'tent' },
+      { label: 'Umbrella', illustration: 'umbrella' },
+      { label: 'Backpack', illustration: 'backpack' },
+    ],
+    answer: 'Tent',
+    funFact: 'Domed camp tents bend smoothly so breezy mountain winds glide right past!',
+  },
+  // Pack 43 (Diff 19)
+  {
+    id: 'rb-87',
+    question: 'Slip your arms through my padded straps to carry notebooks, water bottles, and snacks to school. What am I?',
+    hintText: 'Zip me shut before heading out the front door!',
+    hintIllustration: 'backpack',
+    choices: [
+      { label: 'Backpack', illustration: 'backpack' },
+      { label: 'Book', illustration: 'book' },
+      { label: 'Teddy', illustration: 'teddy' },
+      { label: 'Tent', illustration: 'tent' },
+    ],
+    answer: 'Backpack',
+    funFact: 'Wearing both shoulder straps evenly helps your back stay comfy and strong!',
+  },
+  {
+    id: 'rb-88',
+    question: 'Slide my notched brass teeth into a padlock and turn gently to open treasure boxes! What am I?',
+    hintText: 'Small shiny metal opener on a ring!',
+    hintIllustration: 'key',
+    choices: [
+      { label: 'Magnet', illustration: 'magnet' },
+      { label: 'Key', illustration: 'key' },
+      { label: 'Crown', illustration: 'crown' },
+      { label: 'Paintbrush', illustration: 'paintbrush' },
+    ],
+    answer: 'Key',
+    funFact: 'Each tiny notch along a key matches spring pins hidden inside the lock!',
+  },
+  // Pack 44 (Diff 20)
+  {
+    id: 'rb-89',
+    question: 'My two pointed hands tick around numbers one to twelve so you always know the time. What am I?',
+    hintText: 'I ring gently when it is morning wake-up time!',
+    hintIllustration: 'clock',
+    choices: [
+      { label: 'Clock', illustration: 'clock' },
+      { label: 'Compass', illustration: 'compass' },
+      { label: 'Sun', illustration: 'sun' },
+      { label: 'Drum', illustration: 'drum' },
+    ],
+    answer: 'Clock',
+    funFact: 'A clock’s short hand marks hours while its long hand races through minutes!',
+  },
+  {
+    id: 'rb-90',
+    question: 'I shine like a golden two-handled cup awarded to hardworking teams and puzzle champions! What am I?',
+    hintText: 'Winners lift me high after big games!',
+    hintIllustration: 'trophy',
+    choices: [
+      { label: 'Crown', illustration: 'crown' },
+      { label: 'Trophy', illustration: 'trophy' },
+      { label: 'Lantern', illustration: 'lantern' },
+      { label: 'Star', illustration: 'star' },
+    ],
+    answer: 'Trophy',
+    funFact: 'Sporting winners have received gleaming silver and gold trophies for centuries!',
+  },
 ];
 
 export function getRiddlesForPack(variantSeed: number): RiddleItem[] {
-  const start = (variantSeed % 30) * 2;
+  const start = (variantSeed % 45) * 2;
   return [RIDDLE_BANK[start], RIDDLE_BANK[start + 1]];
 }
 
-// 5. Odd One Out — 60 completely distinct puzzles across 30 packs (2 rounds per pack)
+// 5. Odd One Out — 90 completely distinct puzzles across 45 packs (2 rounds per pack)
 export interface OddOneOutRound {
   id: string;
   prompt: string;
@@ -1314,14 +1919,14 @@ const ODD_BANK: OddOneOutRound[] = [
   // Pack 7
   { id: 'ob-15', prompt: 'Spot the one that is NOT a musical or storybook toy!', items: [{ label: 'Guitar', illustration: 'guitar' }, { label: 'Drum', illustration: 'drum' }, { label: 'Book', illustration: 'book' }, { label: 'Pear', illustration: 'pear' }], oddIndex: 3, explanation: 'A pear is juicy fruit — guitar, drum, and book are creative indoor fun!' },
   { id: 'ob-16', prompt: 'Spot what does NOT live in snowy cold places!', items: [{ label: 'Penguin', illustration: 'penguin' }, { label: 'Snowman', illustration: 'snowman' }, { label: 'Bear', illustration: 'bear' }, { label: 'Orange', illustration: 'orange' }], oddIndex: 3, explanation: 'Oranges grow in warm sunny groves — not chilly snow!' },
-  // Pack 8
-  { id: 'ob-17', prompt: 'Spot the animal that has NO shell!', items: [{ label: 'Turtle', illustration: 'turtle' }, { label: 'Snail', illustration: 'snail' }, { label: 'Penguin', illustration: 'penguin' }, { label: 'Octopus', illustration: 'octopus' }], oddIndex: 2, explanation: 'Penguin has warm feathers — Wait! Actually turtle and snail carry shells, let’s pick turtle, snail, crown? Wait!' },
+  // Pack 8 (cleaned ob-17 inline)
+  { id: 'ob-17', prompt: 'Spot the one that does NOT belong in the sky!', items: [{ label: 'Rainbow', illustration: 'rainbow' }, { label: 'Airplane', illustration: 'airplane' }, { label: 'Rocket', illustration: 'rocket' }, { label: 'Crown', illustration: 'crown' }], oddIndex: 3, explanation: 'A golden crown sits on a head — rainbows, airplanes, and rockets belong high in the sky!' },
   { id: 'ob-18', prompt: 'Spot what has NO wheels!', items: [{ label: 'Car', illustration: 'car' }, { label: 'Bicycle', illustration: 'bicycle' }, { label: 'Bus', illustration: 'bus' }, { label: 'Sailboat', illustration: 'sailboat' }], oddIndex: 3, explanation: 'A sailboat glides on water using sails, with zero wheels!' },
   // Pack 9
   { id: 'ob-19', prompt: 'Spot the animal that does NOT lay eggs!', items: [{ label: 'Duck', illustration: 'duck' }, { label: 'Penguin', illustration: 'penguin' }, { label: 'Owl', illustration: 'owl' }, { label: 'Dog', illustration: 'dog' }], oddIndex: 3, explanation: 'Dogs are mammals with puppies — ducks, penguins, and owls hatch from eggs!' },
   { id: 'ob-20', prompt: 'Spot what is NOT red!', items: [{ label: 'Strawberry', illustration: 'strawberry' }, { label: 'Apple', illustration: 'apple' }, { label: 'Fire Truck', illustration: 'fire_truck' }, { label: 'Sun', illustration: 'sun' }], oddIndex: 3, explanation: 'The sun glows golden yellow while the others are bright red!' },
 
-  // Intermediate 10..19 (ob-21..ob-40)
+  // Intermediate 10..24 (ob-21..ob-40 existing + ob-61..ob-70 new)
   { id: 'ob-21', prompt: 'Spot the fruit that is NOT orange or yellow!', items: [{ label: 'Banana', illustration: 'banana' }, { label: 'Orange', illustration: 'orange' }, { label: 'Pear', illustration: 'pear' }, { label: 'Grapes', illustration: 'grapes' }], oddIndex: 3, explanation: 'Purple grapes stand out from yellow/golden fruits!' },
   { id: 'ob-22', prompt: 'Spot what CANNOT fly up into the sky!', items: [{ label: 'Airplane', illustration: 'airplane' }, { label: 'Helicopter', illustration: 'helicopter' }, { label: 'Rocket', illustration: 'rocket' }, { label: 'Train', illustration: 'train' }], oddIndex: 3, explanation: 'Trains stay on iron tracks on the ground!' },
   { id: 'ob-23', prompt: 'Spot the friend that has NO stripes or spots!', items: [{ label: 'Zebra', illustration: 'zebra' }, { label: 'Giraffe', illustration: 'giraffe' }, { label: 'Ladybug', illustration: 'ladybug' }, { label: 'Elephant', illustration: 'elephant' }], oddIndex: 3, explanation: 'Elephants have smooth gray skin without stripes or spots!' },
@@ -1342,8 +1947,19 @@ const ODD_BANK: OddOneOutRound[] = [
   { id: 'ob-38', prompt: 'Spot the one that does NOT belong at a birthday party!', items: [{ label: 'Cake', illustration: 'cake' }, { label: 'Balloon', illustration: 'balloon' }, { label: 'Crown', illustration: 'crown' }, { label: 'Snail', illustration: 'snail' }], oddIndex: 3, explanation: 'Garden snails nap under leaves rather than at birthday parties!' },
   { id: 'ob-39', prompt: 'Spot what is NOT powered by wind!', items: [{ label: 'Kite', illustration: 'kite' }, { label: 'Sailboat', illustration: 'sailboat' }, { label: 'Balloon', illustration: 'balloon' }, { label: 'Train', illustration: 'train' }], oddIndex: 3, explanation: 'Trains chug along steel tracks on engines rather than riding wind!' },
   { id: 'ob-40', prompt: 'Spot the fruit that grows UNDER a bush/vine on the ground, not high on a tree!', items: [{ label: 'Apple', illustration: 'apple' }, { label: 'Pear', illustration: 'pear' }, { label: 'Orange', illustration: 'orange' }, { label: 'Strawberry', illustration: 'strawberry' }], oddIndex: 3, explanation: 'Strawberries hug low ground bushes while apples, pears, and oranges hang on trees!' },
+  // New Intermediate Packs 20..24 (ob-61..ob-70)
+  { id: 'ob-61', prompt: 'Spot the item that is NOT a juicy fruit!', items: [{ label: 'Pineapple', illustration: 'pineapple' }, { label: 'Avocado', illustration: 'avocado' }, { label: 'Plum', illustration: 'plum' }, { label: 'Tractor', illustration: 'tractor' }], oddIndex: 3, explanation: 'Tractors drive farm fields — pineapple, avocado, and plum are fruits!' },
+  { id: 'ob-62', prompt: 'Spot what does NOT live under the ocean!', items: [{ label: 'Whale', illustration: 'whale' }, { label: 'Crab', illustration: 'crab' }, { label: 'Seahorse', illustration: 'seahorse' }, { label: 'Koala', illustration: 'koala' }], oddIndex: 3, explanation: 'Koalas sleep in tall gum trees, while whales, crabs, and seahorses love ocean water!' },
+  { id: 'ob-63', prompt: 'Spot the item that is NOT a musical instrument!', items: [{ label: 'Trumpet', illustration: 'trumpet' }, { label: 'Violin', illustration: 'violin' }, { label: 'Guitar', illustration: 'guitar' }, { label: 'Acorn', illustration: 'acorn' }], oddIndex: 3, explanation: 'An acorn is an oak seed — trumpet, violin, and guitar play music!' },
+  { id: 'ob-64', prompt: 'Spot the animal that does NOT have soft fur!', items: [{ label: 'Squirrel', illustration: 'squirrel' }, { label: 'Koala', illustration: 'koala' }, { label: 'Deer', illustration: 'deer' }, { label: 'Submarine', illustration: 'submarine' }], oddIndex: 3, explanation: 'Submarines are sturdy metal vessels, not furry woodland animals!' },
+  { id: 'ob-65', prompt: 'Spot what is NOT a pastry or morning snack!', items: [{ label: 'Croissant', illustration: 'croissant' }, { label: 'Milk', illustration: 'milk' }, { label: 'Donut', illustration: 'donut' }, { label: 'Compass', illustration: 'compass' }], oddIndex: 3, explanation: 'A compass guides trail hikers — croissant, milk, and donut belong at breakfast!' },
+  { id: 'ob-66', prompt: 'Spot what does NOT roll on wheels!', items: [{ label: 'Scooter', illustration: 'scooter' }, { label: 'Skateboard', illustration: 'skateboard' }, { label: 'Tractor', illustration: 'tractor' }, { label: 'Flamingo', illustration: 'flamingo' }], oddIndex: 3, explanation: 'Pink flamingos walk on two long legs rather than rolling on wheels!' },
+  { id: 'ob-67', prompt: 'Spot the item that is NOT an outdoor camping gear piece!', items: [{ label: 'Tent', illustration: 'tent' }, { label: 'Backpack', illustration: 'backpack' }, { label: 'Lantern', illustration: 'lantern' }, { label: 'Pumpkin', illustration: 'pumpkin' }], oddIndex: 3, explanation: 'Pumpkins grow on garden vines — tent, backpack, and lantern go camping!' },
+  { id: 'ob-68', prompt: 'Spot what does NOT live in autumn oak woods!', items: [{ label: 'Hedgehog', illustration: 'hedgehog' }, { label: 'Squirrel', illustration: 'squirrel' }, { label: 'Deer', illustration: 'deer' }, { label: 'Whale', illustration: 'whale' }], oddIndex: 3, explanation: 'Giant whales swim deep oceans while hedgehogs, squirrels, and deer live in woods!' },
+  { id: 'ob-69', prompt: 'Spot what you do NOT use for painting or crafts!', items: [{ label: 'Paintbrush', illustration: 'paintbrush' }, { label: 'Book', illustration: 'book' }, { label: 'Flower', illustration: 'flower' }, { label: 'Telescope', illustration: 'telescope' }], oddIndex: 3, explanation: 'Telescopes look far up at stars and moons!' },
+  { id: 'ob-70', prompt: 'Spot what is NOT round like a wheel or fruit!', items: [{ label: 'Pumpkin', illustration: 'pumpkin' }, { label: 'Clock', illustration: 'clock' }, { label: 'Plum', illustration: 'plum' }, { label: 'Key', illustration: 'key' }], oddIndex: 3, explanation: 'Keys are slim metal shapes with teeth — clocks, pumpkins, and plums are round!' },
 
-  // Difficult 20..29 (ob-41..ob-60)
+  // Difficult 25..44 (ob-41..ob-60 existing + ob-71..ob-90 new)
   { id: 'ob-41', prompt: 'Spot the animal that is NOT a mammal!', items: [{ label: 'Lion', illustration: 'lion' }, { label: 'Dolphin', illustration: 'dolphin' }, { label: 'Elephant', illustration: 'elephant' }, { label: 'Turtle', illustration: 'turtle' }], oddIndex: 3, explanation: 'Turtles are shelled reptiles, while lions, elephants, and dolphins are mammals!' },
   { id: 'ob-42', prompt: 'Spot the only living creature among these sky travelers!', items: [{ label: 'Airplane', illustration: 'airplane' }, { label: 'Helicopter', illustration: 'helicopter' }, { label: 'Rocket', illustration: 'rocket' }, { label: 'Owl', illustration: 'owl' }], oddIndex: 3, explanation: 'Owls are living birds — airplanes, helicopters, and rockets are machines!' },
   { id: 'ob-43', prompt: 'Spot the fruit whose seeds sit OUTSIDE on its skin!', items: [{ label: 'Strawberry', illustration: 'strawberry' }, { label: 'Apple', illustration: 'apple' }, { label: 'Watermelon', illustration: 'watermelon' }, { label: 'Orange', illustration: 'orange' }], oddIndex: 0, explanation: 'Tiny golden seeds cover the outside of a strawberry!' },
@@ -1364,28 +1980,35 @@ const ODD_BANK: OddOneOutRound[] = [
   { id: 'ob-58', prompt: 'Spot the nocturnal animal active in moonlight!', items: [{ label: 'Owl', illustration: 'owl' }, { label: 'Butterfly', illustration: 'butterfly' }, { label: 'Bee', illustration: 'bee' }, { label: 'Duck', illustration: 'duck' }], oddIndex: 0, explanation: 'Owls hunt silently at night while bees, butterflies, and ducks love daylight!' },
   { id: 'ob-59', prompt: 'Spot the fairytale building that does NOT move!', items: [{ label: 'Castle', illustration: 'castle' }, { label: 'Train', illustration: 'train' }, { label: 'Sailboat', illustration: 'sailboat' }, { label: 'Rocket', illustration: 'rocket' }], oddIndex: 0, explanation: 'Castles stand steady on hills while trains, sailboats, and rockets travel!' },
   { id: 'ob-60', prompt: 'Spot the black-and-white animal that eats ONLY plants (bamboo)!', items: [{ label: 'Panda', illustration: 'panda' }, { label: 'Penguin', illustration: 'penguin' }, { label: 'Fox', illustration: 'fox' }, { label: 'Lion', illustration: 'lion' }], oddIndex: 0, explanation: 'Pandas munch crisp green bamboo — penguins, foxes, and lions are meat/fish eaters!' },
+  // New Difficult Packs 35..44 (ob-71..ob-90)
+  { id: 'ob-71', prompt: 'Spot the marine creature that is a warm-blooded MAMMAL!', items: [{ label: 'Whale', illustration: 'whale' }, { label: 'Crab', illustration: 'crab' }, { label: 'Seahorse', illustration: 'seahorse' }, { label: 'Clownfish', illustration: 'clownfish' }], oddIndex: 0, explanation: 'Whales are ocean mammals that nurse calves and breathe air!' },
+  { id: 'ob-72', prompt: 'Spot the ocean animal that walks on TEN jointed legs with pincer claws!', items: [{ label: 'Crab', illustration: 'crab' }, { label: 'Whale', illustration: 'whale' }, { label: 'Dolphin', illustration: 'dolphin' }, { label: 'Seahorse', illustration: 'seahorse' }], oddIndex: 0, explanation: 'Crabs are crustaceans with hard shells and ten legs!' },
+  { id: 'ob-73', prompt: 'Spot the marsupial mammal that carries its baby joey in a pouch!', items: [{ label: 'Koala', illustration: 'koala' }, { label: 'Deer', illustration: 'deer' }, { label: 'Squirrel', illustration: 'squirrel' }, { label: 'Hedgehog', illustration: 'hedgehog' }], oddIndex: 0, explanation: 'Koalas are Australian marsupials raising tiny joeys inside a cozy pouch!' },
+  { id: 'ob-74', prompt: 'Spot the feathered bird among woodland mammals!', items: [{ label: 'Flamingo', illustration: 'flamingo' }, { label: 'Koala', illustration: 'koala' }, { label: 'Hedgehog', illustration: 'hedgehog' }, { label: 'Squirrel', illustration: 'squirrel' }], oddIndex: 0, explanation: 'Flamingos have pink feathers and hatch from eggs — the others are mammals!' },
+  { id: 'ob-75', prompt: 'Spot the only science tool that bends starlight through lenses!', items: [{ label: 'Telescope', illustration: 'telescope' }, { label: 'Violin', illustration: 'violin' }, { label: 'Trumpet', illustration: 'trumpet' }, { label: 'Drum', illustration: 'drum' }], oddIndex: 0, explanation: 'A telescope magnifies faraway planets and moons with optical lenses!' },
+  { id: 'ob-76', prompt: 'Spot the instrument played by BLOWING air rather than touching strings!', items: [{ label: 'Trumpet', illustration: 'trumpet' }, { label: 'Violin', illustration: 'violin' }, { label: 'Guitar', illustration: 'guitar' }, { label: 'Harp/Key', illustration: 'key' }], oddIndex: 0, explanation: 'Trumpets create brassy notes when players buzz air through a mouthpiece!' },
+  { id: 'ob-77', prompt: 'Spot the direction tool that uses Earth’s magnetism instead of measuring time!', items: [{ label: 'Compass', illustration: 'compass' }, { label: 'Clock', illustration: 'clock' }, { label: 'Moon', illustration: 'moon' }, { label: 'Sun', illustration: 'sun' }], oddIndex: 0, explanation: 'A compass needle aligns with Earth’s magnetic poles to show North!' },
+  { id: 'ob-78', prompt: 'Spot the vehicle powered by spinning propellers and sails in wind rather than wheels!', items: [{ label: 'Windmill', illustration: 'windmill' }, { label: 'Tractor', illustration: 'tractor' }, { label: 'Scooter', illustration: 'scooter' }, { label: 'Skateboard', illustration: 'skateboard' }], oddIndex: 0, explanation: 'Windmills turn tall sails in open air while tractors, scooters, and skateboards roll on tires!' },
+  { id: 'ob-79', prompt: 'Spot the fruit that is actually a tree NUT / oak seed, NOT soft fleshy produce!', items: [{ label: 'Acorn', illustration: 'acorn' }, { label: 'Plum', illustration: 'plum' }, { label: 'Avocado', illustration: 'avocado' }, { label: 'Pineapple', illustration: 'pineapple' }], oddIndex: 0, explanation: 'Acorns are hard-shelled oak seeds — plums, avocados, and pineapples are fleshy fruits!' },
+  { id: 'ob-80', prompt: 'Spot the liquid dairy drink among solid baked or orchard foods!', items: [{ label: 'Milk', illustration: 'milk' }, { label: 'Croissant', illustration: 'croissant' }, { label: 'Pumpkin', illustration: 'pumpkin' }, { label: 'Acorn', illustration: 'acorn' }], oddIndex: 0, explanation: 'Milk pours cleanly into a glass while croissant, pumpkin, and acorn are solid foods!' },
+  { id: 'ob-81', prompt: 'Spot the ride with NO handlebars where steering depends purely on foot balance!', items: [{ label: 'Skateboard', illustration: 'skateboard' }, { label: 'Scooter', illustration: 'scooter' }, { label: 'Bicycle', illustration: 'bicycle' }, { label: 'Tractor', illustration: 'tractor' }], oddIndex: 0, explanation: 'Skateboards have a clean flat board with zero handlebars or steering wheel!' },
+  { id: 'ob-82', prompt: 'Spot the underwater explorer craft instead of sky or track machines!', items: [{ label: 'Submarine', illustration: 'submarine' }, { label: 'Airplane', illustration: 'airplane' }, { label: 'Helicopter', illustration: 'helicopter' }, { label: 'Rocket', illustration: 'rocket' }], oddIndex: 0, explanation: 'Submarines dive beneath ocean waves while planes, choppers, and rockets travel skyward!' },
+  { id: 'ob-83', prompt: 'Spot the horseshoe metal bar that attracts iron nails without touching!', items: [{ label: 'Magnet', illustration: 'magnet' }, { label: 'Key', illustration: 'key' }, { label: 'Backpack', illustration: 'backpack' }, { label: 'Tent', illustration: 'tent' }], oddIndex: 0, explanation: 'Magnets produce an invisible magnetic field that pulls magnetic metals!' },
+  { id: 'ob-84', prompt: 'Spot the golden winner cup rather than shiny light sources!', items: [{ label: 'Trophy', illustration: 'trophy' }, { label: 'Lantern', illustration: 'lantern' }, { label: 'Sun', illustration: 'sun' }, { label: 'Star', illustration: 'star' }], oddIndex: 0, explanation: 'Trophies reward champions, whereas lanterns, suns, and stars shine bright light!' },
+  { id: 'ob-85', prompt: 'Spot the portable cloth shelter rather than heavy stone or wooden furniture!', items: [{ label: 'Tent', illustration: 'tent' }, { label: 'Castle', illustration: 'castle' }, { label: 'Windmill', illustration: 'windmill' }, { label: 'Clock', illustration: 'clock' }], oddIndex: 0, explanation: 'Tents fold neatly into bags for camping whereas stone castles and windmills stay built!' },
+  { id: 'ob-86', prompt: 'Spot the spiky woodland mammal covered in protective quills instead of smooth fur!', items: [{ label: 'Hedgehog', illustration: 'hedgehog' }, { label: 'Deer', illustration: 'deer' }, { label: 'Squirrel', illustration: 'squirrel' }, { label: 'Rabbit', illustration: 'rabbit' }], oddIndex: 0, explanation: 'Hedgehogs grow thousands of keratin spines to guard against danger!' },
+  { id: 'ob-87', prompt: 'Spot the creative art tool rather than outdoor hiking gear!', items: [{ label: 'Paintbrush', illustration: 'paintbrush' }, { label: 'Compass', illustration: 'compass' }, { label: 'Backpack', illustration: 'backpack' }, { label: 'Lantern', illustration: 'lantern' }], oddIndex: 0, explanation: 'Paintbrushes sweep paint onto paper while compass, backpack, and lantern go on trails!' },
+  { id: 'ob-88', prompt: 'Spot the creamy green fruit grown in warm orchards that is NEVER sweet pastry!', items: [{ label: 'Avocado', illustration: 'avocado' }, { label: 'Croissant', illustration: 'croissant' }, { label: 'Cupcake', illustration: 'cupcake' }, { label: 'Donut', illustration: 'donut' }], oddIndex: 0, explanation: 'Avocados are savoury creamy tree fruits, not bakery sweets!' },
+  { id: 'ob-89', prompt: 'Spot the tiny curved fish rather than giant marine animals!', items: [{ label: 'Seahorse', illustration: 'seahorse' }, { label: 'Whale', illustration: 'whale' }, { label: 'Dolphin', illustration: 'dolphin' }, { label: 'Submarine', illustration: 'submarine' }], oddIndex: 0, explanation: 'Seahorses measure just centimetres tall compared to whales, dolphins, and submarines!' },
+  { id: 'ob-90', prompt: 'Spot the smooth buttery baked crescent bread made from wheat flour!', items: [{ label: 'Croissant', illustration: 'croissant' }, { label: 'Pineapple', illustration: 'pineapple' }, { label: 'Plum', illustration: 'plum' }, { label: 'Pumpkin', illustration: 'pumpkin' }], oddIndex: 0, explanation: 'Croissants are oven-baked pastries while pineapple, plum, and pumpkin grow on plants!' },
 ];
 
-// Clean fix for ob-17 prompt/items so it's 100% crisp and obvious:
-ODD_BANK[16] = {
-  id: 'ob-17',
-  prompt: 'Spot the one that does NOT belong in the sky!',
-  items: [
-    { label: 'Rainbow', illustration: 'rainbow' },
-    { label: 'Airplane', illustration: 'airplane' },
-    { label: 'Rocket', illustration: 'rocket' },
-    { label: 'Crown', illustration: 'crown' },
-  ],
-  oddIndex: 3,
-  explanation: 'A golden crown sits on a head — rainbows, airplanes, and rockets belong high in the sky!',
-};
-
 export function getOddRoundsForPack(variantSeed: number): OddOneOutRound[] {
-  const start = (variantSeed % 30) * 2;
+  const start = (variantSeed % 45) * 2;
   return [ODD_BANK[start], ODD_BANK[start + 1]];
 }
 
-// 6. Shadow Match — 60 completely distinct target silhouettes across 30 packs (2 rounds per pack, zero repeats!)
+// 6. Shadow Match — 90 completely distinct target silhouettes across 45 packs (2 rounds per pack, zero repeats!)
 export interface ShadowRound {
   id: string;
   target: { label: string; illustration: string };
@@ -1453,9 +2076,45 @@ const CRISP_SHADOW_DISTRACTORS: { label: string; illustration: string }[] = [
   { label: 'Orange', illustration: 'orange' },
   { label: 'Train', illustration: 'train' },
   { label: 'Watermelon', illustration: 'watermelon' },
+  { label: 'Airplane', illustration: 'airplane' },
+  { label: 'Boat', illustration: 'boat' },
+  { label: 'Rocket', illustration: 'rocket' },
+  { label: 'Umbrella', illustration: 'umbrella' },
+  { label: 'Acorn', illustration: 'acorn' },
+  { label: 'Avocado', illustration: 'avocado' },
+  { label: 'Backpack', illustration: 'backpack' },
+  { label: 'Clock', illustration: 'clock' },
+  { label: 'Compass', illustration: 'compass' },
+  { label: 'Crab', illustration: 'crab' },
+  { label: 'Croissant', illustration: 'croissant' },
+  { label: 'Deer', illustration: 'deer' },
+  { label: 'Flamingo', illustration: 'flamingo' },
+  { label: 'Hedgehog', illustration: 'hedgehog' },
+  { label: 'Key', illustration: 'key' },
+  { label: 'Koala', illustration: 'koala' },
+  { label: 'Lantern', illustration: 'lantern' },
+  { label: 'Magnet', illustration: 'magnet' },
+  { label: 'Milk', illustration: 'milk' },
+  { label: 'Paintbrush', illustration: 'paintbrush' },
+  { label: 'Pineapple', illustration: 'pineapple' },
+  { label: 'Plum', illustration: 'plum' },
+  { label: 'Pumpkin', illustration: 'pumpkin' },
+  { label: 'Scooter', illustration: 'scooter' },
+  { label: 'Seahorse', illustration: 'seahorse' },
+  { label: 'Skateboard', illustration: 'skateboard' },
+  { label: 'Squirrel', illustration: 'squirrel' },
+  { label: 'Submarine', illustration: 'submarine' },
+  { label: 'Telescope', illustration: 'telescope' },
+  { label: 'Tent', illustration: 'tent' },
+  { label: 'Tractor', illustration: 'tractor' },
+  { label: 'Trophy', illustration: 'trophy' },
+  { label: 'Trumpet', illustration: 'trumpet' },
+  { label: 'Violin', illustration: 'violin' },
+  { label: 'Whale', illustration: 'whale' },
+  { label: 'Windmill', illustration: 'windmill' },
 ];
 
-// 30 packs × 2 unique targets = all 60 distinct shadows used exactly once!
+// 45 packs × 2 unique targets = 90 distinct shadows used exactly once!
 const SHADOW_PACK_PAIRS: [string, string][] = [
   ['cat', 'duck'],
   ['cow', 'elephant'],
@@ -1477,6 +2136,11 @@ const SHADOW_PACK_PAIRS: [string, string][] = [
   ['mushroom', 'tree'],
   ['castle', 'crown'],
   ['guitar', 'drum'],
+  ['koala', 'windmill'],
+  ['whale', 'crab'],
+  ['pineapple', 'avocado'],
+  ['squirrel', 'acorn'],
+  ['tractor', 'plum'],
   ['teddy', 'kite'],
   ['balloon', 'sailboat'],
   ['helicopter', 'fire_truck'],
@@ -1487,6 +2151,16 @@ const SHADOW_PACK_PAIRS: [string, string][] = [
   ['cake', 'car'],
   ['grapes', 'orange'],
   ['train', 'watermelon'],
+  ['submarine', 'seahorse'],
+  ['flamingo', 'deer'],
+  ['croissant', 'milk'],
+  ['pumpkin', 'scooter'],
+  ['skateboard', 'trumpet'],
+  ['violin', 'compass'],
+  ['telescope', 'lantern'],
+  ['tent', 'backpack'],
+  ['key', 'clock'],
+  ['magnet', 'trophy'],
 ];
 
 export function getShadowRoundsForPack(
@@ -1514,7 +2188,7 @@ export function getShadowRoundsForPack(
   });
 }
 
-// 7. Story Builder — 30 completely distinct Story Decks (matched 1-to-1 with 30 Story Builder 3D scenes)
+// 7. Story Builder — 45 completely distinct Story Decks (matched 1-to-1 with 45 Story Builder 3D scenes)
 export interface StoryCard {
   id: string;
   title: string;
@@ -1793,8 +2467,74 @@ export const STORY_DECKS: StoryDeck[] = [
       { id: 'st19-6', title: 'Dog', illustration: 'dog', sentence: 'Space pup watched safely on the cabin monitor!' },
     ],
   },
+  // New Intermediate 20..24
+  {
+    title: 'Treehouse Bakery Treat',
+    opener: 'High up in a sunny oak canopy, sweet pastry aromas drifted from a tiny wooden bakery.',
+    ending: 'Forest friends shared warm flaky pastries under twinkling leaves!',
+    cards: [
+      { id: 'st30-1', title: 'Croissant', illustration: 'croissant', sentence: 'Warm golden croissants cooled on a wooden tray.' },
+      { id: 'st30-2', title: 'Milk', illustration: 'milk', sentence: 'Tall glasses of fresh milk stood ready beside plates.' },
+      { id: 'st30-3', title: 'Squirrel', illustration: 'squirrel', sentence: 'Our helpful baker squirrel dusted sugar lightly.' },
+      { id: 'st30-4', title: 'Strawberry', illustration: 'strawberry', sentence: 'Bright red berries topped every sweet plate.' },
+      { id: 'st30-5', title: 'Cupcake', illustration: 'cupcake', sentence: 'Swirly frosted cupcakes winked from the window shelf.' },
+      { id: 'st30-6', title: 'Bird', illustration: 'bird', sentence: 'Songbirds hummed cheerfully outside the treehouse door.' },
+    ],
+  },
+  {
+    title: 'Butterfly Glasshouse',
+    opener: 'Inside a sunlit dome of blooming flowers, gentle wings shimmered in rainbow mist.',
+    ending: 'Every blossom glowed bright under the warm glass sky!',
+    cards: [
+      { id: 'st31-1', title: 'Butterfly', illustration: 'butterfly', sentence: 'Coloured butterflies swirled past tall green ferns.' },
+      { id: 'st31-2', title: 'Flower', illustration: 'flower', sentence: 'Warm pink blossoms spilled sweet morning nectar.' },
+      { id: 'st31-3', title: 'Bee', illustration: 'bee', sentence: 'Fuzzy bumblebees hummed calmly from bloom to bloom.' },
+      { id: 'st31-4', title: 'Flamingo', illustration: 'flamingo', sentence: 'A rosy flamingo balanced neatly by the fountain.' },
+      { id: 'st31-5', title: 'Pineapple', illustration: 'pineapple', sentence: 'Tropical fruit palms stretched toward the glass roof.' },
+      { id: 'st31-6', title: 'Rainbow', illustration: 'rainbow', sentence: 'Water sprinklers cast a tiny mist rainbow.' },
+    ],
+  },
+  {
+    title: 'Koala Park Picnic',
+    opener: 'Under wide park trees, cozy friends unrolled a sunny plaid blanket for lunch.',
+    ending: 'With full tummies and smiles, everyone cheered a happy picnic day!',
+    cards: [
+      { id: 'st32-1', title: 'Koala', illustration: 'koala', sentence: 'Cuddly koala waved hello beside the wicker basket.' },
+      { id: 'st32-2', title: 'Avocado', illustration: 'avocado', sentence: 'Fresh sliced avocados sat crisp on wooden plates.' },
+      { id: 'st32-3', title: 'Plum', illustration: 'plum', sentence: 'Sweet purple plums sparkled inside a blue bowl.' },
+      { id: 'st32-4', title: 'Pineapple', illustration: 'pineapple', sentence: 'Sunny pineapple rings smelled fresh and tropical.' },
+      { id: 'st32-5', title: 'Scooter', illustration: 'scooter', sentence: 'Kids parked bright kick scooters safely on the grass.' },
+      { id: 'st32-6', title: 'Balloon', illustration: 'balloon', sentence: 'A yellow balloon bobbed merrily above the basket.' },
+    ],
+  },
+  {
+    title: 'Windmill Meadow Morning',
+    opener: 'Early golden breezes spun four wooden sails above a tulip farm meadow.',
+    ending: 'Rolling baskets homeward, farm pals waved at sunset!',
+    cards: [
+      { id: 'st33-1', title: 'Windmill', illustration: 'windmill', sentence: 'The tall wooden windmill spun smoothly in the breeze.' },
+      { id: 'st33-2', title: 'Tractor', illustration: 'tractor', sentence: 'A shiny farm tractor chugged gently past rows.' },
+      { id: 'st33-3', title: 'Cow', illustration: 'cow', sentence: 'Spotted meadow cows greeted walkers along the fence.' },
+      { id: 'st33-4', title: 'Pumpkin', illustration: 'pumpkin', sentence: 'Plump orange pumpkins ripened by the barn wall.' },
+      { id: 'st33-5', title: 'Apple', illustration: 'apple', sentence: 'Crates of bright orchard apples awaited market day.' },
+      { id: 'st33-6', title: 'Sun', illustration: 'sun', sentence: 'Bright morning sun warmed the rolling flower hills.' },
+    ],
+  },
+  {
+    title: 'Autumn Pumpkin Cart',
+    opener: 'Crisp October air rustled maple leaves as friends loaded pumpkins onto the garden cart.',
+    ending: 'Warm cinnamon pies awaited back inside the cozy kitchen!',
+    cards: [
+      { id: 'st34-1', title: 'Pumpkin', illustration: 'pumpkin', sentence: 'Biggest orange pumpkins filled the wooden wagon.' },
+      { id: 'st34-2', title: 'Hedgehog', illustration: 'hedgehog', sentence: 'A friendly hedgehog peeked from golden oak leaves.' },
+      { id: 'st34-3', title: 'Acorn', illustration: 'acorn', sentence: 'Shiny brown acorns dotted the soft moss trail.' },
+      { id: 'st34-4', title: 'Deer', illustration: 'deer', sentence: 'A gentle woodland deer listened quietly nearby.' },
+      { id: 'st34-5', title: 'Milk', illustration: 'milk', sentence: 'Warm milk steamed cheerfully inside ceramic mugs.' },
+      { id: 'st34-6', title: 'Lantern', illustration: 'lantern', sentence: 'A glowing brass lantern lit the garden gate.' },
+    ],
+  },
 
-  // Difficult 20..29
+  // Difficult 25..44
   {
     title: 'Pirate Island Cove',
     opener: 'Anchored inside a secret emerald lagoon, a wooden pirate ship searched for lost clues.',
@@ -1925,13 +2665,144 @@ export const STORY_DECKS: StoryDeck[] = [
       { id: 'st29-6', title: 'Rainbow', illustration: 'rainbow', sentence: 'A misty rainbow arched bright across the pool!' },
     ],
   },
+  // New Difficult 35..44
+  {
+    title: 'Moonlit Space Playground',
+    opener: 'Out on a starry pastel asteroid park, tiny astronauts zoomed past glowing Saturn rings.',
+    ending: 'Time to hop aboard the rocket slide back down to Earth!',
+    cards: [
+      { id: 'st35-1', title: 'Rocket', illustration: 'rocket', sentence: 'Shiny silver rockets gleamed beside the slide!' },
+      { id: 'st35-2', title: 'Telescope', illustration: 'telescope', sentence: 'Kids spotted bright comets through brass lenses.' },
+      { id: 'st35-3', title: 'Star', illustration: 'star', sentence: 'Shooting stars traced neon trails above the swings.' },
+      { id: 'st35-4', title: 'Moon', illustration: 'moon', sentence: 'A bouncy crater path curved around silver dust.' },
+      { id: 'st35-5', title: 'Skateboard', illustration: 'skateboard', sentence: 'Low-gravity skateboards glided smoothly over ramps.' },
+      { id: 'st35-6', title: 'Lantern', illustration: 'lantern', sentence: 'Soft nebula lanterns turned twilight cosmic gold.' },
+    ],
+  },
+  {
+    title: 'Rainy Corner Bookshop',
+    opener: 'Raindrops shimmered down shop panes while cozy lamps warmed a wooden corner bookshop.',
+    ending: 'With fresh stories tucked inside packs, readers stepped happily onto sunny sidewalks!',
+    cards: [
+      { id: 'st36-1', title: 'Book', illustration: 'book', sentence: 'Shelves of picture tales reached high to the rafters.' },
+      { id: 'st36-2', title: 'Umbrella', illustration: 'umbrella', sentence: 'Bright striped umbrellas dripped softly by the door.' },
+      { id: 'st36-3', title: 'Cat', illustration: 'cat', sentence: 'The shop’s fluffy cat curled atop a velvet cushion.' },
+      { id: 'st36-4', title: 'Clock', illustration: 'clock', sentence: 'A ticking grandfather clock chimed four o’clock.' },
+      { id: 'st36-5', title: 'Backpack', illustration: 'backpack', sentence: 'Kids zipped favourite novels safely inside backpacks.' },
+      { id: 'st36-6', title: 'Croissant', illustration: 'croissant', sentence: 'Warm buttery croissants rested near tea saucers.' },
+    ],
+  },
+  {
+    title: 'Deep Reef Submarine',
+    opener: 'Glowing portholes lit emerald waters as our yellow submarine glided past sea canyons.',
+    ending: 'Surfacing at sunset, the crew waved goodbye to smiling ocean whales!',
+    cards: [
+      { id: 'st37-1', title: 'Submarine', illustration: 'submarine', sentence: 'The trusty yellow submarine steered softly over coral.' },
+      { id: 'st37-2', title: 'Whale', illustration: 'whale', sentence: 'A gentle blue whale sang deep reef greetings.' },
+      { id: 'st37-3', title: 'Seahorse', illustration: 'seahorse', sentence: 'Curly orange seahorses swayed in tall sea grass.' },
+      { id: 'st37-4', title: 'Crab', illustration: 'crab', sentence: 'A cheerful beach crab waved hello from sand rocks.' },
+      { id: 'st37-5', title: 'Compass', illustration: 'compass', sentence: 'Our brass compass kept our deep ocean course true.' },
+      { id: 'st37-6', title: 'Dolphin', illustration: 'dolphin', sentence: 'Playful dolphins raced beside the glowing window.' },
+    ],
+  },
+  {
+    title: 'Hedgehog Brass Band',
+    opener: 'Beneath festive lantern trees, woodland animals tuned instruments for Saturday evening concert.',
+    ending: 'After a joyful encore, the crowd cheered loud and proud!',
+    cards: [
+      { id: 'st38-1', title: 'Hedgehog', illustration: 'hedgehog', sentence: 'Little hedgehog tapped a bright parade beat.' },
+      { id: 'st38-2', title: 'Trumpet', illustration: 'trumpet', sentence: 'Golden trumpets rang proud fanfares across the lawn.' },
+      { id: 'st38-3', title: 'Violin', illustration: 'violin', sentence: 'Warm violin bows drew gentle woodland harmonies.' },
+      { id: 'st38-4', title: 'Drum', illustration: 'drum', sentence: 'Booming drums kept every dancer stepping together.' },
+      { id: 'st38-5', title: 'Guitar', illustration: 'guitar', sentence: 'Acoustic guitars strummed happy folk chords.' },
+      { id: 'st38-6', title: 'Trophy', illustration: 'trophy', sentence: 'The forest orchestra earned a gleaming gold trophy!' },
+    ],
+  },
+  {
+    title: 'Pine Trail Campfire',
+    opener: 'Following mountain compass marks, hikers pitched colourful tents in a pine clearing.',
+    ending: 'Beneath glowing stars, stories warmed everyone around the embers!',
+    cards: [
+      { id: 'st39-1', title: 'Tent', illustration: 'tent', sentence: 'Our striped canvas tent stood cosy by pine trunks.' },
+      { id: 'st39-2', title: 'Backpack', illustration: 'backpack', sentence: 'Sturdy backpacks rested neatly beside wooden benches.' },
+      { id: 'st39-3', title: 'Compass', illustration: 'compass', sentence: 'Our pocket compass pointed cleanly north up the ridge.' },
+      { id: 'st39-4', title: 'Lantern', illustration: 'lantern', sentence: 'A warm camp lantern hung high from a branch.' },
+      { id: 'st39-5', title: 'Deer', illustration: 'deer', sentence: 'A shy deer trotted gently past distant ferns.' },
+      { id: 'st39-6', title: 'Star', illustration: 'star', sentence: 'Clear mountain stars twinkled straight overhead.' },
+    ],
+  },
+  {
+    title: 'Flamingo Sunset Lagoon',
+    opener: 'Pink reflections shimmered across quiet waters where tall tropical birds rested at dusk.',
+    ending: 'Drifting ripples carried peaceful music until morning!',
+    cards: [
+      { id: 'st40-1', title: 'Flamingo', illustration: 'flamingo', sentence: 'Bright flamingos stood gracefully on mirror waters.' },
+      { id: 'st40-2', title: 'Pineapple', illustration: 'pineapple', sentence: 'Sweet island pineapples ripened near sandy banks.' },
+      { id: 'st40-3', title: 'Crab', illustration: 'crab', sentence: 'Tiny crabs tiptoed along mossy shore pebbles.' },
+      { id: 'st40-4', title: 'Sailboat', illustration: 'sailboat', sentence: 'White canvas sails drifted lazily near the horizon.' },
+      { id: 'st40-5', title: 'Turtle', illustration: 'turtle', sentence: 'A quiet turtle poked up for evening air.' },
+      { id: 'st40-6', title: 'Sun', illustration: 'sun', sentence: 'Golden sunset rays painted lagoon ripples peach.' },
+    ],
+  },
+  {
+    title: 'Squirrel Acorn Hollow',
+    opener: 'Golden maple leaves tumbled outside our oak nook as squirrel counted crunchy winter supplies.',
+    ending: 'Safe and warm inside the hollow, forest friends shared bedtime tea!',
+    cards: [
+      { id: 'st41-1', title: 'Squirrel', illustration: 'squirrel', sentence: 'Speedy squirrel carried big nuts up spiral bark.' },
+      { id: 'st41-2', title: 'Acorn', illustration: 'acorn', sentence: 'Glossy acorns filled every wooden storage jar.' },
+      { id: 'st41-3', title: 'Mushroom', illustration: 'mushroom', sentence: 'Red forest mushrooms lined the mossy doorstep.' },
+      { id: 'st41-4', title: 'Owl', illustration: 'owl', sentence: 'Neighbour owl checked in from the upper branch.' },
+      { id: 'st41-5', title: 'Plum', illustration: 'plum', sentence: 'Dried purple plums sweetened the autumn table.' },
+      { id: 'st41-6', title: 'Key', illustration: 'key', sentence: 'A shiny brass key locked the pantry cupboard safe.' },
+    ],
+  },
+  {
+    title: 'Sunny Park Scooter Race',
+    opener: 'Cheered by friends along smooth park loops, young riders lined up wearing colourful helmets.',
+    ending: 'High-fives and golden trophies celebrated fair play for every racer!',
+    cards: [
+      { id: 'st42-1', title: 'Scooter', illustration: 'scooter', sentence: 'Bright scooters zipped smoothly around chalk cones.' },
+      { id: 'st42-2', title: 'Skateboard', illustration: 'skateboard', sentence: 'Skaters carved gentle S-turns down the sunny path.' },
+      { id: 'st42-3', title: 'Bicycle', illustration: 'bicycle', sentence: 'Bell-ringing bikes paced the cheerful relay lap.' },
+      { id: 'st42-4', title: 'Clock', illustration: 'clock', sentence: 'The park stopwatch clocked friendly finish times.' },
+      { id: 'st42-5', title: 'Milk', illustration: 'milk', sentence: 'Cold milk bottles refreshed everyone at the table.' },
+      { id: 'st42-6', title: 'Trophy', illustration: 'trophy', sentence: 'Every rider cheered as the gold cup shone!' },
+    ],
+  },
+  {
+    title: 'Secret Garden Key',
+    opener: 'Hidden behind ivy vines stood an arched wooden door waiting for its missing golden key.',
+    ending: 'With a soft click, a sunlit wonderland of blooms opened before us!',
+    cards: [
+      { id: 'st43-1', title: 'Key', illustration: 'key', sentence: 'A patterned brass key glinted inside mossy roots.' },
+      { id: 'st43-2', title: 'Castle', illustration: 'castle', sentence: 'Ivy stone arches led toward a peaceful courtyard.' },
+      { id: 'st43-3', title: 'Flower', illustration: 'flower', sentence: 'Fragrant blossoms bloomed beside pebble paths.' },
+      { id: 'st43-4', title: 'Paintbrush', illustration: 'paintbrush', sentence: 'Artists set up easels to sketch bright petals.' },
+      { id: 'st43-5', title: 'Koala', illustration: 'koala', sentence: 'A plush koala sat calmly on a stone bench.' },
+      { id: 'st43-6', title: 'Butterfly', illustration: 'butterfly', sentence: 'Blue butterflies guided visitors past sunny ponds.' },
+    ],
+  },
+  {
+    title: 'Backyard Science Bench',
+    opener: 'Curious young inventors laid out magnets, lenses, paints, and timers across the sunny patio table.',
+    ending: 'Every tiny question unlocked a brand-new discovery!',
+    cards: [
+      { id: 'st44-1', title: 'Magnet', illustration: 'magnet', sentence: 'Horseshoe magnets clicked playfully onto steel clips.' },
+      { id: 'st44-2', title: 'Telescope', illustration: 'telescope', sentence: 'Our sky telescope stood poised for starry evenings.' },
+      { id: 'st44-3', title: 'Compass', illustration: 'compass', sentence: 'Magnetic needles swung north toward the oak tree.' },
+      { id: 'st44-4', title: 'Clock', illustration: 'clock', sentence: 'Timers clocked how fast toy sailboats crossed tubs.' },
+      { id: 'st44-5', title: 'Paintbrush', illustration: 'paintbrush', sentence: 'Bright charts recorded every colourful result.' },
+      { id: 'st44-6', title: 'Trophy', illustration: 'trophy', sentence: 'Science club earned a gleaming gold explorer cup!' },
+    ],
+  },
 ];
 
 export function getStoryDeckForPack(variantSeed: number): StoryDeck {
   return STORY_DECKS[variantSeed % STORY_DECKS.length];
 }
 
-// 8. Recognize & Name — 30 completely distinct themed 4-item vocabulary boards
+// 8. Recognize & Name — 45 completely distinct themed 4-item vocabulary boards
 export interface RecognizeItem {
   id: string;
   name: string;
@@ -2079,13 +2950,48 @@ export const RECOGNIZE_PACKS: RecognizeItem[][] = [
   ],
   // 19: Music & Story Hour
   [
-    { id: 'rec19-1', name: 'Guitar', illustration: 'guitar', clue: 'Pluck and strum wooden strings for campfire tunes.' },
-    { id: 'rec19-2', name: 'Drum', illustration: 'drum', clue: 'Steady parade beat kept with two wooden sticks.' },
+    { id: 'rec19-1', name: 'Trumpet', illustration: 'trumpet', clue: 'Shiny brass horn cheering parades with bright notes.' },
+    { id: 'rec19-2', name: 'Violin', illustration: 'violin', clue: 'Four-string wooden instrument played gracefully with a bow.' },
     { id: 'rec19-3', name: 'Book', illustration: 'book', clue: 'Opens whole new worlds of pictures and words.' },
-    { id: 'rec19-4', name: 'Teddy', illustration: 'teddy', clue: 'Cozy reading companion waiting beside the lamp.' },
+    { id: 'rec19-4', name: 'Paintbrush', illustration: 'paintbrush', clue: 'Soft-bristle brush sweeping bright colours across art pages.' },
+  ],
+  // 20: Woodland Mammals & Nuts
+  [
+    { id: 'rec30-1', name: 'Koala', illustration: 'koala', clue: 'Cuddly tree climber munching fragrant eucalyptus leaves.' },
+    { id: 'rec30-2', name: 'Hedgehog', illustration: 'hedgehog', clue: 'Small garden mammal wearing soft protective spines.' },
+    { id: 'rec30-3', name: 'Squirrel', illustration: 'squirrel', clue: 'Busy tail-fluffing jumper storing autumn acorns.' },
+    { id: 'rec30-4', name: 'Acorn', illustration: 'acorn', clue: 'Capped oak nut buried gently for winter snacks.' },
+  ],
+  // 21: Deep Ocean Explorers
+  [
+    { id: 'rec31-1', name: 'Whale', illustration: 'whale', clue: 'Giant gentle ocean mammal singing across blue water.' },
+    { id: 'rec31-2', name: 'Crab', illustration: 'crab', clue: 'Sideways beach walker carrying two tidy red claws.' },
+    { id: 'rec31-3', name: 'Seahorse', illustration: 'seahorse', clue: 'Curly-tailed reef fish hovering upright in sea grass.' },
+    { id: 'rec31-4', name: 'Submarine', illustration: 'submarine', clue: 'Underwater vessel peeking out with a bright periscope.' },
+  ],
+  // 22: Fresh Kitchen & Market
+  [
+    { id: 'rec32-1', name: 'Pineapple', illustration: 'pineapple', clue: 'Spiky-crowned golden fruit tasting sweet and tropical.' },
+    { id: 'rec32-2', name: 'Avocado', illustration: 'avocado', clue: 'Creamy green fruit hiding a round stone inside.' },
+    { id: 'rec32-3', name: 'Croissant', illustration: 'croissant', clue: 'Flaky buttery crescent bread baked golden warm.' },
+    { id: 'rec32-4', name: 'Milk', illustration: 'milk', clue: 'Cool creamy dairy drink poured tall beside cookies.' },
+  ],
+  // 23: Country Harvest & Wheels
+  [
+    { id: 'rec33-1', name: 'Tractor', illustration: 'tractor', clue: 'Strong farm engine rolling on giant knobby tires.' },
+    { id: 'rec33-2', name: 'Windmill', illustration: 'windmill', clue: 'Four breezy sails spinning cleanly over meadow hills.' },
+    { id: 'rec33-3', name: 'Pumpkin', illustration: 'pumpkin', clue: 'Bright ribbed orange squash grown along garden vines.' },
+    { id: 'rec33-4', name: 'Plum', illustration: 'plum', clue: 'Glossy sweet purple fruit picked fresh in summer.' },
+  ],
+  // 24: Orchestra & Park Riders
+  [
+    { id: 'rec34-1', name: 'Trumpet', illustration: 'trumpet', clue: 'Shiny brass horn cheering parades with bright notes.' },
+    { id: 'rec34-2', name: 'Violin', illustration: 'violin', clue: 'Four-string wooden instrument played gracefully with a bow.' },
+    { id: 'rec34-3', name: 'Scooter', illustration: 'scooter', clue: 'Kick-along two-wheeler steered cleanly on park paths.' },
+    { id: 'rec34-4', name: 'Skateboard', illustration: 'skateboard', clue: 'Four-wheel balanced deck rolling smoothly outdoors.' },
   ],
 
-  // Difficult 20..29
+  // Difficult 25..44
   // 20: Nocturnal & Space Watch
   [
     { id: 'rec20-1', name: 'Moon', illustration: 'moon', clue: 'Reflects sunlight around Earth in gentle monthly phases.' },
@@ -2155,6 +3061,76 @@ export const RECOGNIZE_PACKS: RecognizeItem[][] = [
     { id: 'rec29-2', name: 'Orange', illustration: 'orange', clue: 'Fragrant segmented citrus grown in sunny groves.' },
     { id: 'rec29-3', name: 'Cherry', illustration: 'cherry', clue: 'Tart-sweet stone fruit ripening in early summer.' },
     { id: 'rec29-4', name: 'Zebra', illustration: 'zebra', clue: 'African equine known for dazzling stripe camouflage.' },
+  ],
+  // 35: Camping & Night Trails
+  [
+    { id: 'rec35-1', name: 'Tent', illustration: 'tent', clue: 'Domed fabric camp shelter pitched beneath tall pines.' },
+    { id: 'rec35-2', name: 'Backpack', illustration: 'backpack', clue: 'Padded twin-strap pack carrying books and trail snacks.' },
+    { id: 'rec35-3', name: 'Lantern', illustration: 'lantern', clue: 'Warm handled camp light glowing safely in dusk.' },
+    { id: 'rec35-4', name: 'Compass', illustration: 'compass', clue: 'Magnetic pocket needle pointing steadily toward North.' },
+  ],
+  // 36: Science, Art & Time
+  [
+    { id: 'rec36-1', name: 'Telescope', illustration: 'telescope', clue: 'Optical lens tube bringing moon craters and stars near.' },
+    { id: 'rec36-2', name: 'Magnet', illustration: 'magnet', clue: 'Red horseshoe bar pulling iron objects with invisible force.' },
+    { id: 'rec36-3', name: 'Clock', illustration: 'clock', clue: 'Two ticking hands telling hours and minutes cleanly.' },
+    { id: 'rec36-4', name: 'Paintbrush', illustration: 'paintbrush', clue: 'Soft-bristle tool sweeping bright watercolours across art.' },
+  ],
+  // 37: Tropical Lagoon & Woods
+  [
+    { id: 'rec37-1', name: 'Flamingo', illustration: 'flamingo', clue: 'Rosy wading bird balancing calmly on one slender leg.' },
+    { id: 'rec37-2', name: 'Deer', illustration: 'deer', clue: 'Graceful woodland browser stepping lightly on hooves.' },
+    { id: 'rec37-3', name: 'Key', illustration: 'key', clue: 'Notched golden opener unlocking treasure boxes safely.' },
+    { id: 'rec37-4', name: 'Trophy', illustration: 'trophy', clue: 'Gleaming championship cup rewarding bright teamwork.' },
+  ],
+  // 38: Marine Engineers & Whales
+  [
+    { id: 'rec38-1', name: 'Submarine', illustration: 'submarine', clue: 'Deep-diving sea vessel using water tanks to submerge.' },
+    { id: 'rec38-2', name: 'Whale', illustration: 'whale', clue: 'Air-breathing ocean giant surfacing for tall sprays.' },
+    { id: 'rec38-3', name: 'Compass', illustration: 'compass', clue: 'Essential navigation tool showing true sea bearings.' },
+    { id: 'rec38-4', name: 'Seahorse', illustration: 'seahorse', clue: 'Tiny armoured fish clinging gently with its curled tail.' },
+  ],
+  // 39: Autumn Forest Harvest
+  [
+    { id: 'rec39-1', name: 'Acorn', illustration: 'acorn', clue: 'Hard-shelled oak nut sprouting tall future trees.' },
+    { id: 'rec39-2', name: 'Squirrel', illustration: 'squirrel', clue: 'Nimble climber using a bushy tail for mid-air balance.' },
+    { id: 'rec39-3', name: 'Hedgehog', illustration: 'hedgehog', clue: 'Nocturnal garden helper munching beetles at twilight.' },
+    { id: 'rec39-4', name: 'Pumpkin', illustration: 'pumpkin', clue: 'Giant autumn squash grown from yellow blossoms.' },
+  ],
+  // 40: Bakery Morning Delights
+  [
+    { id: 'rec40-1', name: 'Croissant', illustration: 'croissant', clue: 'Layered pastry folded with butter before baking crisp.' },
+    { id: 'rec40-2', name: 'Milk', illustration: 'milk', clue: 'Nutrient-rich dairy glass helping growing bones stay sturdy.' },
+    { id: 'rec40-3', name: 'Cherry', illustration: 'cherry', clue: 'Bright ruby orchard fruit paired neatly on a stem.' },
+    { id: 'rec40-4', name: 'Cupcake', illustration: 'cupcake', clue: 'Golden frosted mini cake topped with sweet swirls.' },
+  ],
+  // 41: Clean Energy & Farming
+  [
+    { id: 'rec41-1', name: 'Windmill', illustration: 'windmill', clue: 'Converts steady wind power into gentle spinning motion.' },
+    { id: 'rec41-2', name: 'Tractor', illustration: 'tractor', clue: 'Heavy-traction engine helping plough and harvest fields.' },
+    { id: 'rec41-3', name: 'Plum', illustration: 'plum', clue: 'Stone fruit ripening deep violet across sunny orchards.' },
+    { id: 'rec41-4', name: 'Koala', illustration: 'koala', clue: 'Australian eucalyptus feeder resting most of the day.' },
+  ],
+  // 42: Brass & String Stage
+  [
+    { id: 'rec42-1', name: 'Trumpet', illustration: 'trumpet', clue: 'Presses three valves to bend bright brass sound waves.' },
+    { id: 'rec42-2', name: 'Violin', illustration: 'violin', clue: 'Resonant wood chamber singing under horsehair strings.' },
+    { id: 'rec42-3', name: 'Trophy', illustration: 'trophy', clue: 'Polished award cup given for musical or puzzle mastery.' },
+    { id: 'rec42-4', name: 'Paintbrush', illustration: 'paintbrush', clue: 'Creative craft brush mixing soft pastels and bold shades.' },
+  ],
+  // 43: Trail & Astronomy Gear
+  [
+    { id: 'rec43-1', name: 'Telescope', illustration: 'telescope', clue: 'Curved glass lenses bringing distant planets clearly in view.' },
+    { id: 'rec43-2', name: 'Lantern', illustration: 'lantern', clue: 'Weather-shielded lamp brightening starry evening camps.' },
+    { id: 'rec43-3', name: 'Tent', illustration: 'tent', clue: 'Flexible dome poles keeping campers dry under stars.' },
+    { id: 'rec43-4', name: 'Backpack', illustration: 'backpack', clue: 'Balanced daypack organizing water, maps, and warm layers.' },
+  ],
+  // 44: Motion, Clocks & Curiosity
+  [
+    { id: 'rec44-1', name: 'Scooter', illustration: 'scooter', clue: 'Low-deck park ride gliding swiftly on two wheels.' },
+    { id: 'rec44-2', name: 'Skateboard', illustration: 'skateboard', clue: 'Wooden balance board turning smoothly on four urethane wheels.' },
+    { id: 'rec44-3', name: 'Magnet', illustration: 'magnet', clue: 'Invisible magnetic poles pulling North toward South.' },
+    { id: 'rec44-4', name: 'Clock', illustration: 'clock', clue: 'Measures passing hours and minutes round twelve numerals.' },
   ],
 ];
 

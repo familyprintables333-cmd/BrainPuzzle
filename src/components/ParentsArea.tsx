@@ -16,8 +16,8 @@ import { AVATAR_OPTIONS } from '../data/avatars';
 import {
   getCategoryLevelCompletedCount,
   getCompletedCountForLevel,
+  getPuzzlesPerCategoryForLevel,
   getTotalStars,
-  PUZZLES_PER_CATEGORY_LEVEL,
   TOTAL_PUZZLES_ALL,
 } from '../utils/storage';
 
@@ -273,7 +273,7 @@ export const ParentsArea: React.FC<ParentsAreaProps> = ({
           {/* Learning Progress Breakdown */}
           <div className="card-depth rounded-3xl bg-white border border-slate-200/80 p-5 sm:p-6 space-y-3 shadow-sm">
             <h2 className="font-display font-bold text-lg text-slate-900">
-              Progress by Category ({PUZZLES_PER_CATEGORY_LEVEL} puzzles per level)
+              Progress by Category (Basic 10 · Interm 15 · Diff 20)
             </h2>
             <p className="text-sm text-slate-600">
               All progress is stored privately on this device only. No account or internet login is used.
@@ -288,13 +288,13 @@ export const ParentsArea: React.FC<ParentsAreaProps> = ({
                     <p className="font-bold text-slate-900 text-sm">{cat.title}</p>
                     <div className="flex items-center gap-2.5 text-xs font-bold tabular-nums shrink-0">
                       <span className="text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-200/60">
-                        Basic: {b}/{PUZZLES_PER_CATEGORY_LEVEL}
+                        Basic: {b}/{getPuzzlesPerCategoryForLevel('basic')}
                       </span>
                       <span className="text-sky-700 bg-sky-50 px-2 py-0.5 rounded-md border border-sky-200/60">
-                        Interm: {i}/{PUZZLES_PER_CATEGORY_LEVEL}
+                        Interm: {i}/{getPuzzlesPerCategoryForLevel('intermediate')}
                       </span>
                       <span className="text-amber-700 bg-amber-50 px-2 py-0.5 rounded-md border border-amber-200/60">
-                        Diff: {d}/{PUZZLES_PER_CATEGORY_LEVEL}
+                        Diff: {d}/{getPuzzlesPerCategoryForLevel('difficult')}
                       </span>
                     </div>
                   </div>
@@ -307,7 +307,7 @@ export const ParentsArea: React.FC<ParentsAreaProps> = ({
           <div className="card-depth rounded-3xl bg-gradient-to-br from-rose-50/70 to-white border border-rose-200/80 p-5 sm:p-6 space-y-3 shadow-xs">
             <h3 className="font-display font-bold text-lg text-slate-900">Reset Device Progress</h3>
             <p className="text-sm text-slate-700">
-              Clear saved stars, rank badges, stickers, and favourites on this device to start fresh.
+              Clear saved stars, rank badges, and stickers on this device to start fresh.
             </p>
             {!confirmReset ? (
               <button

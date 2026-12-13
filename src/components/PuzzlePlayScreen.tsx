@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { ArrowLeft, Gift, Heart, Lightbulb, Lock, Star, WifiOff } from 'lucide-react';
+import { ArrowLeft, Gift, Lightbulb, Lock, Star, WifiOff } from 'lucide-react';
 import {
   AppProgressState,
   DifficultyLevel,
@@ -11,8 +11,8 @@ import { CATEGORY_CARDS, isPuzzleOfflineReady } from '../data/puzzlesCatalog';
 import {
   getCategoryLevelCompletedCount,
   getCategoryUnlockHint,
+  getPuzzlesPerCategoryForLevel,
   isCategoryLevelUnlocked,
-  PUZZLES_PER_CATEGORY_LEVEL,
 } from '../utils/storage';
 import { OfflineNoticeCard } from './OfflineNoticeCard';
 import { PuzzleVictoryModal } from './PuzzleVictoryModal';
@@ -37,14 +37,12 @@ interface PuzzlePlayScreenProps {
   puzzle: PuzzleItem;
   allPuzzles: PuzzleItem[];
   progress: AppProgressState;
-  isFavourite: boolean;
   isOnline: boolean;
   hintTokens: number;
   soundEnabled: boolean;
   voiceEnabled: boolean;
   onBack: () => void;
   onSelectPuzzle: (puzzle: PuzzleItem) => void;
-  onToggleFavourite: (id: string) => void;
   onConsumeHint: () => boolean;
   onAddHints: (count: number) => void;
   onRecordWin: (
@@ -68,14 +66,12 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
   puzzle,
   allPuzzles,
   progress,
-  isFavourite,
   isOnline,
   hintTokens,
   soundEnabled,
   voiceEnabled,
   onBack,
   onSelectPuzzle,
-  onToggleFavourite,
   onConsumeHint,
   onAddHints,
   onRecordWin,
@@ -98,7 +94,7 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
 
   const nextPuzzleTarget = useMemo<{ puzzle: PuzzleItem; label: string } | null>(() => {
     const nextIdx = puzzle.packIndex + 1;
-    if (nextIdx <= PUZZLES_PER_CATEGORY_LEVEL) {
+    if (nextIdx <= getPuzzlesPerCategoryForLevel(puzzle.level)) {
       const sameLevelNext = allPuzzles.find(
         (p) =>
           p.category === puzzle.category &&
@@ -139,11 +135,12 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
       return;
     }
     soundFX.tap(soundEnabled);
+    const targetPackIndex = Math.min(puzzle.packIndex, getPuzzlesPerCategoryForLevel(targetLevel));
     const match = allPuzzles.find(
       (p) =>
         p.category === puzzle.category &&
         p.level === targetLevel &&
-        p.packIndex === puzzle.packIndex
+        p.packIndex === targetPackIndex
     );
     if (match) {
       setVictoryData(null);
@@ -181,7 +178,8 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
       },
     };
     const newCount = getCategoryLevelCompletedCount(tempProgress, puzzle.category, level);
-    const isLevelFinished = prevCount < PUZZLES_PER_CATEGORY_LEVEL && newCount >= PUZZLES_PER_CATEGORY_LEVEL;
+    const levelTotal = getPuzzlesPerCategoryForLevel(level);
+    const isLevelFinished = prevCount < levelTotal && newCount >= levelTotal;
 
     setVictoryData({ stars, sticker, rank, isLevelFinished });
   };
@@ -291,6 +289,7 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
           <EnglishGame
             key={key}
             puzzleId={puzzle.id}
+            packIndex={puzzle.packIndex}
             variantSeed={puzzle.variantSeed}
             level={level}
             soundEnabled={soundEnabled}
@@ -304,6 +303,7 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
           <MathsGame
             key={key}
             puzzleId={puzzle.id}
+            packIndex={puzzle.packIndex}
             variantSeed={puzzle.variantSeed}
             level={level}
             soundEnabled={soundEnabled}
@@ -317,6 +317,7 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
           <ColouringGame
             key={key}
             puzzleId={puzzle.id}
+            packIndex={puzzle.packIndex}
             variantSeed={puzzle.variantSeed}
             level={level}
             soundEnabled={soundEnabled}
@@ -330,6 +331,7 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
           <CrosswordGame
             key={key}
             puzzleId={puzzle.id}
+            packIndex={puzzle.packIndex}
             variantSeed={puzzle.variantSeed}
             level={level}
             soundEnabled={soundEnabled}
@@ -378,7 +380,7 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
             {puzzle.title}
           </h1>
           <p className="text-xs font-semibold text-sky-700 truncate">
-            Puzzle {puzzle.packIndex} of {PUZZLES_PER_CATEGORY_LEVEL} · {categoryTitle}
+            Puzzle {puzzle.packIndex} of {getPuzzlesPerCategoryForLevel(level)} · {categoryTitle}
           </p>
         </div>
 
@@ -387,23 +389,6 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
             <Lightbulb className="w-4 h-4 text-amber-600 fill-amber-300" />
             <span>{hintTokens}</span>
           </div>
-          <button
-            type="button"
-            onClick={() => {
-              soundFX.tap(soundEnabled);
-              onToggleFavourite(puzzle.id);
-            }}
-            aria-label="Toggle favourite"
-            className="btn-tactile min-h-[44px] min-w-[44px] rounded-2xl bg-white border border-slate-200 flex items-center justify-center hover:bg-rose-50 hover:border-rose-300 shadow-xs transition-colors"
-          >
-            <Heart
-              className={`w-5 h-5 transition-transform ${
-                isFavourite
-                  ? 'fill-rose-500 text-rose-500 scale-110'
-                  : 'text-slate-400 hover:text-slate-600'
-              }`}
-            />
-          </button>
         </div>
       </div>
 

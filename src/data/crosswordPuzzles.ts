@@ -220,8 +220,8 @@ export const CROSSWORD_PUZZLES: Record<DifficultyLevel, CrosswordPuzzleData[]> =
       { word: 'SNOW', dir: 'down', r: 0, c: 3, clue: 'Soft white flakes that fall in winter', pictureType: '3d', pictureValue: 'snowman' },
       { word: 'WIND', dir: 'across', r: 3, c: 3, clue: 'Moving air that flies kites in the sky', pictureType: 'emoji', pictureValue: '💨' },
     ]),
-    // 9. Royal Castle (7x7)
-    buildPuzzle('crossword-intermediate-9', 'Royal Castle', 'Storybook castle and royalty', [
+    // 9. Castle Kingdom (7x7)
+    buildPuzzle('crossword-intermediate-9', 'Castle Kingdom', 'Storybook castle and royalty', [
       { word: 'QUEEN', dir: 'down', r: 0, c: 5, clue: 'Royal ruler wearing a sparkling crown', pictureType: 'emoji', pictureValue: '👸' },
       { word: 'CASTLE', dir: 'across', r: 2, c: 0, clue: 'Grand stone palace with tall towers', pictureType: '3d', pictureValue: 'castle' },
       { word: 'CROWN', dir: 'down', r: 2, c: 0, clue: 'Golden headpiece studded with bright gems', pictureType: '3d', pictureValue: 'crown' },
@@ -233,6 +233,41 @@ export const CROSSWORD_PUZZLES: Record<DifficultyLevel, CrosswordPuzzleData[]> =
       { word: 'PLANE', dir: 'down', r: 0, c: 4, clue: 'Has wings and flies high above the clouds', pictureType: '3d', pictureValue: 'airplane' },
       { word: 'TRUCK', dir: 'down', r: 2, c: 1, clue: 'Strong vehicle built for carrying heavy loads', pictureType: 'emoji', pictureValue: '🚚' },
       { word: 'TRAIN', dir: 'across', r: 3, c: 0, clue: 'Connected cars zooming along railway tracks', pictureType: '3d', pictureValue: 'train' },
+    ]),
+    // 11. Sunny Beach (5x6)
+    buildPuzzle('crossword-intermediate-11', 'Sunny Beach', 'Waves, shore, and coastal friends', [
+      { word: 'BEACH', dir: 'across', r: 1, c: 0, clue: 'Sandy shore beside splashing ocean waves', pictureType: 'emoji', pictureValue: '🏖️' },
+      { word: 'BOAT', dir: 'down', r: 1, c: 0, clue: 'Wooden craft floating gently on blue water', pictureType: '3d', pictureValue: 'boat' },
+      { word: 'CRAB', dir: 'down', r: 1, c: 3, clue: 'Little red sea creature walking sideways on sand', pictureType: '3d', pictureValue: 'crab' },
+      { word: 'SAND', dir: 'across', r: 3, c: 2, clue: 'Tiny golden grains used to build shore castles', pictureType: 'emoji', pictureValue: '🏝️' },
+    ]),
+    // 12. Sweet Orchard (5x7)
+    buildPuzzle('crossword-intermediate-12', 'Sweet Orchard', 'Fresh ripe fruits picked in sunshine', [
+      { word: 'MANGO', dir: 'down', r: 0, c: 2, clue: 'Sweet golden tropical fruit with a flat pit', pictureType: 'emoji', pictureValue: '🥭' },
+      { word: 'PEACH', dir: 'across', r: 1, c: 0, clue: 'Fuzzy pinkish-orange fruit full of sweet juice', pictureType: 'emoji', pictureValue: '🍑' },
+      { word: 'PLUM', dir: 'down', r: 1, c: 0, clue: 'Smooth sweet purple fruit growing on trees', pictureType: '3d', pictureValue: 'plum' },
+      { word: 'GRAPE', dir: 'across', r: 3, c: 2, clue: 'Small juicy fruit growing in vine clusters', pictureType: '3d', pictureValue: 'grapes' },
+    ]),
+    // 13. Camp Night (6x6)
+    buildPuzzle('crossword-intermediate-13', 'Camp Night', 'Outdoor camp beneath twinkling skies', [
+      { word: 'WOODS', dir: 'across', r: 1, c: 0, clue: 'Quiet forest filled with tall leafy trees', pictureType: 'emoji', pictureValue: '🌲' },
+      { word: 'WARM', dir: 'down', r: 1, c: 0, clue: 'Cozy heat glowing beside an evening fire', pictureType: 'emoji', pictureValue: '🔥' },
+      { word: 'SHINE', dir: 'down', r: 1, c: 4, clue: 'Bright sparkle made by evening stars', pictureType: '3d', pictureValue: 'star' },
+      { word: 'TENT', dir: 'across', r: 4, c: 2, clue: 'Cloth shelter pitched for sleeping outdoors', pictureType: '3d', pictureValue: 'tent' },
+    ]),
+    // 14. Sports Day (5x8)
+    buildPuzzle('crossword-intermediate-14', 'Sports Day', 'Active games, racing, and teamwork', [
+      { word: 'SKATE', dir: 'across', r: 1, c: 0, clue: 'Glide swiftly on wheels across smooth park paths', pictureType: '3d', pictureValue: 'skateboard' },
+      { word: 'SWIM', dir: 'down', r: 1, c: 0, clue: 'Move smoothly through pool water with arms and kicks', pictureType: 'emoji', pictureValue: '🏊' },
+      { word: 'TEAM', dir: 'down', r: 1, c: 3, clue: 'Group of friends working and playing together', pictureType: 'emoji', pictureValue: '🤝' },
+      { word: 'MEDAL', dir: 'across', r: 4, c: 3, clue: 'Shiny prize hung around a winner’s neck', pictureType: 'emoji', pictureValue: '🏅' },
+    ]),
+    // 15. Music Band (7x5)
+    buildPuzzle('crossword-intermediate-15', 'Music Band', 'Play melodies and ring bright chimes', [
+      { word: 'FLUTE', dir: 'across', r: 1, c: 0, clue: 'Slender pipe you blow across to play sweet notes', pictureType: 'emoji', pictureValue: '🪈' },
+      { word: 'TUNE', dir: 'down', r: 1, c: 3, clue: 'Happy musical melody you can whistle or hum', pictureType: 'emoji', pictureValue: '🎶' },
+      { word: 'BAND', dir: 'across', r: 3, c: 1, clue: 'Group of musicians playing songs together', pictureType: '3d', pictureValue: 'drum' },
+      { word: 'BELL', dir: 'down', r: 3, c: 1, clue: 'Metal chime that rings with a bright ding-dong', pictureType: 'emoji', pictureValue: '🔔' },
     ]),
   ],
 
@@ -316,6 +351,86 @@ export const CROSSWORD_PUZZLES: Record<DifficultyLevel, CrosswordPuzzleData[]> =
       { word: 'PENCIL', dir: 'across', r: 2, c: 0, clue: 'Wooden writing tool with a sharp tip', pictureType: 'emoji', pictureValue: '✏️' },
       { word: 'ERASER', dir: 'down', r: 2, c: 1, clue: 'Handy rubber block that rubs out pencil marks', pictureType: 'emoji', pictureValue: '🧽' },
       { word: 'CRAYON', dir: 'down', r: 2, c: 3, clue: 'Colourful wax stick for shading pictures', pictureType: 'emoji', pictureValue: '🖍️' },
+    ]),
+    // 11. Mountain Hike (7x9)
+    buildPuzzle('crossword-difficult-11', 'Mountain Hike', 'Climb high peaks and follow the trail', [
+      { word: 'COMPASS', dir: 'down', r: 0, c: 3, clue: 'Pocket needle tool pointing North, South, East, West', pictureType: '3d', pictureValue: 'compass' },
+      { word: 'CLIMB', dir: 'across', r: 0, c: 3, clue: 'Step up rocky paths toward a mountain peak', pictureType: 'emoji', pictureValue: '🧗' },
+      { word: 'BOOTS', dir: 'down', r: 0, c: 7, clue: 'Sturdy laced shoes made for muddy forest trails', pictureType: 'emoji', pictureValue: '🥾' },
+      { word: 'TRAIL', dir: 'across', r: 4, c: 1, clue: 'Winding footpath leading walkers through hills', pictureType: 'emoji', pictureValue: '🗺️' },
+      { word: 'SUMMIT', dir: 'across', r: 6, c: 3, clue: 'The very highest top point of a tall mountain', pictureType: 'emoji', pictureValue: '⛰️' },
+    ]),
+    // 12. Music Concert (11x8)
+    buildPuzzle('crossword-difficult-12', 'Music Concert', 'Instruments & sounds on the big stage', [
+      { word: 'TRUMPET', dir: 'across', r: 2, c: 0, clue: 'Shiny golden brass horn with three valves', pictureType: '3d', pictureValue: 'trumpet' },
+      { word: 'MELODY', dir: 'down', r: 2, c: 3, clue: 'Catchy line of musical notes in a song', pictureType: 'emoji', pictureValue: '🎵' },
+      { word: 'VIOLIN', dir: 'across', r: 4, c: 0, clue: 'Wooden four-string instrument played with a bow', pictureType: '3d', pictureValue: 'violin' },
+      { word: 'DRUMS', dir: 'across', r: 6, c: 3, clue: 'Rhythm set tapped cleanly with wooden sticks', pictureType: '3d', pictureValue: 'drum' },
+      { word: 'STAGE', dir: 'down', r: 6, c: 7, clue: 'Raised wooden platform where performers shine', pictureType: 'emoji', pictureValue: '🎤' },
+    ]),
+    // 13. Kitchen Bakery (7x8)
+    buildPuzzle('crossword-difficult-13', 'Kitchen Bakery', 'Warm bread, butter & fresh ingredients', [
+      { word: 'BREAD', dir: 'across', r: 0, c: 3, clue: 'Warm sliced loaf baked golden in the oven', pictureType: 'emoji', pictureValue: '🍞' },
+      { word: 'BUTTER', dir: 'down', r: 0, c: 3, clue: 'Smooth creamy spread melted on warm toast', pictureType: 'emoji', pictureValue: '🧈' },
+      { word: 'APRON', dir: 'down', r: 1, c: 0, clue: 'Tied kitchen cloth keeping flour off your shirt', pictureType: 'emoji', pictureValue: '🧑‍🍳' },
+      { word: 'PRETZEL', dir: 'across', r: 2, c: 0, clue: 'Baked dough twisted neatly into a salty knot', pictureType: 'emoji', pictureValue: '🥨' },
+      { word: 'LEMON', dir: 'down', r: 2, c: 6, clue: 'Zesty bright yellow citrus fruit for cakes and tea', pictureType: 'emoji', pictureValue: '🍋' },
+    ]),
+    // 14. Ocean Harbour (8x7)
+    buildPuzzle('crossword-difficult-14', 'Ocean Harbour', 'Sailing ships, coral reefs & deep blue seas', [
+      { word: 'BEACH', dir: 'across', r: 0, c: 2, clue: 'Warm sunny coastline covered in soft sand', pictureType: 'emoji', pictureValue: '🏖️' },
+      { word: 'CORAL', dir: 'down', r: 0, c: 5, clue: 'Colourful underwater reef homes built by sea life', pictureType: 'emoji', pictureValue: '🪸' },
+      { word: 'SAILOR', dir: 'across', r: 2, c: 0, clue: 'Crew member steering ships across ocean waves', pictureType: '3d', pictureValue: 'sailboat' },
+      { word: 'ANCHOR', dir: 'down', r: 2, c: 1, clue: 'Heavy iron hook dropped to hold a ship steady', pictureType: 'emoji', pictureValue: '⚓' },
+      { word: 'OCEAN', dir: 'across', r: 6, c: 1, clue: 'Vast sparkling salt water covering most of Earth', pictureType: 'emoji', pictureValue: '🌊' },
+    ]),
+    // 15. Space Rockets (11x10)
+    buildPuzzle('crossword-difficult-15', 'Space Rockets', 'Blast off past planets, rings & craters', [
+      { word: 'PLANET', dir: 'down', r: 0, c: 2, clue: 'Large round world orbiting around a bright star', pictureType: 'emoji', pictureValue: '🪐' },
+      { word: 'GALAXY', dir: 'across', r: 2, c: 1, clue: 'Giant swirling family of billions of glowing stars', pictureType: 'emoji', pictureValue: '🌌' },
+      { word: 'SATURN', dir: 'across', r: 5, c: 0, clue: 'Golden planet famous for its sparkling icy rings', pictureType: '3d', pictureValue: 'telescope' },
+      { word: 'ROCKET', dir: 'down', r: 5, c: 4, clue: 'Powerful craft boosting astronauts beyond Earth', pictureType: '3d', pictureValue: 'rocket' },
+      { word: 'CRATER', dir: 'across', r: 7, c: 4, clue: 'Bowl-shaped hollow pressed into the dusty moon', pictureType: '3d', pictureValue: 'moon' },
+    ]),
+    // 16. Animal Heroes (9x8)
+    buildPuzzle('crossword-difficult-16', 'Animal Heroes', 'Furry friends from forests, hills & burrows', [
+      { word: 'KOALA', dir: 'down', r: 0, c: 2, clue: 'Cuddly gray eucalyptus climber with round fuzzy ears', pictureType: '3d', pictureValue: 'koala' },
+      { word: 'BEAVER', dir: 'across', r: 2, c: 0, clue: 'Clever river builder with a flat paddle tail', pictureType: 'emoji', pictureValue: '🦫' },
+      { word: 'ALPACA', dir: 'across', r: 4, c: 2, clue: 'Fluffy mountain animal known for warm soft wool', pictureType: 'emoji', pictureValue: '🦙' },
+      { word: 'LEMUR', dir: 'down', r: 4, c: 3, clue: 'Ring-tailed forest leaper from sunny island trees', pictureType: 'emoji', pictureValue: '🐒' },
+      { word: 'FERRET', dir: 'across', r: 8, c: 0, clue: 'Long playful furry explorer that loves cozy tunnels', pictureType: 'emoji', pictureValue: '🦡' },
+    ]),
+    // 17. Fun Science (8x6)
+    buildPuzzle('crossword-difficult-17', 'Fun Science', 'Explore magnets, atoms, light & balance', [
+      { word: 'MAGNET', dir: 'across', r: 1, c: 0, clue: 'Curved red-and-silver bar that pulls iron closer', pictureType: '3d', pictureValue: 'magnet' },
+      { word: 'ATOMS', dir: 'down', r: 1, c: 1, clue: 'Tiny building blocks making up everything around us', pictureType: 'emoji', pictureValue: '⚛️' },
+      { word: 'SCALE', dir: 'across', r: 5, c: 1, clue: 'Measuring balance that checks how heavy objects are', pictureType: 'emoji', pictureValue: '⚖️' },
+      { word: 'LASER', dir: 'down', r: 5, c: 4, clue: 'Focused narrow beam of bright glowing light', pictureType: 'emoji', pictureValue: '🔦' },
+      { word: 'PRISM', dir: 'across', r: 7, c: 1, clue: 'Clear glass triangle that splits light into rainbows', pictureType: '3d', pictureValue: 'rainbow' },
+    ]),
+    // 18. Farm Harvest (9x9)
+    buildPuzzle('crossword-difficult-18', 'Farm Harvest', 'Autumn picking, woolly sheep & farm wheels', [
+      { word: 'PLUMS', dir: 'across', r: 0, c: 0, clue: 'Sweet purple orchard fruits ready for harvest baskets', pictureType: '3d', pictureValue: 'plum' },
+      { word: 'PUMPKIN', dir: 'down', r: 0, c: 0, clue: 'Big round ribbed orange squash grown on vines', pictureType: '3d', pictureValue: 'pumpkin' },
+      { word: 'SHEEP', dir: 'down', r: 0, c: 4, clue: 'Gentle woolly farm animal grazing green pastures', pictureType: 'emoji', pictureValue: '🐑' },
+      { word: 'PEACH', dir: 'across', r: 4, c: 4, clue: 'Velvety sweet summer fruit picked from orchard branches', pictureType: 'emoji', pictureValue: '🍑' },
+      { word: 'TRACTOR', dir: 'down', r: 2, c: 6, clue: 'Strong farm vehicle pulling wagons over fields', pictureType: '3d', pictureValue: 'tractor' },
+    ]),
+    // 19. Playground Fun (12x10)
+    buildPuzzle('crossword-difficult-19', 'Playground Fun', 'Active outdoor play with friends', [
+      { word: 'SCOOTER', dir: 'across', r: 2, c: 0, clue: 'Kick-powered ride with handlebars and two small wheels', pictureType: '3d', pictureValue: 'scooter' },
+      { word: 'SLIDE', dir: 'down', r: 2, c: 0, clue: 'Smooth sloping chute you climb up and glide down', pictureType: 'emoji', pictureValue: '🛝' },
+      { word: 'TENNIS', dir: 'down', r: 2, c: 4, clue: 'Bouncy yellow ball sport played with rackets and net', pictureType: 'emoji', pictureValue: '🎾' },
+      { word: 'SWINGS', dir: 'across', r: 7, c: 4, clue: 'Hanging park seats you pump high into the breeze', pictureType: 'emoji', pictureValue: '🎠' },
+      { word: 'SKATE', dir: 'down', r: 7, c: 9, clue: 'Roll swiftly across smooth pavement on four wheels', pictureType: '3d', pictureValue: 'skateboard' },
+    ]),
+    // 20. World Treasures (10x10)
+    buildPuzzle('crossword-difficult-20', 'World Treasures', 'Trophies, crowns, pearls & golden awards', [
+      { word: 'CROWN', dir: 'down', r: 1, c: 1, clue: 'Sparkling royal headpiece studded with bright gems', pictureType: '3d', pictureValue: 'crown' },
+      { word: 'TROPHY', dir: 'across', r: 2, c: 0, clue: 'Gleaming gold cup awarded to proud champions', pictureType: '3d', pictureValue: 'trophy' },
+      { word: 'PEARL', dir: 'down', r: 2, c: 3, clue: 'Smooth creamy gem grown safely inside an oyster shell', pictureType: 'emoji', pictureValue: '🦪' },
+      { word: 'LANTERN', dir: 'across', r: 6, c: 3, clue: 'Warm glowing lamp carried along evening adventures', pictureType: '3d', pictureValue: 'lantern' },
+      { word: 'MEDAL', dir: 'down', r: 5, c: 7, clue: 'Round champion ribbon prize awarded for great effort', pictureType: 'emoji', pictureValue: '🏅' },
     ]),
   ],
 };

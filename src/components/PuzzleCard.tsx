@@ -1,16 +1,14 @@
 import React from 'react';
-import { Globe, Heart, Lock, Star, WifiOff } from 'lucide-react';
+import { Globe, Lock, Star, WifiOff } from 'lucide-react';
 import { PuzzleItem } from '../types/puzzle';
 import { CATEGORY_CARDS, isPuzzleOfflineReady } from '../data/puzzlesCatalog';
 
 interface PuzzleCardProps {
   puzzle: PuzzleItem;
-  isFavourite: boolean;
   earnedStars: number;
   isOnline: boolean;
   isLocked?: boolean;
   lockReason?: string;
-  onToggleFavourite: (id: string) => void;
   onSelect: (puzzle: PuzzleItem) => void;
 }
 
@@ -20,12 +18,10 @@ const CATEGORY_TITLES: Record<string, string> = Object.fromEntries(
 
 export const PuzzleCard: React.FC<PuzzleCardProps> = ({
   puzzle,
-  isFavourite,
   earnedStars,
   isOnline,
   isLocked = false,
   lockReason = 'Complete Basic to unlock',
-  onToggleFavourite,
   onSelect,
 }) => {
   const offlineReady = isPuzzleOfflineReady(puzzle);
@@ -131,25 +127,6 @@ export const PuzzleCard: React.FC<PuzzleCardProps> = ({
           </div>
         </div>
       </button>
-
-      {/* Floating Favourite Heart Button */}
-      {!isLocked && (
-        <button
-          type="button"
-          onClick={(e) => {
-            e.stopPropagation();
-            onToggleFavourite(puzzle.id);
-          }}
-          aria-label={isFavourite ? `Remove ${puzzle.title} from favourites` : `Add ${puzzle.title} to favourites`}
-          className="tap-bounce absolute top-5 right-5 min-h-[40px] min-w-[40px] rounded-full glass-pill shadow-sm flex items-center justify-center hover:scale-110 active:scale-95 transition-all z-10"
-        >
-          <Heart
-            className={`w-4 h-4 transition-colors ${
-              isFavourite ? 'fill-rose-500 text-rose-500' : 'text-slate-400 hover:text-slate-600'
-            }`}
-          />
-        </button>
-      )}
     </div>
   );
 };

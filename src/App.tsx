@@ -5,7 +5,6 @@ import {
   CheckCircle2,
   ChevronRight,
   Globe,
-  Heart,
   Home,
   Lock,
   Play,
@@ -35,19 +34,20 @@ import {
 } from './data/puzzlesCatalog';
 import { getAvatarById } from './data/avatars';
 import {
+  CATEGORY_TOTAL_PUZZLES,
   getCategoryLevelCompletedCount,
   getCategoryUnlockHint,
   getCompletedCountForLevel,
+  getPuzzlesPerCategoryForLevel,
   getPuzzleStars,
   getSuggestedLevelForAge,
   getTodayKey,
   getTotalStars,
   isCategoryLevelUnlocked,
+  LEVEL_TOTAL_PUZZLES,
   loadProgress,
-  PUZZLES_PER_CATEGORY_LEVEL,
   resetProgress,
   saveProgress,
-  TOTAL_PER_LEVEL,
 } from './utils/storage';
 import { soundFX } from './utils/sound';
 import { useOnlineStatus } from './hooks/useOnlineStatus';
@@ -184,19 +184,6 @@ export default function App() {
     setShowProfileModal(false);
   };
 
-  const handleToggleFavourite = (id: string) => {
-    soundFX.tap(soundEnabled);
-    setProgress((prev) => {
-      const exists = prev.favourites.includes(id);
-      return {
-        ...prev,
-        favourites: exists
-          ? prev.favourites.filter((f) => f !== id)
-          : [...prev.favourites, id],
-      };
-    });
-  };
-
   const handleOpenPuzzle = (puzzle: PuzzleItem) => {
     if (!isCategoryLevelUnlocked(progress, puzzle.category, puzzle.level)) {
       return;
@@ -256,7 +243,7 @@ export default function App() {
     let newlyEarnedRank: RankBadgeItem | null = null;
     let nextEarnedRanks = draftState.earnedRanks;
 
-    if (completedForLevel >= TOTAL_PER_LEVEL && !draftState.earnedRanks.includes(level)) {
+    if (completedForLevel >= LEVEL_TOTAL_PUZZLES[level] && !draftState.earnedRanks.includes(level)) {
       newlyEarnedRank = RANK_BADGES.find((r) => r.level === level) ?? null;
       nextEarnedRanks = [...draftState.earnedRanks, level];
       soundFX.win(soundEnabled);
@@ -284,32 +271,6 @@ export default function App() {
     return { sticker: newlyUnlockedSticker, rank: newlyEarnedRank };
   };
 
-  const favouritePuzzles = useMemo(
-    () => allPuzzles.filter((p) => progress.favourites.includes(p.id)),
-    [allPuzzles, progress.favourites]
-  );
-
-  const renderPuzzleGrid = (items: PuzzleItem[]) => (
-    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-      {items.map((puzzle) => {
-        const unlocked = isCategoryLevelUnlocked(progress, puzzle.category, puzzle.level);
-        return (
-          <PuzzleCard
-            key={puzzle.id}
-            puzzle={puzzle}
-            isFavourite={progress.favourites.includes(puzzle.id)}
-            earnedStars={getPuzzleStars(progress, puzzle.id)}
-            isOnline={isOnline}
-            isLocked={!unlocked}
-            lockReason={getCategoryUnlockHint(puzzle.level)}
-            onToggleFavourite={handleToggleFavourite}
-            onSelect={handleOpenPuzzle}
-          />
-        );
-      })}
-    </div>
-  );
-
   const renderCategoryCardsGrid = () => (
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
       {CATEGORY_CARDS.map((cat) => {
@@ -318,7 +279,7 @@ export default function App() {
         const iDone = getCategoryLevelCompletedCount(progress, cat.category, 'intermediate');
         const dDone = getCategoryLevelCompletedCount(progress, cat.category, 'difficult');
         const totalDone = bDone + iDone + dDone;
-        const totalInCategory = PUZZLES_PER_CATEGORY_LEVEL * 3;
+        const totalInCategory = CATEGORY_TOTAL_PUZZLES;
         const interUnlocked = isCategoryLevelUnlocked(progress, cat.category, 'intermediate');
         const diffUnlocked = isCategoryLevelUnlocked(progress, cat.category, 'difficult');
         const percentDone = Math.round((totalDone / totalInCategory) * 100);
@@ -375,14 +336,14 @@ export default function App() {
             <div className="mt-3.5 px-1 flex-1 flex flex-col justify-between">
               <div>
                 <div className="flex items-center justify-between gap-2">
-                  <h2 className="font-display font-bold text-xl text-slate-900 group-hover:text-sky-600 transition-colors leading-snug">
+                  <h2 className="font-display font-semibold text-[22px] text-[#17365D] group-hover:text-sky-700 transition-colors leading-snug">
                     {cat.title}
                   </h2>
                   <div className="w-8 h-8 rounded-xl bg-slate-50 border border-slate-200/80 flex items-center justify-center shrink-0 group-hover:bg-sky-50 group-hover:border-sky-300 transition-colors">
                     <ChevronRight className="w-4 h-4 text-slate-500 group-hover:text-sky-600 group-hover:translate-x-0.5 transition-transform" />
                   </div>
                 </div>
-                <p className="mt-1 text-sm text-slate-600 leading-snug">{cat.subtitle}</p>
+                <p className="mt-1 text-[15px] text-slate-600 leading-relaxed">{cat.subtitle}</p>
               </div>
 
               {/* Sequential Level Status Chips */}
@@ -435,7 +396,7 @@ export default function App() {
     const iDone = getCategoryLevelCompletedCount(progress, category, 'intermediate');
     const dDone = getCategoryLevelCompletedCount(progress, category, 'difficult');
     const totalDone = bDone + iDone + dDone;
-    const totalPuzzles = PUZZLES_PER_CATEGORY_LEVEL * 3;
+    const totalPuzzles = CATEGORY_TOTAL_PUZZLES;
     const completionPct = Math.round((totalDone / totalPuzzles) * 100);
 
     return (
@@ -490,8 +451,9 @@ export default function App() {
               (p) => p.category === category && p.level === lvlDef.id
             );
             const doneCount = getCategoryLevelCompletedCount(progress, category, lvlDef.id);
+            const levelTotal = getPuzzlesPerCategoryForLevel(lvlDef.id);
             const unlocked = isCategoryLevelUnlocked(progress, category, lvlDef.id);
-            const complete = doneCount >= PUZZLES_PER_CATEGORY_LEVEL;
+            const complete = doneCount >= levelTotal;
             const isSuggested = suggestedLevel === lvlDef.id;
             const unlockHint = getCategoryUnlockHint(lvlDef.id);
             const needsInternet = !isOnline && lvlDef.id !== 'basic' && !meta.offlineAlways;
@@ -549,9 +511,9 @@ export default function App() {
                         }`}
                       >
                         {complete
-                          ? `Completed! All ${doneCount}/${PUZZLES_PER_CATEGORY_LEVEL} solved ★`
+                          ? `Completed! All ${doneCount}/${levelTotal} solved ★`
                           : unlocked
-                          ? `Open & Playable · ${doneCount}/${PUZZLES_PER_CATEGORY_LEVEL} solved`
+                          ? `Open & Playable · ${doneCount}/${levelTotal} solved`
                           : unlockHint}
                       </p>
                     </div>
@@ -577,12 +539,10 @@ export default function App() {
                     <PuzzleCard
                       key={puzzle.id}
                       puzzle={puzzle}
-                      isFavourite={progress.favourites.includes(puzzle.id)}
                       earnedStars={getPuzzleStars(progress, puzzle.id)}
                       isOnline={isOnline}
                       isLocked={!unlocked}
                       lockReason={unlockHint}
-                      onToggleFavourite={handleToggleFavourite}
                       onSelect={handleOpenPuzzle}
                     />
                   ))}
@@ -604,14 +564,12 @@ export default function App() {
             puzzle={activePuzzle}
             allPuzzles={allPuzzles}
             progress={progress}
-            isFavourite={progress.favourites.includes(activePuzzle.id)}
             isOnline={isOnline}
             hintTokens={progress.hintTokens}
             soundEnabled={soundEnabled}
             voiceEnabled={voiceEnabled}
             onBack={() => setActivePuzzle(null)}
             onSelectPuzzle={(next) => setActivePuzzle(next)}
-            onToggleFavourite={handleToggleFavourite}
             onConsumeHint={handleConsumeHint}
             onAddHints={handleAddHints}
             onRecordWin={handleRecordWin}
@@ -655,7 +613,7 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen app-bg-sky text-slate-900 pb-28 selection:bg-sky-200">
+    <div className="min-h-screen app-bg-sky text-[#243B53] pb-28 selection:bg-amber-200">
       <main className="max-w-6xl mx-auto px-4 pt-4">
         {/* Offline gentle notice bar */}
         {!isOnline && (
@@ -701,16 +659,16 @@ export default function App() {
                 <section id="puzzle-categories" aria-label="Puzzle Categories" className="space-y-4 scroll-mt-4">
                   <div className="flex flex-wrap items-center justify-between gap-3">
                     <div>
-                      <h2 className="font-display font-bold text-2xl sm:text-3xl text-slate-900">
+                      <h2 className="font-display font-semibold text-[28px] sm:text-3xl text-[#17365D]">
                         Puzzle Categories
                       </h2>
-                      <p className="text-sm text-slate-600">
+                      <p className="mt-1 text-[15px] leading-relaxed text-slate-600">
                         Choose any category to start Basic and unlock Intermediate &amp; Difficult.
                       </p>
                     </div>
                     <span className="inline-flex items-center gap-1.5 text-xs font-bold text-sky-800 bg-white border border-sky-200/80 rounded-xl px-3 py-1.5 shadow-xs">
                       <Globe className="w-3.5 h-3.5 text-sky-500" />
-                      <span>13 Categories · 30 Activities Each</span>
+                      <span>13 Categories · 45 Activities Each</span>
                     </span>
                   </div>
 
@@ -768,46 +726,6 @@ export default function App() {
           </div>
         )}
 
-        {/* FAVOURITES TAB */}
-        {activeTab === 'favourites' && (
-          <div className="space-y-5">
-            <div>
-              <h1 className="font-display font-bold text-2xl sm:text-3xl text-slate-900">My Favourites</h1>
-              <p className="text-sm text-slate-600">
-                Your saved puzzles ready to play anytime.
-              </p>
-            </div>
-
-            {favouritePuzzles.length > 0 ? (
-              renderPuzzleGrid(favouritePuzzles)
-            ) : (
-              <div className="card-depth rounded-3xl bg-white border border-rose-100 p-10 text-center space-y-4">
-                <div className="w-16 h-16 rounded-3xl bg-rose-50 border border-rose-200 flex items-center justify-center mx-auto shadow-xs">
-                  <Heart className="w-8 h-8 text-rose-500 fill-rose-100" />
-                </div>
-                <div>
-                  <h2 className="font-display font-bold text-xl text-slate-900">No Favourites Yet</h2>
-                  <p className="mt-1 text-sm text-slate-600 max-w-sm mx-auto">
-                    Tap the heart icon on any puzzle card to add it to your favourites list.
-                  </p>
-                </div>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setSelectedCategory(null);
-                    setActiveTab('home');
-                  }}
-                  className="btn-tactile min-h-[48px] px-6 rounded-2xl bg-sky-400 text-slate-950 font-bold shadow-xs hover:bg-sky-300"
-                >
-                  Explore Categories
-                </button>
-              </div>
-            )}
-
-            <FamilyBannerAd isOnline={isOnline} />
-          </div>
-        )}
-
         {/* SETTINGS TAB */}
         {activeTab === 'settings' && (
           <>
@@ -853,7 +771,7 @@ export default function App() {
       {/* Fixed Bottom Navigation Dock */}
       <nav
         aria-label="Main navigation"
-        className="fixed bottom-0 left-0 right-0 z-40 bg-white/92 backdrop-blur-xl border-t border-slate-200/80 shadow-[0_-8px_24px_-4px_rgba(56,189,248,0.08)] pb-safe"
+        className="fixed bottom-0 left-0 right-0 z-40 bg-[#FFFBF2]/95 backdrop-blur-xl border-t-2 border-amber-100 shadow-[0_-10px_28px_-8px_rgba(23,54,93,0.18)] pb-safe"
       >
         <div className="max-w-xl mx-auto grid grid-cols-3 items-center h-16 px-3 gap-1">
           {(
@@ -878,14 +796,14 @@ export default function App() {
                 aria-current={active ? 'page' : undefined}
                 className={`btn-tactile min-h-[48px] py-1 px-2 flex flex-col items-center justify-center rounded-2xl transition-all ${
                   active
-                    ? 'text-sky-700 bg-sky-50/90 border border-sky-200/80 shadow-xs'
+                    ? 'text-[#17365D] bg-amber-200/80 border border-amber-300 shadow-[0_3px_0_rgba(217,164,65,0.45)]'
                     : 'text-slate-500 hover:text-slate-800 hover:bg-slate-50/80'
                 }`}
               >
                 <Icon
                   className={`w-5 h-5 transition-transform ${active ? 'fill-sky-100 stroke-sky-600 scale-110' : ''}`}
                 />
-                <span className="mt-0.5 text-[11px] font-bold tracking-tight whitespace-nowrap">
+                <span className="mt-0.5 font-display text-xs font-semibold tracking-wide whitespace-nowrap">
                   {label}
                 </span>
               </button>

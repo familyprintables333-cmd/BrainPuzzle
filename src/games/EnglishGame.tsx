@@ -5,6 +5,7 @@ import { soundFX, stopSpeaking } from '../utils/sound';
 
 interface EnglishGameProps {
   puzzleId: string;
+  packIndex?: number;
   variantSeed: number;
   level: DifficultyLevel;
   soundEnabled: boolean;
@@ -46,6 +47,11 @@ const ENGLISH_QUESTIONS_BY_LEVEL: Record<DifficultyLevel, QuestionItem[]> = {
     { prompt: 'Find the missing letter in B _ O K', image3D: '/src/assets/images/3d_items/book.jpg', options: ['O', 'A', 'E', 'I'], correctIndex: 0, explanation: 'BOOK is spelled B-O-O-K!' },
     { prompt: 'Which word means the same as happy?', image3D: '/src/assets/images/3d_items/teddy.jpg', options: ['Sad', 'Joyful', 'Mad', 'Tired'], correctIndex: 1, explanation: 'Joyful means happy!' },
     { prompt: 'Choose the correct spelling of House:', image3D: '/src/assets/images/3d_items/castle.jpg', options: ['Hous', 'House', 'Howse', 'Hows'], correctIndex: 1, explanation: 'House is spelled H-O-U-S-E!' },
+    { prompt: 'What is the opposite of Fast?', image3D: '/src/assets/images/3d_items/koala.jpg', options: ['Quick', 'Slow', 'Loud', 'Tall'], correctIndex: 1, explanation: 'Slow is the opposite of Fast!' },
+    { prompt: 'Which word rhymes with Moon?', image3D: '/src/assets/images/3d_items/violin.jpg', options: ['Spoon', 'Sun', 'Tree', 'Book'], correctIndex: 0, explanation: 'Moon and Spoon rhyme together!' },
+    { prompt: 'Find the missing letter in C R _ B', image3D: '/src/assets/images/3d_items/crab.jpg', options: ['A', 'E', 'O', 'U'], correctIndex: 0, explanation: 'CRAB is spelled C-R-A-B!' },
+    { prompt: 'Spell the 5-letter word for an oak seed:', image3D: '/src/assets/images/3d_items/acorn.jpg', options: ['ACORN', 'APPLE', 'GRAPE', 'PLANT'], correctIndex: 0, explanation: 'A-C-O-R-N spells Acorn!' },
+    { prompt: 'Choose the plural for more than one Tent:', image3D: '/src/assets/images/3d_items/tent.jpg', options: ['Tents', 'Tentes', 'Tentz', 'Tent'], correctIndex: 0, explanation: 'Add -s at the end to make Tents!' },
   ],
   difficult: [
     { prompt: 'Spell the 5-letter word for a growing plant:', image3D: '/src/assets/images/3d_items/tree.jpg', options: ['PLANT', 'TIGER', 'STONE', 'HOUSE'], correctIndex: 0, explanation: 'P-L-A-N-T spells Plant!' },
@@ -58,17 +64,30 @@ const ENGLISH_QUESTIONS_BY_LEVEL: Record<DifficultyLevel, QuestionItem[]> = {
     { prompt: 'Alphabetical order: Which word comes first?', image3D: '/src/assets/images/3d_items/apple.jpg', options: ['Cat', 'Apple', 'Dog'], correctIndex: 1, explanation: 'Apple comes first in the alphabet (A).' },
     { prompt: 'Alphabetical order: Which word comes last?', image3D: '/src/assets/images/3d_items/zebra.jpg', options: ['Bear', 'Lion', 'Zebra'], correctIndex: 2, explanation: 'Zebra comes last in the alphabet (Z).' },
     { prompt: 'Choose the correct compound word:', image3D: '/src/assets/images/3d_items/flower.jpg', options: ['Sun+flower = Sunflower', 'Cat+dog = Catdog', 'Tree+house = Trehouse', 'Book+shelf = Bookshel'], correctIndex: 0, explanation: 'Sun + Flower makes Sunflower!' },
+    { prompt: 'Which word is a noun (a naming word)?', image3D: '/src/assets/images/3d_items/flamingo.jpg', options: ['Jump', 'Flamingo', 'Bright', 'Quickly'], correctIndex: 1, explanation: 'Flamingo is a noun because it names a bird!' },
+    { prompt: 'Which word is a verb (an action word)?', image3D: '/src/assets/images/3d_items/whale.jpg', options: ['Ocean', 'Blue', 'Swim', 'Big'], correctIndex: 2, explanation: 'Swim is an action word (a verb)!' },
+    { prompt: 'Build the real compound word:', image3D: '/src/assets/images/3d_items/pineapple.jpg', options: ['Pine+apple = Pineapple', 'Sea+shell = Seashel', 'Rain+bow = Rainbo', 'Snow+ball = Snoball'], correctIndex: 0, explanation: 'Pine + Apple makes Pineapple!' },
+    { prompt: 'What is the opposite of Bright?', image3D: '/src/assets/images/3d_items/avocado.jpg', options: ['Shiny', 'Dark', 'Warm', 'High'], correctIndex: 1, explanation: 'Dark is the opposite of Bright!' },
+    { prompt: 'Which word is an adjective (a describing word)?', image3D: '/src/assets/images/3d_items/trumpet.jpg', options: ['Shiny', 'Trumpet', 'Play', 'Music'], correctIndex: 0, explanation: 'Shiny describes how something looks, so it is an adjective!' },
+    { prompt: 'Complete the sentence: Explorers read a map and ...', image3D: '/src/assets/images/3d_items/compass.jpg', options: ['compass', 'pillow', 'banana', 'cloud'], correctIndex: 0, explanation: 'Explorers use a compass to find their direction!' },
+    { prompt: 'How many syllables are in the word "Pump-kin"?', image3D: '/src/assets/images/3d_items/pumpkin.jpg', options: ['1', '2', '3', '4'], correctIndex: 1, explanation: 'Pump-kin has 2 beats (syllables)!' },
+    { prompt: 'How many syllables are in "Sub-ma-rine"?', image3D: '/src/assets/images/3d_items/submarine.jpg', options: ['1', '2', '3', '4'], correctIndex: 2, explanation: 'Sub-ma-rine has 3 beats (syllables)!' },
+    { prompt: 'Which word sounds the same as "Sea"?', image3D: '/src/assets/images/3d_items/key.jpg', options: ['See', 'Say', 'Saw', 'Sit'], correctIndex: 0, explanation: 'Sea (ocean) and See (look) are homophones that sound identical!' },
+    { prompt: 'The prefix "re-" means again. What does "repaint" mean?', image3D: '/src/assets/images/3d_items/paintbrush.jpg', options: ['Never paint', 'Paint again', 'Wash paint off', 'Hide paint'], correctIndex: 1, explanation: 'Repaint means to paint something again!' },
   ],
 };
 
 export const EnglishGame: React.FC<EnglishGameProps> = ({
+  packIndex,
   variantSeed,
   level,
   soundEnabled,
   onComplete,
 }) => {
   const list = ENGLISH_QUESTIONS_BY_LEVEL[level];
-  const qIndex = variantSeed % list.length;
+  const levelOffset = level === 'basic' ? 0 : level === 'intermediate' ? 10 : 25;
+  const rawIndex = packIndex !== undefined ? packIndex - 1 : Math.max(0, variantSeed - levelOffset);
+  const qIndex = rawIndex % list.length;
   const question = list[qIndex];
 
   const [selectedOpt, setSelectedOpt] = useState<number | null>(null);
@@ -86,7 +105,7 @@ export const EnglishGame: React.FC<EnglishGameProps> = ({
     setSelectedOpt(null);
     setIsCorrect(null);
     setAttempts(0);
-  }, [variantSeed, level]);
+  }, [packIndex, variantSeed, level]);
 
   const handleSelect = (idx: number) => {
     if (isCorrect === true) return;

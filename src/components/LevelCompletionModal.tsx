@@ -2,6 +2,7 @@ import React from 'react';
 import { ArrowRight, Award, CheckCircle2, RotateCcw, Star } from 'lucide-react';
 import { DifficultyLevel, PuzzleCategory, RankBadgeItem, StickerItem } from '../types/puzzle';
 import { RANK_BADGES } from '../data/puzzlesCatalog';
+import { getPuzzlesPerCategoryForLevel } from '../utils/storage';
 
 interface LevelCompletionModalProps {
   open: boolean;
@@ -63,7 +64,7 @@ export const LevelCompletionModal: React.FC<LevelCompletionModalProps> = ({
           <p className="mt-1 text-sm sm:text-base font-semibold text-slate-600">
             {level === 'difficult'
               ? `Amazing job! You finished the entire ${category} category and earned top honors.`
-              : `Wonderful thinking! You solved all 10 puzzles in ${levelName} and unlocked ${nextLevelName}.`}
+              : `Wonderful thinking! You solved all ${getPuzzlesPerCategoryForLevel(level)} puzzles in ${levelName} and unlocked ${nextLevelName}.`}
           </p>
         </div>
 

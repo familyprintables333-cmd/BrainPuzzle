@@ -3,9 +3,22 @@ import { AppProgressState, DifficultyLevel, PuzzleCategory } from '../types/puzz
 const STORAGE_KEY = 'brain_puzzle_progress_v3';
 const LEGACY_STORAGE_KEY = 'brain_puzzle_progress_v2';
 
-export const PUZZLES_PER_CATEGORY_LEVEL = 10;
-export const TOTAL_PER_LEVEL = 130; // 13 categories × 10 puzzles per level
-export const TOTAL_PUZZLES_ALL = 390; // 130 × 3 levels
+export const PUZZLES_PER_CATEGORY_BY_LEVEL: Record<DifficultyLevel, number> = {
+  basic: 10,
+  intermediate: 15,
+  difficult: 20,
+};
+export const CATEGORY_TOTAL_PUZZLES = 45; // 10 Basic + 15 Intermediate + 20 Difficult
+export const LEVEL_TOTAL_PUZZLES: Record<DifficultyLevel, number> = {
+  basic: 130,        // 13 categories × 10
+  intermediate: 195, // 13 categories × 15
+  difficult: 260,    // 13 categories × 20
+};
+export const TOTAL_PUZZLES_ALL = 585; // 130 + 195 + 260
+
+export function getPuzzlesPerCategoryForLevel(level: DifficultyLevel): number {
+  return PUZZLES_PER_CATEGORY_BY_LEVEL[level];
+}
 
 const CATEGORY_SLUGS: Record<PuzzleCategory, string> = {
   Jigsaw: 'jigsaw',
@@ -155,7 +168,7 @@ export function isCategoryLevelComplete(
   category: PuzzleCategory,
   level: DifficultyLevel
 ): boolean {
-  return getCategoryLevelCompletedCount(state, category, level) >= PUZZLES_PER_CATEGORY_LEVEL;
+  return getCategoryLevelCompletedCount(state, category, level) >= getPuzzlesPerCategoryForLevel(level);
 }
 
 export function isCategoryLevelUnlocked(

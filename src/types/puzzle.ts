@@ -15,7 +15,7 @@ export type PuzzleCategory =
   | 'Colouring Fun'
   | 'Crossword Fun';
 
-export type NavTab = 'home' | 'puzzles' | 'favourites' | 'settings';
+export type NavTab = 'home' | 'puzzles' | 'settings';
 
 export type SecondaryPage = 'none' | 'parents' | 'about' | 'privacy';
 
@@ -45,7 +45,7 @@ export interface CategoryMeta {
 
 export interface PuzzleItem {
   id: string;
-  packIndex: number; // 1 to 10 per category per level
+  packIndex: number; // 1 to 10 (Basic), 15 (Intermediate), or 20 (Difficult)
   level: DifficultyLevel;
   title: string;
   subtitle: string;

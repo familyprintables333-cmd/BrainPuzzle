@@ -5,6 +5,7 @@ import { soundFX } from '../utils/sound';
 
 interface ColouringGameProps {
   puzzleId: string;
+  packIndex?: number;
   variantSeed: number;
   level: DifficultyLevel;
   soundEnabled: boolean;
@@ -96,6 +97,11 @@ const PICTURES_BY_LEVEL: Record<DifficultyLevel, ColouringPicture[]> = {
     { title: 'Yummy Ice Cream', imageSrc: '/colouring/colouring-yummy-ice-cream.png' },
     { title: 'Little Duck', imageSrc: '/colouring/colouring-little-duck.png' },
     { title: 'Buzzing Bee', imageSrc: '/colouring/colouring-buzzing-bee.png' },
+    { title: 'Cuddly Koala', imageSrc: '/colouring/colouring-cuddly-koala.png' },
+    { title: 'Happy Hedgehog', imageSrc: '/colouring/colouring-happy-hedgehog.png' },
+    { title: 'Red Ladybug', imageSrc: '/colouring/colouring-red-ladybug.png' },
+    { title: 'Rainbow Cloud', imageSrc: '/colouring/colouring-rainbow-cloud.png' },
+    { title: 'Crisp Pear', imageSrc: '/colouring/colouring-crisp-pear.png' },
   ],
   difficult: [
     { title: 'Royal Castle', imageSrc: '/colouring/colouring-royal-castle.png' },
@@ -108,6 +114,16 @@ const PICTURES_BY_LEVEL: Record<DifficultyLevel, ColouringPicture[]> = {
     { title: 'Tall Giraffe', imageSrc: '/colouring/colouring-tall-giraffe.png' },
     { title: 'Pirate Galleon', imageSrc: '/colouring/colouring-pirate-galleon.png' },
     { title: 'Magical Unicorn', imageSrc: '/colouring/colouring-magical-unicorn.png' },
+    { title: 'Farm Tractor', imageSrc: '/colouring/colouring-farm-tractor.png' },
+    { title: 'Deep Submarine', imageSrc: '/colouring/colouring-deep-submarine.png' },
+    { title: 'Pink Flamingo', imageSrc: '/colouring/colouring-pink-flamingo.png' },
+    { title: 'Arctic Penguin', imageSrc: '/colouring/colouring-arctic-penguin.png' },
+    { title: 'Beach Crab', imageSrc: '/colouring/colouring-beach-crab.png' },
+    { title: 'Autumn Pumpkin', imageSrc: '/colouring/colouring-autumn-pumpkin.png' },
+    { title: 'Sunny Windmill', imageSrc: '/colouring/colouring-sunny-windmill.png' },
+    { title: 'Hot Air Balloon', imageSrc: '/colouring/colouring-hot-air-balloon.png' },
+    { title: 'Spotted Mushroom', imageSrc: '/colouring/colouring-spotted-mushroom.png' },
+    { title: 'Fire Engine', imageSrc: '/colouring/colouring-fire-engine.png' },
   ],
 };
 
@@ -127,13 +143,16 @@ function rgbIntToTuple(rgb: number): [number, number, number] {
 }
 
 export const ColouringGame: React.FC<ColouringGameProps> = ({
+  packIndex,
   variantSeed,
   level,
   soundEnabled,
   onComplete,
 }) => {
   const list = PICTURES_BY_LEVEL[level];
-  const picture = list[variantSeed % list.length];
+  const levelOffset = level === 'basic' ? 0 : level === 'intermediate' ? 10 : 25;
+  const rawIndex = packIndex !== undefined ? packIndex - 1 : Math.max(0, variantSeed - levelOffset);
+  const picture = list[rawIndex % list.length];
 
   const [selectedColor, setSelectedColor] = useState<string>(PALETTE[0].hex);
   const [undoCount, setUndoCount] = useState<number>(0);
@@ -285,7 +304,7 @@ export const ColouringGame: React.FC<ColouringGameProps> = ({
     return () => {
       cancelled = true;
     };
-  }, [picture.imageSrc, variantSeed, level]);
+  }, [picture.imageSrc, packIndex, variantSeed, level]);
 
   // Fast scanline flood-fill that respects dark outline walls and fills anti-aliased fringes smoothly
   const floodFillAt = (startX: number, startY: number) => {

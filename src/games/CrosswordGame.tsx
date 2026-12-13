@@ -17,6 +17,7 @@ import { soundFX, stopSpeaking } from '../utils/sound';
 
 interface CrosswordGameProps {
   puzzleId: string;
+  packIndex?: number;
   variantSeed: number;
   level: DifficultyLevel;
   soundEnabled: boolean;
@@ -98,6 +99,7 @@ function getClueCells(clue: CrosswordClue): { r: number; c: number }[] {
 }
 
 export const CrosswordGame: React.FC<CrosswordGameProps> = ({
+  packIndex,
   variantSeed,
   level,
   soundEnabled,
@@ -105,7 +107,9 @@ export const CrosswordGame: React.FC<CrosswordGameProps> = ({
   onUseHint,
 }) => {
   const list = CROSSWORD_PUZZLES[level];
-  const puzzle = list[variantSeed % list.length];
+  const levelOffset = level === 'basic' ? 0 : level === 'intermediate' ? 10 : 25;
+  const rawIndex = packIndex !== undefined ? packIndex - 1 : Math.max(0, variantSeed - levelOffset);
+  const puzzle = list[rawIndex % list.length];
 
   // Solution matrix & cell numbers
   const { solutionGrid, numberGrid } = useMemo(() => {

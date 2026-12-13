@@ -20,7 +20,7 @@ import {
   getCompletedCountForLevel,
   getSuggestedLevelForAge,
   getTotalStars,
-  TOTAL_PER_LEVEL,
+  LEVEL_TOTAL_PUZZLES,
 } from '../utils/storage';
 import { PWAInstallButton } from './PWAInstallButton';
 
@@ -113,10 +113,11 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = ({
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           {RANK_BADGES.map((badge) => {
+            const levelTarget = LEVEL_TOTAL_PUZZLES[badge.level];
             const completed = getCompletedCountForLevel(progress, badge.level);
             const earned =
-              progress.earnedRanks.includes(badge.level) || completed >= TOTAL_PER_LEVEL;
-            const pct = Math.min(100, Math.round((completed / TOTAL_PER_LEVEL) * 100));
+              progress.earnedRanks.includes(badge.level) || completed >= levelTarget;
+            const pct = Math.min(100, Math.round((completed / levelTarget) * 100));
 
             return (
               <div
@@ -159,7 +160,7 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = ({
                   <div className="flex justify-between text-[11px] font-bold text-slate-700 tabular-nums mb-1">
                     <span>Progress</span>
                     <span>
-                      {completed} / {TOTAL_PER_LEVEL}
+                      {completed} / {levelTarget}
                     </span>
                   </div>
                   <div className="w-full h-2 rounded-full bg-slate-200/80 overflow-hidden border border-slate-200">

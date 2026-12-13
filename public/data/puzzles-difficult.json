@@ -8,10 +8,10 @@
     "category": "Maths Fun",
     "themeColor": "sky",
     "coverIllustration": "sailboat",
-    "coverImage": "/src/assets/images/3d_scenes/scene2_palm_sailboat.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_26.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 20
+    "variantSeed": 25
   },
   {
     "id": "maths-difficult-2",
@@ -22,10 +22,10 @@
     "category": "Maths Fun",
     "themeColor": "green",
     "coverIllustration": "mushroom",
-    "coverImage": "/src/assets/images/3d_scenes/scene2_hedgehog_book.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_27.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 21
+    "variantSeed": 26
   },
   {
     "id": "maths-difficult-3",
@@ -36,10 +36,10 @@
     "category": "Maths Fun",
     "themeColor": "green",
     "coverIllustration": "bird",
-    "coverImage": "/src/assets/images/3d_scenes/scene2_koala_branch.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_28.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 22
+    "variantSeed": 27
   },
   {
     "id": "maths-difficult-4",
@@ -50,10 +50,10 @@
     "category": "Maths Fun",
     "themeColor": "coral",
     "coverIllustration": "airplane",
-    "coverImage": "/src/assets/images/3d_scenes/scene2_biplane_clouds.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_29.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 23
+    "variantSeed": 28
   },
   {
     "id": "maths-difficult-5",
@@ -64,10 +64,10 @@
     "category": "Maths Fun",
     "themeColor": "yellow",
     "coverIllustration": "cherry",
-    "coverImage": "/src/assets/images/3d_scenes/scene2_twilight_treehouse.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_30.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 24
+    "variantSeed": 29
   },
   {
     "id": "maths-difficult-6",
@@ -78,10 +78,10 @@
     "category": "Maths Fun",
     "themeColor": "green",
     "coverIllustration": "apple",
-    "coverImage": "/src/assets/images/3d_scenes/scene_meadow_basket.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_31.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 25
+    "variantSeed": 30
   },
   {
     "id": "maths-difficult-7",
@@ -92,10 +92,10 @@
     "category": "Maths Fun",
     "themeColor": "sky",
     "coverIllustration": "umbrella",
-    "coverImage": "/src/assets/images/3d_scenes/scene_rainy_umbrellas.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_32.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 26
+    "variantSeed": 31
   },
   {
     "id": "maths-difficult-8",
@@ -106,10 +106,10 @@
     "category": "Maths Fun",
     "themeColor": "yellow",
     "coverIllustration": "carrot",
-    "coverImage": "/src/assets/images/3d_scenes/scene_veggie_garden.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_33.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 27
+    "variantSeed": 32
   },
   {
     "id": "maths-difficult-9",
@@ -120,10 +120,10 @@
     "category": "Maths Fun",
     "themeColor": "green",
     "coverIllustration": "butterfly",
-    "coverImage": "/src/assets/images/3d_scenes/scene_butterfly_dome.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_34.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 28
+    "variantSeed": 33
   },
   {
     "id": "maths-difficult-10",
@@ -134,10 +134,150 @@
     "category": "Maths Fun",
     "themeColor": "sky",
     "coverIllustration": "boat",
-    "coverImage": "/src/assets/images/3d_scenes/scene_harbor_tugboat.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_35.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 29
+    "variantSeed": 34
+  },
+  {
+    "id": "maths-difficult-11",
+    "packIndex": 11,
+    "level": "difficult",
+    "title": "Two-Digit Sum: 56 + 27",
+    "subtitle": "Add tens and ones cleanly",
+    "category": "Maths Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "violin",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_36.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 35
+  },
+  {
+    "id": "maths-difficult-12",
+    "packIndex": 12,
+    "level": "difficult",
+    "title": "Two-Digit Minus: 92 - 38",
+    "subtitle": "Subtract two-digit numbers accurately",
+    "category": "Maths Fun",
+    "themeColor": "green",
+    "coverIllustration": "tractor",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_37.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 36
+  },
+  {
+    "id": "maths-difficult-13",
+    "packIndex": 13,
+    "level": "difficult",
+    "title": "Times Table 3: 3 × 7",
+    "subtitle": "3 groups of 7 equals ?",
+    "category": "Maths Fun",
+    "themeColor": "sky",
+    "coverIllustration": "telescope",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_38.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 37
+  },
+  {
+    "id": "maths-difficult-14",
+    "packIndex": 14,
+    "level": "difficult",
+    "title": "Times Table 4: 4 × 6",
+    "subtitle": "Multiply 4 × 6 glowing lanterns",
+    "category": "Maths Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "lantern",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_39.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 38
+  },
+  {
+    "id": "maths-difficult-15",
+    "packIndex": 15,
+    "level": "difficult",
+    "title": "Equal Sharing: 18 ÷ 3",
+    "subtitle": "Share 18 shells equally among 3 kids",
+    "category": "Maths Fun",
+    "themeColor": "sky",
+    "coverIllustration": "submarine",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_40.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 39
+  },
+  {
+    "id": "maths-difficult-16",
+    "packIndex": 16,
+    "level": "difficult",
+    "title": "Word Problem: Croissants",
+    "subtitle": "24 croissants baked, 9 sold. Left?",
+    "category": "Maths Fun",
+    "themeColor": "coral",
+    "coverIllustration": "croissant",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_41.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 40
+  },
+  {
+    "id": "maths-difficult-17",
+    "packIndex": 17,
+    "level": "difficult",
+    "title": "Shape Sides: Pentagon",
+    "subtitle": "How many sides does a pentagon have?",
+    "category": "Maths Fun",
+    "themeColor": "coral",
+    "coverIllustration": "flamingo",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_42.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 41
+  },
+  {
+    "id": "maths-difficult-18",
+    "packIndex": 18,
+    "level": "difficult",
+    "title": "Skip Pattern: 35, 42, 49",
+    "subtitle": "Count up by 7 to find the next number",
+    "category": "Maths Fun",
+    "themeColor": "green",
+    "coverIllustration": "windmill",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_43.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 42
+  },
+  {
+    "id": "maths-difficult-19",
+    "packIndex": 19,
+    "level": "difficult",
+    "title": "Half of 30 Whales",
+    "subtitle": "Divide 30 cleanly in half",
+    "category": "Maths Fun",
+    "themeColor": "sky",
+    "coverIllustration": "whale",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_44.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 43
+  },
+  {
+    "id": "maths-difficult-20",
+    "packIndex": 20,
+    "level": "difficult",
+    "title": "Acorn Multiplication: 3 × 8",
+    "subtitle": "3 squirrels find 8 acorns each. Total?",
+    "category": "Maths Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "acorn",
+    "coverImage": "/src/assets/images/3d_covers/cover_maths_45.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 44
   },
   {
     "id": "english-difficult-1",
@@ -148,10 +288,10 @@
     "category": "English Fun",
     "themeColor": "green",
     "coverIllustration": "flower",
-    "coverImage": "/src/assets/images/3d_covers/cover_recognize_21.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_26.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 20
+    "variantSeed": 25
   },
   {
     "id": "english-difficult-2",
@@ -162,10 +302,10 @@
     "category": "English Fun",
     "themeColor": "yellow",
     "coverIllustration": "lion",
-    "coverImage": "/src/assets/images/3d_covers/cover_recognize_22.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_27.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 21
+    "variantSeed": 26
   },
   {
     "id": "english-difficult-3",
@@ -176,10 +316,10 @@
     "category": "English Fun",
     "themeColor": "sky",
     "coverIllustration": "bus",
-    "coverImage": "/src/assets/images/3d_covers/cover_recognize_23.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_28.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 22
+    "variantSeed": 27
   },
   {
     "id": "english-difficult-4",
@@ -190,10 +330,10 @@
     "category": "English Fun",
     "themeColor": "yellow",
     "coverIllustration": "cat",
-    "coverImage": "/src/assets/images/3d_covers/cover_recognize_24.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_29.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 23
+    "variantSeed": 28
   },
   {
     "id": "english-difficult-5",
@@ -204,10 +344,10 @@
     "category": "English Fun",
     "themeColor": "sky",
     "coverIllustration": "bird",
-    "coverImage": "/src/assets/images/3d_covers/cover_recognize_25.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_30.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 24
+    "variantSeed": 29
   },
   {
     "id": "english-difficult-6",
@@ -218,10 +358,10 @@
     "category": "English Fun",
     "themeColor": "green",
     "coverIllustration": "mouse",
-    "coverImage": "/src/assets/images/3d_covers/cover_recognize_26.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_31.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 25
+    "variantSeed": 30
   },
   {
     "id": "english-difficult-7",
@@ -232,10 +372,10 @@
     "category": "English Fun",
     "themeColor": "yellow",
     "coverIllustration": "crown",
-    "coverImage": "/src/assets/images/3d_covers/cover_recognize_27.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_32.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 26
+    "variantSeed": 31
   },
   {
     "id": "english-difficult-8",
@@ -246,10 +386,10 @@
     "category": "English Fun",
     "themeColor": "coral",
     "coverIllustration": "apple",
-    "coverImage": "/src/assets/images/3d_covers/cover_recognize_28.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_33.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 27
+    "variantSeed": 32
   },
   {
     "id": "english-difficult-9",
@@ -260,10 +400,10 @@
     "category": "English Fun",
     "themeColor": "coral",
     "coverIllustration": "zebra",
-    "coverImage": "/src/assets/images/3d_covers/cover_recognize_29.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_34.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 28
+    "variantSeed": 33
   },
   {
     "id": "english-difficult-10",
@@ -274,10 +414,150 @@
     "category": "English Fun",
     "themeColor": "yellow",
     "coverIllustration": "sun",
-    "coverImage": "/src/assets/images/3d_covers/cover_recognize_30.jpg",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_35.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 29
+    "variantSeed": 34
+  },
+  {
+    "id": "english-difficult-11",
+    "packIndex": 11,
+    "level": "difficult",
+    "title": "Spot the Naming Noun",
+    "subtitle": "Find the noun among action & describing words",
+    "category": "English Fun",
+    "themeColor": "coral",
+    "coverIllustration": "flamingo",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_36.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 35
+  },
+  {
+    "id": "english-difficult-12",
+    "packIndex": 12,
+    "level": "difficult",
+    "title": "Spot the Action Verb",
+    "subtitle": "Find the action word in the group",
+    "category": "English Fun",
+    "themeColor": "sky",
+    "coverIllustration": "whale",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_37.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 36
+  },
+  {
+    "id": "english-difficult-13",
+    "packIndex": 13,
+    "level": "difficult",
+    "title": "Compound Word: Pineapple",
+    "subtitle": "Pine + Apple makes...",
+    "category": "English Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "pineapple",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_38.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 37
+  },
+  {
+    "id": "english-difficult-14",
+    "packIndex": 14,
+    "level": "difficult",
+    "title": "Opposites: Bright & Dark",
+    "subtitle": "What is the opposite of Bright?",
+    "category": "English Fun",
+    "themeColor": "green",
+    "coverIllustration": "avocado",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_39.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 38
+  },
+  {
+    "id": "english-difficult-15",
+    "packIndex": 15,
+    "level": "difficult",
+    "title": "Describing Adjective",
+    "subtitle": "Spot the describing word for Trumpet",
+    "category": "English Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "trumpet",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_40.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 39
+  },
+  {
+    "id": "english-difficult-16",
+    "packIndex": 16,
+    "level": "difficult",
+    "title": "Sentence: Compass",
+    "subtitle": "Explorers read a map and...",
+    "category": "English Fun",
+    "themeColor": "sky",
+    "coverIllustration": "compass",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_41.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 40
+  },
+  {
+    "id": "english-difficult-17",
+    "packIndex": 17,
+    "level": "difficult",
+    "title": "Syllable Beats: Pumpkin",
+    "subtitle": "Count syllables in Pump-kin",
+    "category": "English Fun",
+    "themeColor": "coral",
+    "coverIllustration": "pumpkin",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_42.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 41
+  },
+  {
+    "id": "english-difficult-18",
+    "packIndex": 18,
+    "level": "difficult",
+    "title": "Syllable Beats: Submarine",
+    "subtitle": "Count syllables in Sub-ma-rine",
+    "category": "English Fun",
+    "themeColor": "sky",
+    "coverIllustration": "submarine",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_43.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 42
+  },
+  {
+    "id": "english-difficult-19",
+    "packIndex": 19,
+    "level": "difficult",
+    "title": "Homophone Pair: Sea & See",
+    "subtitle": "Which word sounds identical to Sea?",
+    "category": "English Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "key",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_44.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 43
+  },
+  {
+    "id": "english-difficult-20",
+    "packIndex": 20,
+    "level": "difficult",
+    "title": "Word Prefix: Re-paint",
+    "subtitle": "Learn what the prefix re- means",
+    "category": "English Fun",
+    "themeColor": "green",
+    "coverIllustration": "paintbrush",
+    "coverImage": "/src/assets/images/3d_covers/cover_english_45.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 44
   },
   {
     "id": "colouring-difficult-1",
@@ -291,7 +571,7 @@
     "coverImage": "/colouring/colouring-royal-castle.png",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 20
+    "variantSeed": 25
   },
   {
     "id": "colouring-difficult-2",
@@ -305,7 +585,7 @@
     "coverImage": "/colouring/colouring-choo-choo-train.png",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 21
+    "variantSeed": 26
   },
   {
     "id": "colouring-difficult-3",
@@ -319,7 +599,7 @@
     "coverImage": "/colouring/colouring-friendly-dinosaur.png",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 22
+    "variantSeed": 27
   },
   {
     "id": "colouring-difficult-4",
@@ -333,7 +613,7 @@
     "coverImage": "/colouring/colouring-giant-panda.png",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 23
+    "variantSeed": 28
   },
   {
     "id": "colouring-difficult-5",
@@ -347,7 +627,7 @@
     "coverImage": "/colouring/colouring-toy-robot.png",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 24
+    "variantSeed": 29
   },
   {
     "id": "colouring-difficult-6",
@@ -357,11 +637,11 @@
     "subtitle": "Colour the ocean whale",
     "category": "Colouring Fun",
     "themeColor": "sky",
-    "coverIllustration": "dolphin",
+    "coverIllustration": "whale",
     "coverImage": "/colouring/colouring-gentle-whale.png",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 25
+    "variantSeed": 30
   },
   {
     "id": "colouring-difficult-7",
@@ -375,7 +655,7 @@
     "coverImage": "/colouring/colouring-majestic-tiger.png",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 26
+    "variantSeed": 31
   },
   {
     "id": "colouring-difficult-8",
@@ -389,7 +669,7 @@
     "coverImage": "/colouring/colouring-tall-giraffe.png",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 27
+    "variantSeed": 32
   },
   {
     "id": "colouring-difficult-9",
@@ -403,7 +683,7 @@
     "coverImage": "/colouring/colouring-pirate-galleon.png",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 28
+    "variantSeed": 33
   },
   {
     "id": "colouring-difficult-10",
@@ -417,7 +697,147 @@
     "coverImage": "/colouring/colouring-magical-unicorn.png",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 29
+    "variantSeed": 34
+  },
+  {
+    "id": "colouring-difficult-11",
+    "packIndex": 11,
+    "level": "difficult",
+    "title": "Farm Tractor",
+    "subtitle": "Colour the big wheel farm tractor",
+    "category": "Colouring Fun",
+    "themeColor": "green",
+    "coverIllustration": "tractor",
+    "coverImage": "/colouring/colouring-farm-tractor.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 35
+  },
+  {
+    "id": "colouring-difficult-12",
+    "packIndex": 12,
+    "level": "difficult",
+    "title": "Deep Submarine",
+    "subtitle": "Colour the ocean explorer submarine",
+    "category": "Colouring Fun",
+    "themeColor": "sky",
+    "coverIllustration": "submarine",
+    "coverImage": "/colouring/colouring-deep-submarine.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 36
+  },
+  {
+    "id": "colouring-difficult-13",
+    "packIndex": 13,
+    "level": "difficult",
+    "title": "Pink Flamingo",
+    "subtitle": "Colour the graceful wading flamingo",
+    "category": "Colouring Fun",
+    "themeColor": "coral",
+    "coverIllustration": "flamingo",
+    "coverImage": "/colouring/colouring-pink-flamingo.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 37
+  },
+  {
+    "id": "colouring-difficult-14",
+    "packIndex": 14,
+    "level": "difficult",
+    "title": "Arctic Penguin",
+    "subtitle": "Colour the frosty arctic penguin",
+    "category": "Colouring Fun",
+    "themeColor": "sky",
+    "coverIllustration": "penguin",
+    "coverImage": "/colouring/colouring-arctic-penguin.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 38
+  },
+  {
+    "id": "colouring-difficult-15",
+    "packIndex": 15,
+    "level": "difficult",
+    "title": "Beach Crab",
+    "subtitle": "Colour the smiling sandy beach crab",
+    "category": "Colouring Fun",
+    "themeColor": "coral",
+    "coverIllustration": "crab",
+    "coverImage": "/colouring/colouring-beach-crab.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 39
+  },
+  {
+    "id": "colouring-difficult-16",
+    "packIndex": 16,
+    "level": "difficult",
+    "title": "Autumn Pumpkin",
+    "subtitle": "Colour the harvest orange pumpkin",
+    "category": "Colouring Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "pumpkin",
+    "coverImage": "/colouring/colouring-autumn-pumpkin.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 40
+  },
+  {
+    "id": "colouring-difficult-17",
+    "packIndex": 17,
+    "level": "difficult",
+    "title": "Sunny Windmill",
+    "subtitle": "Colour the meadow sail windmill",
+    "category": "Colouring Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "windmill",
+    "coverImage": "/colouring/colouring-sunny-windmill.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 41
+  },
+  {
+    "id": "colouring-difficult-18",
+    "packIndex": 18,
+    "level": "difficult",
+    "title": "Hot Air Balloon",
+    "subtitle": "Colour the floating sky air balloon",
+    "category": "Colouring Fun",
+    "themeColor": "sky",
+    "coverIllustration": "balloon",
+    "coverImage": "/colouring/colouring-hot-air-balloon.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 42
+  },
+  {
+    "id": "colouring-difficult-19",
+    "packIndex": 19,
+    "level": "difficult",
+    "title": "Spotted Mushroom",
+    "subtitle": "Colour the fairytale forest mushroom",
+    "category": "Colouring Fun",
+    "themeColor": "green",
+    "coverIllustration": "mushroom",
+    "coverImage": "/colouring/colouring-spotted-mushroom.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 43
+  },
+  {
+    "id": "colouring-difficult-20",
+    "packIndex": 20,
+    "level": "difficult",
+    "title": "Fire Engine",
+    "subtitle": "Colour the rescue fire ladder truck",
+    "category": "Colouring Fun",
+    "themeColor": "coral",
+    "coverIllustration": "fire_truck",
+    "coverImage": "/colouring/colouring-fire-engine.png",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 44
   },
   {
     "id": "jigsaw-difficult-1",
@@ -431,7 +851,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene_dino_waterfall.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 20
+    "variantSeed": 25
   },
   {
     "id": "jigsaw-difficult-2",
@@ -445,7 +865,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene_fairytale_castle.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 21
+    "variantSeed": 26
   },
   {
     "id": "jigsaw-difficult-3",
@@ -459,7 +879,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene_crystal_cavern.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 22
+    "variantSeed": 27
   },
   {
     "id": "jigsaw-difficult-4",
@@ -473,7 +893,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene_desert_oasis.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 23
+    "variantSeed": 28
   },
   {
     "id": "jigsaw-difficult-5",
@@ -487,7 +907,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene_mountain_waterfall.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 24
+    "variantSeed": 29
   },
   {
     "id": "jigsaw-difficult-6",
@@ -501,7 +921,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene_watering_hole.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 25
+    "variantSeed": 30
   },
   {
     "id": "jigsaw-difficult-7",
@@ -515,7 +935,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene2_polar_aurora.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 26
+    "variantSeed": 31
   },
   {
     "id": "jigsaw-difficult-8",
@@ -529,7 +949,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene2_lavender_windmill.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 27
+    "variantSeed": 32
   },
   {
     "id": "jigsaw-difficult-9",
@@ -543,7 +963,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene2_crystal_cave.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 28
+    "variantSeed": 33
   },
   {
     "id": "jigsaw-difficult-10",
@@ -557,7 +977,147 @@
     "coverImage": "/src/assets/images/3d_scenes/scene2_park_carousel.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 29
+    "variantSeed": 34
+  },
+  {
+    "id": "jigsaw-difficult-11",
+    "packIndex": 11,
+    "level": "difficult",
+    "title": "Autumn Pumpkin Village",
+    "subtitle": "Cottages nestled by orange pumpkin carts",
+    "category": "Jigsaw",
+    "themeColor": "yellow",
+    "coverIllustration": "pumpkin",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_autumn_pumpkin_village.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 35
+  },
+  {
+    "id": "jigsaw-difficult-12",
+    "packIndex": 12,
+    "level": "difficult",
+    "title": "Winter Pine Snowglobe",
+    "subtitle": "Crystal dome twinkling over snow cottages",
+    "category": "Jigsaw",
+    "themeColor": "sky",
+    "coverIllustration": "snowman",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_winter_snowglobe.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 36
+  },
+  {
+    "id": "jigsaw-difficult-13",
+    "packIndex": 13,
+    "level": "difficult",
+    "title": "Tropical Toucan Waterfall",
+    "subtitle": "Colourful rainforest birds by emerald falls",
+    "category": "Jigsaw",
+    "themeColor": "green",
+    "coverIllustration": "bird",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_tropical_toucan_falls.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 37
+  },
+  {
+    "id": "jigsaw-difficult-14",
+    "packIndex": 14,
+    "level": "difficult",
+    "title": "Savanna Sunset Silhouettes",
+    "subtitle": "Acacia sunset over watering herds",
+    "category": "Jigsaw",
+    "themeColor": "yellow",
+    "coverIllustration": "giraffe",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_safari_sunset.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 38
+  },
+  {
+    "id": "jigsaw-difficult-15",
+    "packIndex": 15,
+    "level": "difficult",
+    "title": "Submarine Bay Coral",
+    "subtitle": "Yellow sub cruising bright underwater reefs",
+    "category": "Jigsaw",
+    "themeColor": "sky",
+    "coverIllustration": "submarine",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_submarine_bay.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 39
+  },
+  {
+    "id": "jigsaw-difficult-16",
+    "packIndex": 16,
+    "level": "difficult",
+    "title": "Pirate Crab Shore",
+    "subtitle": "Sandcastle cove with tiny crabs & palms",
+    "category": "Jigsaw",
+    "themeColor": "coral",
+    "coverIllustration": "crab",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_pirate_crab_beach.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 40
+  },
+  {
+    "id": "jigsaw-difficult-17",
+    "packIndex": 17,
+    "level": "difficult",
+    "title": "Squirrel Acorn Harvest",
+    "subtitle": "Woodland squirrels gathering oak nuts",
+    "category": "Jigsaw",
+    "themeColor": "yellow",
+    "coverIllustration": "squirrel",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_squirrel_harvest.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 41
+  },
+  {
+    "id": "jigsaw-difficult-18",
+    "packIndex": 18,
+    "level": "difficult",
+    "title": "Starry Observatory Hill",
+    "subtitle": "Brass telescope aimed at glowing constellations",
+    "category": "Jigsaw",
+    "themeColor": "sky",
+    "coverIllustration": "telescope",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_astronomer_hill.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 42
+  },
+  {
+    "id": "jigsaw-difficult-19",
+    "packIndex": 19,
+    "level": "difficult",
+    "title": "Woodland Easel Clearing",
+    "subtitle": "Forest animals painting pastel landscapes",
+    "category": "Jigsaw",
+    "themeColor": "green",
+    "coverIllustration": "paintbrush",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_woodland_paint.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 43
+  },
+  {
+    "id": "jigsaw-difficult-20",
+    "packIndex": 20,
+    "level": "difficult",
+    "title": "Compass Mountain Overlook",
+    "subtitle": "Hiker’s map, boots & compass atop peaks",
+    "category": "Jigsaw",
+    "themeColor": "sky",
+    "coverIllustration": "compass",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_compass_mountain.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 44
   },
   {
     "id": "memory-difficult-1",
@@ -571,7 +1131,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_memory_21.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 20
+    "variantSeed": 25
   },
   {
     "id": "memory-difficult-2",
@@ -585,7 +1145,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_memory_22.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 21
+    "variantSeed": 26
   },
   {
     "id": "memory-difficult-3",
@@ -599,7 +1159,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_memory_23.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 22
+    "variantSeed": 27
   },
   {
     "id": "memory-difficult-4",
@@ -613,7 +1173,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_memory_24.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 23
+    "variantSeed": 28
   },
   {
     "id": "memory-difficult-5",
@@ -627,7 +1187,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_memory_25.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 24
+    "variantSeed": 29
   },
   {
     "id": "memory-difficult-6",
@@ -641,7 +1201,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_memory_26.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 25
+    "variantSeed": 30
   },
   {
     "id": "memory-difficult-7",
@@ -655,7 +1215,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_memory_27.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 26
+    "variantSeed": 31
   },
   {
     "id": "memory-difficult-8",
@@ -669,7 +1229,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_memory_28.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 27
+    "variantSeed": 32
   },
   {
     "id": "memory-difficult-9",
@@ -683,7 +1243,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_memory_29.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 28
+    "variantSeed": 33
   },
   {
     "id": "memory-difficult-10",
@@ -697,7 +1257,147 @@
     "coverImage": "/src/assets/images/3d_covers/cover_memory_30.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 29
+    "variantSeed": 34
+  },
+  {
+    "id": "memory-difficult-11",
+    "packIndex": 11,
+    "level": "difficult",
+    "title": "Starlight Mountain Camp",
+    "subtitle": "Match 8 tents, lanterns, compass & owls",
+    "category": "Memory",
+    "themeColor": "green",
+    "coverIllustration": "tent",
+    "coverImage": "/src/assets/images/3d_covers/cover_memory_36.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 35
+  },
+  {
+    "id": "memory-difficult-12",
+    "packIndex": 12,
+    "level": "difficult",
+    "title": "Submarine Reef Voyage",
+    "subtitle": "Match 8 crabs, whales, dolphins & turtles",
+    "category": "Memory",
+    "themeColor": "sky",
+    "coverIllustration": "submarine",
+    "coverImage": "/src/assets/images/3d_covers/cover_memory_37.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 36
+  },
+  {
+    "id": "memory-difficult-13",
+    "packIndex": 13,
+    "level": "difficult",
+    "title": "Global Animal Parade",
+    "subtitle": "Match 8 koalas, flamingos, deer & lions",
+    "category": "Memory",
+    "themeColor": "coral",
+    "coverIllustration": "flamingo",
+    "coverImage": "/src/assets/images/3d_covers/cover_memory_38.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 37
+  },
+  {
+    "id": "memory-difficult-14",
+    "packIndex": 14,
+    "level": "difficult",
+    "title": "Golden Morning Café",
+    "subtitle": "Match 8 croissants, avocado, plums & treats",
+    "category": "Memory",
+    "themeColor": "yellow",
+    "coverIllustration": "croissant",
+    "coverImage": "/src/assets/images/3d_covers/cover_memory_39.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 38
+  },
+  {
+    "id": "memory-difficult-15",
+    "packIndex": 15,
+    "level": "difficult",
+    "title": "Autumn Harvest Farm",
+    "subtitle": "Match 8 tractors, pumpkins, windmills & fruit",
+    "category": "Memory",
+    "themeColor": "green",
+    "coverIllustration": "tractor",
+    "coverImage": "/src/assets/images/3d_covers/cover_memory_40.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 39
+  },
+  {
+    "id": "memory-difficult-16",
+    "packIndex": 16,
+    "level": "difficult",
+    "title": "Royal Fanfare Hall",
+    "subtitle": "Match 8 violins, trumpets, crowns & stars",
+    "category": "Memory",
+    "themeColor": "yellow",
+    "coverIllustration": "violin",
+    "coverImage": "/src/assets/images/3d_covers/cover_memory_41.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 40
+  },
+  {
+    "id": "memory-difficult-17",
+    "packIndex": 17,
+    "level": "difficult",
+    "title": "Treasure & Science Desk",
+    "subtitle": "Match 8 keys, clocks, magnets & brushes",
+    "category": "Memory",
+    "themeColor": "sky",
+    "coverIllustration": "magnet",
+    "coverImage": "/src/assets/images/3d_covers/cover_memory_42.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 41
+  },
+  {
+    "id": "memory-difficult-18",
+    "packIndex": 18,
+    "level": "difficult",
+    "title": "Zoom & Glide Wheels",
+    "subtitle": "Match 8 scooters, bikes, jets & skateboards",
+    "category": "Memory",
+    "themeColor": "coral",
+    "coverIllustration": "skateboard",
+    "coverImage": "/src/assets/images/3d_covers/cover_memory_43.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 42
+  },
+  {
+    "id": "memory-difficult-19",
+    "packIndex": 19,
+    "level": "difficult",
+    "title": "Wings & Meadow Pollinators",
+    "subtitle": "Match 8 flamingos, bees, owls & birds",
+    "category": "Memory",
+    "themeColor": "green",
+    "coverIllustration": "bird",
+    "coverImage": "/src/assets/images/3d_covers/cover_memory_44.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 43
+  },
+  {
+    "id": "memory-difficult-20",
+    "packIndex": 20,
+    "level": "difficult",
+    "title": "Cosmic Galaxy Watch",
+    "subtitle": "Match 8 telescopes, rockets, moons & skies",
+    "category": "Memory",
+    "themeColor": "sky",
+    "coverIllustration": "telescope",
+    "coverImage": "/src/assets/images/3d_covers/cover_memory_45.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 44
   },
   {
     "id": "spot-difficult-1",
@@ -711,7 +1411,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene_moon_base.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 20
+    "variantSeed": 25
   },
   {
     "id": "spot-difficult-2",
@@ -725,7 +1425,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene_bakery_cupcakes.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 21
+    "variantSeed": 26
   },
   {
     "id": "spot-difficult-3",
@@ -739,7 +1439,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene2_harbor_tug.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 22
+    "variantSeed": 27
   },
   {
     "id": "spot-difficult-4",
@@ -753,7 +1453,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene2_kitten_easel.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 23
+    "variantSeed": 28
   },
   {
     "id": "spot-difficult-5",
@@ -767,7 +1467,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene2_dino_valley.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 24
+    "variantSeed": 29
   },
   {
     "id": "spot-difficult-6",
@@ -781,7 +1481,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene2_duckling_pond.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 25
+    "variantSeed": 30
   },
   {
     "id": "spot-difficult-7",
@@ -795,7 +1495,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene2_bee_sunflower.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 26
+    "variantSeed": 31
   },
   {
     "id": "spot-difficult-8",
@@ -809,7 +1509,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene2_owl_moon.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 27
+    "variantSeed": 32
   },
   {
     "id": "spot-difficult-9",
@@ -823,7 +1523,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene2_dolphin_wave.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 28
+    "variantSeed": 33
   },
   {
     "id": "spot-difficult-10",
@@ -837,7 +1537,147 @@
     "coverImage": "/src/assets/images/3d_scenes/scene2_circus_tent.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 29
+    "variantSeed": 34
+  },
+  {
+    "id": "spot-difficult-11",
+    "packIndex": 11,
+    "level": "difficult",
+    "title": "Rainbow Concert Stage",
+    "subtitle": "Spot 7 piano, guitar & starlight details",
+    "category": "Spot the Difference",
+    "themeColor": "coral",
+    "coverIllustration": "guitar",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_spot_music_stage.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 35
+  },
+  {
+    "id": "spot-difficult-12",
+    "packIndex": 12,
+    "level": "difficult",
+    "title": "Aurora Walrus Iceberg",
+    "subtitle": "Find 7 sled, igloo & penguin changes",
+    "category": "Spot the Difference",
+    "themeColor": "sky",
+    "coverIllustration": "penguin",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_spot_arctic_walrus.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 36
+  },
+  {
+    "id": "spot-difficult-13",
+    "packIndex": 13,
+    "level": "difficult",
+    "title": "Alpine Raccoon Camp",
+    "subtitle": "Spot 7 tent, backpack & campfire surprises",
+    "category": "Spot the Difference",
+    "themeColor": "green",
+    "coverIllustration": "tent",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_spot_mountain_camp.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 37
+  },
+  {
+    "id": "spot-difficult-14",
+    "packIndex": 14,
+    "level": "difficult",
+    "title": "Koala Fairground Lawn",
+    "subtitle": "Find 7 scooter, windmill & trophy changes",
+    "category": "Spot the Difference",
+    "themeColor": "yellow",
+    "coverIllustration": "koala",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_spot_koala_carnival.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 38
+  },
+  {
+    "id": "spot-difficult-15",
+    "packIndex": 15,
+    "level": "difficult",
+    "title": "Coral Canyon Dive",
+    "subtitle": "Spot 7 whale, crab, turtle & sub changes",
+    "category": "Spot the Difference",
+    "themeColor": "sky",
+    "coverIllustration": "submarine",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_spot_coral_expedition.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 39
+  },
+  {
+    "id": "spot-difficult-16",
+    "packIndex": 16,
+    "level": "difficult",
+    "title": "Meadow Band Recital",
+    "subtitle": "Find 7 flamingo, violin & trumpet details",
+    "category": "Spot the Difference",
+    "themeColor": "yellow",
+    "coverIllustration": "violin",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_spot_orchestra_meadow.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 40
+  },
+  {
+    "id": "spot-difficult-17",
+    "packIndex": 17,
+    "level": "difficult",
+    "title": "Sunny Market Table",
+    "subtitle": "Spot 7 pineapple, avocado & croissant clues",
+    "category": "Spot the Difference",
+    "themeColor": "coral",
+    "coverIllustration": "pineapple",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_spot_fruit_fiesta.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 41
+  },
+  {
+    "id": "spot-difficult-18",
+    "packIndex": 18,
+    "level": "difficult",
+    "title": "Twilight Star Observatory",
+    "subtitle": "Find 7 lantern, magnet & telescope details",
+    "category": "Spot the Difference",
+    "themeColor": "sky",
+    "coverIllustration": "telescope",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_spot_night_observatory.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 42
+  },
+  {
+    "id": "spot-difficult-19",
+    "packIndex": 19,
+    "level": "difficult",
+    "title": "Autumn Deer Glade",
+    "subtitle": "Spot 7 deer, acorn, squirrel & pumpkin changes",
+    "category": "Spot the Difference",
+    "themeColor": "green",
+    "coverIllustration": "deer",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_spot_autumn_woodland.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 43
+  },
+  {
+    "id": "spot-difficult-20",
+    "packIndex": 20,
+    "level": "difficult",
+    "title": "Royal Castle Gate",
+    "subtitle": "Find 7 golden key, clock, crown & dino changes",
+    "category": "Spot the Difference",
+    "themeColor": "coral",
+    "coverIllustration": "key",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_spot_castle_courtyard.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 44
   },
   {
     "id": "maze-difficult-1",
@@ -851,7 +1691,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_maze_21.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 20
+    "variantSeed": 25
   },
   {
     "id": "maze-difficult-2",
@@ -865,7 +1705,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_maze_22.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 21
+    "variantSeed": 26
   },
   {
     "id": "maze-difficult-3",
@@ -879,7 +1719,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_maze_23.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 22
+    "variantSeed": 27
   },
   {
     "id": "maze-difficult-4",
@@ -893,7 +1733,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_maze_24.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 23
+    "variantSeed": 28
   },
   {
     "id": "maze-difficult-5",
@@ -907,7 +1747,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_maze_25.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 24
+    "variantSeed": 29
   },
   {
     "id": "maze-difficult-6",
@@ -921,7 +1761,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_maze_26.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 25
+    "variantSeed": 30
   },
   {
     "id": "maze-difficult-7",
@@ -935,7 +1775,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_maze_27.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 26
+    "variantSeed": 31
   },
   {
     "id": "maze-difficult-8",
@@ -949,7 +1789,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_maze_28.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 27
+    "variantSeed": 32
   },
   {
     "id": "maze-difficult-9",
@@ -963,7 +1803,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_maze_29.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 28
+    "variantSeed": 33
   },
   {
     "id": "maze-difficult-10",
@@ -977,7 +1817,147 @@
     "coverImage": "/src/assets/images/3d_covers/cover_maze_30.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 29
+    "variantSeed": 34
+  },
+  {
+    "id": "maze-difficult-11",
+    "packIndex": 11,
+    "level": "difficult",
+    "title": "Woodland Deer Camp",
+    "subtitle": "Guide shy deer safely to the tent",
+    "category": "Mazes",
+    "themeColor": "green",
+    "coverIllustration": "deer",
+    "coverImage": "/src/assets/images/3d_covers/cover_maze_36.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 35
+  },
+  {
+    "id": "maze-difficult-12",
+    "packIndex": 12,
+    "level": "difficult",
+    "title": "Flamingo Tropical Run",
+    "subtitle": "Walk tall flamingo to the sunny pineapple",
+    "category": "Mazes",
+    "themeColor": "coral",
+    "coverIllustration": "flamingo",
+    "coverImage": "/src/assets/images/3d_covers/cover_maze_37.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 36
+  },
+  {
+    "id": "maze-difficult-13",
+    "packIndex": 13,
+    "level": "difficult",
+    "title": "Scooter Trophy Dash",
+    "subtitle": "Roll kick scooter straight to the cup",
+    "category": "Mazes",
+    "themeColor": "sky",
+    "coverIllustration": "scooter",
+    "coverImage": "/src/assets/images/3d_covers/cover_maze_38.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 37
+  },
+  {
+    "id": "maze-difficult-14",
+    "packIndex": 14,
+    "level": "difficult",
+    "title": "Skateboard Backpack Path",
+    "subtitle": "Cruise skateboard cleanly to the backpack",
+    "category": "Mazes",
+    "themeColor": "yellow",
+    "coverIllustration": "skateboard",
+    "coverImage": "/src/assets/images/3d_covers/cover_maze_39.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 38
+  },
+  {
+    "id": "maze-difficult-15",
+    "packIndex": 15,
+    "level": "difficult",
+    "title": "Farm Tractor Plum Lane",
+    "subtitle": "Steer green tractor toward ripe plums",
+    "category": "Mazes",
+    "themeColor": "green",
+    "coverIllustration": "tractor",
+    "coverImage": "/src/assets/images/3d_covers/cover_maze_40.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 39
+  },
+  {
+    "id": "maze-difficult-16",
+    "packIndex": 16,
+    "level": "difficult",
+    "title": "Trumpet & Violin Hall",
+    "subtitle": "Link brass trumpet over to the violin",
+    "category": "Mazes",
+    "themeColor": "yellow",
+    "coverIllustration": "trumpet",
+    "coverImage": "/src/assets/images/3d_covers/cover_maze_41.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 40
+  },
+  {
+    "id": "maze-difficult-17",
+    "packIndex": 17,
+    "level": "difficult",
+    "title": "Compass Star Search",
+    "subtitle": "Follow needle north to the brass telescope",
+    "category": "Mazes",
+    "themeColor": "sky",
+    "coverIllustration": "compass",
+    "coverImage": "/src/assets/images/3d_covers/cover_maze_42.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 41
+  },
+  {
+    "id": "maze-difficult-18",
+    "packIndex": 18,
+    "level": "difficult",
+    "title": "Lantern Secret Key",
+    "subtitle": "Light the forest path to unlock the key",
+    "category": "Mazes",
+    "themeColor": "yellow",
+    "coverIllustration": "lantern",
+    "coverImage": "/src/assets/images/3d_covers/cover_maze_43.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 42
+  },
+  {
+    "id": "maze-difficult-19",
+    "packIndex": 19,
+    "level": "difficult",
+    "title": "Magnet Clock Workshop",
+    "subtitle": "Pull red magnet across to the ticking clock",
+    "category": "Mazes",
+    "themeColor": "coral",
+    "coverIllustration": "magnet",
+    "coverImage": "/src/assets/images/3d_covers/cover_maze_44.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 43
+  },
+  {
+    "id": "maze-difficult-20",
+    "packIndex": 20,
+    "level": "difficult",
+    "title": "Paintbrush Café Path",
+    "subtitle": "Sweep artist brush to warm croissants",
+    "category": "Mazes",
+    "themeColor": "sky",
+    "coverIllustration": "paintbrush",
+    "coverImage": "/src/assets/images/3d_covers/cover_maze_45.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 44
   },
   {
     "id": "riddles-difficult-1",
@@ -991,7 +1971,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_21.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 20
+    "variantSeed": 25
   },
   {
     "id": "riddles-difficult-2",
@@ -1005,7 +1985,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_22.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 21
+    "variantSeed": 26
   },
   {
     "id": "riddles-difficult-3",
@@ -1019,7 +1999,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_23.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 22
+    "variantSeed": 27
   },
   {
     "id": "riddles-difficult-4",
@@ -1033,7 +2013,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_24.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 23
+    "variantSeed": 28
   },
   {
     "id": "riddles-difficult-5",
@@ -1047,7 +2027,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_25.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 24
+    "variantSeed": 29
   },
   {
     "id": "riddles-difficult-6",
@@ -1061,7 +2041,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_26.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 25
+    "variantSeed": 30
   },
   {
     "id": "riddles-difficult-7",
@@ -1075,7 +2055,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_27.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 26
+    "variantSeed": 31
   },
   {
     "id": "riddles-difficult-8",
@@ -1089,7 +2069,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_28.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 27
+    "variantSeed": 32
   },
   {
     "id": "riddles-difficult-9",
@@ -1103,7 +2083,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_29.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 28
+    "variantSeed": 33
   },
   {
     "id": "riddles-difficult-10",
@@ -1117,7 +2097,147 @@
     "coverImage": "/src/assets/images/3d_covers/cover_riddle_30.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 29
+    "variantSeed": 34
+  },
+  {
+    "id": "riddles-difficult-11",
+    "packIndex": 11,
+    "level": "difficult",
+    "title": "Periscope & Curly Tail",
+    "subtitle": "Guess deep submarine & tiny seahorse",
+    "category": "Riddles",
+    "themeColor": "sky",
+    "coverIllustration": "submarine",
+    "coverImage": "/src/assets/images/3d_covers/cover_riddle_36.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 35
+  },
+  {
+    "id": "riddles-difficult-12",
+    "packIndex": 12,
+    "level": "difficult",
+    "title": "Pink Lagoon & Antlers",
+    "subtitle": "Guess tall flamingo & woodland deer",
+    "category": "Riddles",
+    "themeColor": "coral",
+    "coverIllustration": "flamingo",
+    "coverImage": "/src/assets/images/3d_covers/cover_riddle_37.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 36
+  },
+  {
+    "id": "riddles-difficult-13",
+    "packIndex": 13,
+    "level": "difficult",
+    "title": "Flaky Crescent & Dairy",
+    "subtitle": "Guess warm croissant & cool milk",
+    "category": "Riddles",
+    "themeColor": "yellow",
+    "coverIllustration": "croissant",
+    "coverImage": "/src/assets/images/3d_covers/cover_riddle_38.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 37
+  },
+  {
+    "id": "riddles-difficult-14",
+    "packIndex": 14,
+    "level": "difficult",
+    "title": "Purple Fruit & Autumn Vine",
+    "subtitle": "Guess sweet plum & big orange pumpkin",
+    "category": "Riddles",
+    "themeColor": "coral",
+    "coverIllustration": "pumpkin",
+    "coverImage": "/src/assets/images/3d_covers/cover_riddle_39.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 38
+  },
+  {
+    "id": "riddles-difficult-15",
+    "packIndex": 15,
+    "level": "difficult",
+    "title": "Kick Handle & Four Wheels",
+    "subtitle": "Guess park scooter & sleek skateboard",
+    "category": "Riddles",
+    "themeColor": "sky",
+    "coverIllustration": "scooter",
+    "coverImage": "/src/assets/images/3d_covers/cover_riddle_40.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 39
+  },
+  {
+    "id": "riddles-difficult-16",
+    "packIndex": 16,
+    "level": "difficult",
+    "title": "Brass Valves & Bow",
+    "subtitle": "Guess golden trumpet & wooden violin",
+    "category": "Riddles",
+    "themeColor": "yellow",
+    "coverIllustration": "trumpet",
+    "coverImage": "/src/assets/images/3d_covers/cover_riddle_41.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 40
+  },
+  {
+    "id": "riddles-difficult-17",
+    "packIndex": 17,
+    "level": "difficult",
+    "title": "North Needle & Star Lens",
+    "subtitle": "Guess pocket compass & night telescope",
+    "category": "Riddles",
+    "themeColor": "sky",
+    "coverIllustration": "telescope",
+    "coverImage": "/src/assets/images/3d_covers/cover_riddle_42.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 41
+  },
+  {
+    "id": "riddles-difficult-18",
+    "packIndex": 18,
+    "level": "difficult",
+    "title": "Trail Glow & Night Tent",
+    "subtitle": "Guess brass lantern & domed camp tent",
+    "category": "Riddles",
+    "themeColor": "green",
+    "coverIllustration": "lantern",
+    "coverImage": "/src/assets/images/3d_covers/cover_riddle_43.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 42
+  },
+  {
+    "id": "riddles-difficult-19",
+    "packIndex": 19,
+    "level": "difficult",
+    "title": "Shoulder Pack & Brass Teeth",
+    "subtitle": "Guess school backpack & treasure key",
+    "category": "Riddles",
+    "themeColor": "yellow",
+    "coverIllustration": "key",
+    "coverImage": "/src/assets/images/3d_covers/cover_riddle_44.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 43
+  },
+  {
+    "id": "riddles-difficult-20",
+    "packIndex": 20,
+    "level": "difficult",
+    "title": "Ticking Hands & Gold Cup",
+    "subtitle": "Guess twelve-hour clock & winner trophy",
+    "category": "Riddles",
+    "themeColor": "coral",
+    "coverIllustration": "trophy",
+    "coverImage": "/src/assets/images/3d_covers/cover_riddle_45.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 44
   },
   {
     "id": "odd-difficult-1",
@@ -1131,7 +2251,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_odd_21.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 20
+    "variantSeed": 25
   },
   {
     "id": "odd-difficult-2",
@@ -1145,7 +2265,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_odd_22.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 21
+    "variantSeed": 26
   },
   {
     "id": "odd-difficult-3",
@@ -1159,7 +2279,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_odd_23.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 22
+    "variantSeed": 27
   },
   {
     "id": "odd-difficult-4",
@@ -1173,7 +2293,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_odd_24.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 23
+    "variantSeed": 28
   },
   {
     "id": "odd-difficult-5",
@@ -1187,7 +2307,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_odd_25.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 24
+    "variantSeed": 29
   },
   {
     "id": "odd-difficult-6",
@@ -1201,7 +2321,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_odd_26.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 25
+    "variantSeed": 30
   },
   {
     "id": "odd-difficult-7",
@@ -1215,7 +2335,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_odd_27.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 26
+    "variantSeed": 31
   },
   {
     "id": "odd-difficult-8",
@@ -1229,7 +2349,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_odd_28.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 27
+    "variantSeed": 32
   },
   {
     "id": "odd-difficult-9",
@@ -1243,7 +2363,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_odd_29.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 28
+    "variantSeed": 33
   },
   {
     "id": "odd-difficult-10",
@@ -1257,7 +2377,147 @@
     "coverImage": "/src/assets/images/3d_covers/cover_odd_30.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 29
+    "variantSeed": 34
+  },
+  {
+    "id": "odd-difficult-11",
+    "packIndex": 11,
+    "level": "difficult",
+    "title": "Marine Mammals & Crabs",
+    "subtitle": "Tell nursing whales from ten-leg crabs",
+    "category": "Odd One Out",
+    "themeColor": "sky",
+    "coverIllustration": "whale",
+    "coverImage": "/src/assets/images/3d_covers/cover_odd_36.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 35
+  },
+  {
+    "id": "odd-difficult-12",
+    "packIndex": 12,
+    "level": "difficult",
+    "title": "Marsupials & Wading Birds",
+    "subtitle": "Compare pouched koalas & pink flamingos",
+    "category": "Odd One Out",
+    "themeColor": "coral",
+    "coverIllustration": "koala",
+    "coverImage": "/src/assets/images/3d_covers/cover_odd_37.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 36
+  },
+  {
+    "id": "odd-difficult-13",
+    "packIndex": 13,
+    "level": "difficult",
+    "title": "Lenses & Brass Air",
+    "subtitle": "Separate star lenses & blown horns",
+    "category": "Odd One Out",
+    "themeColor": "yellow",
+    "coverIllustration": "telescope",
+    "coverImage": "/src/assets/images/3d_covers/cover_odd_38.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 37
+  },
+  {
+    "id": "odd-difficult-14",
+    "packIndex": 14,
+    "level": "difficult",
+    "title": "Magnetic North & Windmills",
+    "subtitle": "Tell magnetic needles from wind sails",
+    "category": "Odd One Out",
+    "themeColor": "sky",
+    "coverIllustration": "compass",
+    "coverImage": "/src/assets/images/3d_covers/cover_odd_39.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 38
+  },
+  {
+    "id": "odd-difficult-15",
+    "packIndex": 15,
+    "level": "difficult",
+    "title": "Oak Nuts & Liquid Dairy",
+    "subtitle": "Distinguish tree nuts & cool milk",
+    "category": "Odd One Out",
+    "themeColor": "yellow",
+    "coverIllustration": "acorn",
+    "coverImage": "/src/assets/images/3d_covers/cover_odd_40.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 39
+  },
+  {
+    "id": "odd-difficult-16",
+    "packIndex": 16,
+    "level": "difficult",
+    "title": "Foot Balance & Submarines",
+    "subtitle": "Contrast skateboards & deep sub craft",
+    "category": "Odd One Out",
+    "themeColor": "sky",
+    "coverIllustration": "submarine",
+    "coverImage": "/src/assets/images/3d_covers/cover_odd_41.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 40
+  },
+  {
+    "id": "odd-difficult-17",
+    "packIndex": 17,
+    "level": "difficult",
+    "title": "Magnet Pull & Gold Cups",
+    "subtitle": "Sort magnetic force & champion cups",
+    "category": "Odd One Out",
+    "themeColor": "coral",
+    "coverIllustration": "magnet",
+    "coverImage": "/src/assets/images/3d_covers/cover_odd_42.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 41
+  },
+  {
+    "id": "odd-difficult-18",
+    "packIndex": 18,
+    "level": "difficult",
+    "title": "Cloth Shelters & Spines",
+    "subtitle": "Spot domed tents & prickly quills",
+    "category": "Odd One Out",
+    "themeColor": "green",
+    "coverIllustration": "hedgehog",
+    "coverImage": "/src/assets/images/3d_covers/cover_odd_43.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 42
+  },
+  {
+    "id": "odd-difficult-19",
+    "packIndex": 19,
+    "level": "difficult",
+    "title": "Art Brushes & Savoury Fruit",
+    "subtitle": "Tell paint tools from green avocados",
+    "category": "Odd One Out",
+    "themeColor": "green",
+    "coverIllustration": "avocado",
+    "coverImage": "/src/assets/images/3d_covers/cover_odd_44.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 43
+  },
+  {
+    "id": "odd-difficult-20",
+    "packIndex": 20,
+    "level": "difficult",
+    "title": "Tiny Seahorse & Crescent Bake",
+    "subtitle": "Spot curled reefs & folded pastries",
+    "category": "Odd One Out",
+    "themeColor": "yellow",
+    "coverIllustration": "seahorse",
+    "coverImage": "/src/assets/images/3d_covers/cover_odd_45.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 44
   },
   {
     "id": "shadow-difficult-1",
@@ -1271,7 +2531,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_21.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 20
+    "variantSeed": 25
   },
   {
     "id": "shadow-difficult-2",
@@ -1285,7 +2545,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_22.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 21
+    "variantSeed": 26
   },
   {
     "id": "shadow-difficult-3",
@@ -1299,7 +2559,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_23.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 22
+    "variantSeed": 27
   },
   {
     "id": "shadow-difficult-4",
@@ -1313,7 +2573,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_24.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 23
+    "variantSeed": 28
   },
   {
     "id": "shadow-difficult-5",
@@ -1327,7 +2587,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_25.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 24
+    "variantSeed": 29
   },
   {
     "id": "shadow-difficult-6",
@@ -1341,7 +2601,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_26.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 25
+    "variantSeed": 30
   },
   {
     "id": "shadow-difficult-7",
@@ -1355,7 +2615,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_27.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 26
+    "variantSeed": 31
   },
   {
     "id": "shadow-difficult-8",
@@ -1369,7 +2629,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_28.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 27
+    "variantSeed": 32
   },
   {
     "id": "shadow-difficult-9",
@@ -1383,7 +2643,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_29.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 28
+    "variantSeed": 33
   },
   {
     "id": "shadow-difficult-10",
@@ -1397,7 +2657,147 @@
     "coverImage": "/src/assets/images/3d_covers/cover_shadow_30.jpg",
     "offlineAlways": false,
     "ageHint": "",
-    "variantSeed": 29
+    "variantSeed": 34
+  },
+  {
+    "id": "shadow-difficult-11",
+    "packIndex": 11,
+    "level": "difficult",
+    "title": "Submarine & Reef Seahorse",
+    "subtitle": "Match periscope hull & curved seahorse",
+    "category": "Shadow Match",
+    "themeColor": "sky",
+    "coverIllustration": "submarine",
+    "coverImage": "/src/assets/images/3d_covers/cover_shadow_36.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 35
+  },
+  {
+    "id": "shadow-difficult-12",
+    "packIndex": 12,
+    "level": "difficult",
+    "title": "Pink Flamingo & Forest Deer",
+    "subtitle": "Spot long bird legs & gentle antlers",
+    "category": "Shadow Match",
+    "themeColor": "coral",
+    "coverIllustration": "flamingo",
+    "coverImage": "/src/assets/images/3d_covers/cover_shadow_37.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 36
+  },
+  {
+    "id": "shadow-difficult-13",
+    "packIndex": 13,
+    "level": "difficult",
+    "title": "Curved Croissant & Milk",
+    "subtitle": "Match crescent pastry & glass bottle",
+    "category": "Shadow Match",
+    "themeColor": "yellow",
+    "coverIllustration": "croissant",
+    "coverImage": "/src/assets/images/3d_covers/cover_shadow_38.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 37
+  },
+  {
+    "id": "shadow-difficult-14",
+    "packIndex": 14,
+    "level": "difficult",
+    "title": "Harvest Pumpkin & Scooter",
+    "subtitle": "Spot ribbed squash & park kick ride",
+    "category": "Shadow Match",
+    "themeColor": "coral",
+    "coverIllustration": "pumpkin",
+    "coverImage": "/src/assets/images/3d_covers/cover_shadow_39.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 38
+  },
+  {
+    "id": "shadow-difficult-15",
+    "packIndex": 15,
+    "level": "difficult",
+    "title": "Skateboard & Brass Trumpet",
+    "subtitle": "Match four-wheel deck & fanfare horn",
+    "category": "Shadow Match",
+    "themeColor": "yellow",
+    "coverIllustration": "trumpet",
+    "coverImage": "/src/assets/images/3d_covers/cover_shadow_40.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 39
+  },
+  {
+    "id": "shadow-difficult-16",
+    "packIndex": 16,
+    "level": "difficult",
+    "title": "Wooden Violin & Compass",
+    "subtitle": "Spot curved strings & trail compass",
+    "category": "Shadow Match",
+    "themeColor": "green",
+    "coverIllustration": "violin",
+    "coverImage": "/src/assets/images/3d_covers/cover_shadow_41.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 40
+  },
+  {
+    "id": "shadow-difficult-17",
+    "packIndex": 17,
+    "level": "difficult",
+    "title": "Sky Telescope & Lantern",
+    "subtitle": "Match tripod lens & handled camp lamp",
+    "category": "Shadow Match",
+    "themeColor": "sky",
+    "coverIllustration": "telescope",
+    "coverImage": "/src/assets/images/3d_covers/cover_shadow_42.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 41
+  },
+  {
+    "id": "shadow-difficult-18",
+    "packIndex": 18,
+    "level": "difficult",
+    "title": "Camp Tent & Trail Backpack",
+    "subtitle": "Spot triangular shelter & twin straps",
+    "category": "Shadow Match",
+    "themeColor": "green",
+    "coverIllustration": "tent",
+    "coverImage": "/src/assets/images/3d_covers/cover_shadow_43.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 42
+  },
+  {
+    "id": "shadow-difficult-19",
+    "packIndex": 19,
+    "level": "difficult",
+    "title": "Brass Key & Ticking Clock",
+    "subtitle": "Match notched key & classic clock hands",
+    "category": "Shadow Match",
+    "themeColor": "yellow",
+    "coverIllustration": "key",
+    "coverImage": "/src/assets/images/3d_covers/cover_shadow_44.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 43
+  },
+  {
+    "id": "shadow-difficult-20",
+    "packIndex": 20,
+    "level": "difficult",
+    "title": "Red Magnet & Gold Trophy",
+    "subtitle": "Spot horseshoe magnet & winner cup",
+    "category": "Shadow Match",
+    "themeColor": "coral",
+    "coverIllustration": "trophy",
+    "coverImage": "/src/assets/images/3d_covers/cover_shadow_45.jpg",
+    "offlineAlways": false,
+    "ageHint": "",
+    "variantSeed": 44
   },
   {
     "id": "story-difficult-1",
@@ -1411,7 +2811,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene_pirate_cove.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 20
+    "variantSeed": 25
   },
   {
     "id": "story-difficult-2",
@@ -1425,7 +2825,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene_festival_tent.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 21
+    "variantSeed": 26
   },
   {
     "id": "story-difficult-3",
@@ -1439,7 +2839,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene_milkyway_camp.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 22
+    "variantSeed": 27
   },
   {
     "id": "story-difficult-4",
@@ -1453,7 +2853,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene_lantern_lake.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 23
+    "variantSeed": 28
   },
   {
     "id": "story-difficult-5",
@@ -1467,7 +2867,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene_robot_workshop.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 24
+    "variantSeed": 29
   },
   {
     "id": "story-difficult-6",
@@ -1481,7 +2881,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene_rooftop_telescope.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 25
+    "variantSeed": 30
   },
   {
     "id": "story-difficult-7",
@@ -1495,7 +2895,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene_ski_lodge.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 26
+    "variantSeed": 31
   },
   {
     "id": "story-difficult-8",
@@ -1509,7 +2909,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene2_biplane_clouds.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 27
+    "variantSeed": 32
   },
   {
     "id": "story-difficult-9",
@@ -1523,7 +2923,7 @@
     "coverImage": "/src/assets/images/3d_scenes/scene2_twilight_treehouse.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 28
+    "variantSeed": 33
   },
   {
     "id": "story-difficult-10",
@@ -1537,7 +2937,147 @@
     "coverImage": "/src/assets/images/3d_scenes/scene2_toucan_falls.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 29
+    "variantSeed": 34
+  },
+  {
+    "id": "story-difficult-11",
+    "packIndex": 11,
+    "level": "difficult",
+    "title": "Moonlit Space Playground",
+    "subtitle": "Slide beside glowing Saturn sky rings",
+    "category": "Stories",
+    "themeColor": "sky",
+    "coverIllustration": "telescope",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_space_playground.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 35
+  },
+  {
+    "id": "story-difficult-12",
+    "packIndex": 12,
+    "level": "difficult",
+    "title": "Rainy Corner Bookshop",
+    "subtitle": "Curl up with books as rain taps glass",
+    "category": "Stories",
+    "themeColor": "coral",
+    "coverIllustration": "book",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_rainy_bookshop.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 36
+  },
+  {
+    "id": "story-difficult-13",
+    "packIndex": 13,
+    "level": "difficult",
+    "title": "Deep Reef Submarine",
+    "subtitle": "Cruise emerald reefs past singing whales",
+    "category": "Stories",
+    "themeColor": "sky",
+    "coverIllustration": "submarine",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_story_deep_submarine.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 37
+  },
+  {
+    "id": "story-difficult-14",
+    "packIndex": 14,
+    "level": "difficult",
+    "title": "Hedgehog Brass Band",
+    "subtitle": "Tune trumpets & violins for evening show",
+    "category": "Stories",
+    "themeColor": "yellow",
+    "coverIllustration": "trumpet",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_story_hedgehog_band.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 38
+  },
+  {
+    "id": "story-difficult-15",
+    "packIndex": 15,
+    "level": "difficult",
+    "title": "Pine Trail Campfire",
+    "subtitle": "Pitch striped tents by starry pine clearings",
+    "category": "Stories",
+    "themeColor": "green",
+    "coverIllustration": "tent",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_story_campfire_trail.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 39
+  },
+  {
+    "id": "story-difficult-16",
+    "packIndex": 16,
+    "level": "difficult",
+    "title": "Flamingo Sunset Lagoon",
+    "subtitle": "Balance gracefully across pink dusk waves",
+    "category": "Stories",
+    "themeColor": "coral",
+    "coverIllustration": "flamingo",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_story_flamingo_lagoon.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 40
+  },
+  {
+    "id": "story-difficult-17",
+    "packIndex": 17,
+    "level": "difficult",
+    "title": "Squirrel Acorn Hollow",
+    "subtitle": "Count oak acorns inside warm tree nooks",
+    "category": "Stories",
+    "themeColor": "yellow",
+    "coverIllustration": "squirrel",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_story_squirrel_acorn.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 41
+  },
+  {
+    "id": "story-difficult-18",
+    "packIndex": 18,
+    "level": "difficult",
+    "title": "Sunny Park Scooter Race",
+    "subtitle": "Zoom scooters past cones for gold cups",
+    "category": "Stories",
+    "themeColor": "sky",
+    "coverIllustration": "scooter",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_story_scooter_race.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 42
+  },
+  {
+    "id": "story-difficult-19",
+    "packIndex": 19,
+    "level": "difficult",
+    "title": "Secret Garden Key",
+    "subtitle": "Unlock ivy arches into hidden gardens",
+    "category": "Stories",
+    "themeColor": "green",
+    "coverIllustration": "key",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_story_magic_key.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 43
+  },
+  {
+    "id": "story-difficult-20",
+    "packIndex": 20,
+    "level": "difficult",
+    "title": "Backyard Science Bench",
+    "subtitle": "Test magnets, clocks & sky lenses together",
+    "category": "Stories",
+    "themeColor": "yellow",
+    "coverIllustration": "magnet",
+    "coverImage": "/src/assets/images/3d_scenes/scene3_story_science_bench.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 44
   },
   {
     "id": "recognize-difficult-1",
@@ -1551,7 +3091,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_21.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 20
+    "variantSeed": 25
   },
   {
     "id": "recognize-difficult-2",
@@ -1565,7 +3105,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_22.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 21
+    "variantSeed": 26
   },
   {
     "id": "recognize-difficult-3",
@@ -1579,7 +3119,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_23.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 22
+    "variantSeed": 27
   },
   {
     "id": "recognize-difficult-4",
@@ -1593,7 +3133,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_24.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 23
+    "variantSeed": 28
   },
   {
     "id": "recognize-difficult-5",
@@ -1607,7 +3147,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_25.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 24
+    "variantSeed": 29
   },
   {
     "id": "recognize-difficult-6",
@@ -1621,7 +3161,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_26.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 25
+    "variantSeed": 30
   },
   {
     "id": "recognize-difficult-7",
@@ -1635,7 +3175,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_27.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 26
+    "variantSeed": 31
   },
   {
     "id": "recognize-difficult-8",
@@ -1649,7 +3189,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_28.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 27
+    "variantSeed": 32
   },
   {
     "id": "recognize-difficult-9",
@@ -1663,7 +3203,7 @@
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_29.jpg",
     "offlineAlways": true,
     "ageHint": "",
-    "variantSeed": 28
+    "variantSeed": 33
   },
   {
     "id": "recognize-difficult-10",
@@ -1677,6 +3217,426 @@
     "coverImage": "/src/assets/images/3d_covers/cover_recognize_30.jpg",
     "offlineAlways": true,
     "ageHint": "",
+    "variantSeed": 34
+  },
+  {
+    "id": "recognize-difficult-11",
+    "packIndex": 11,
+    "level": "difficult",
+    "title": "Camping & Night Trails",
+    "subtitle": "Tent, backpack, glowing lantern & compass",
+    "category": "Recognize",
+    "themeColor": "green",
+    "coverIllustration": "tent",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_36.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 35
+  },
+  {
+    "id": "recognize-difficult-12",
+    "packIndex": 12,
+    "level": "difficult",
+    "title": "Science, Art & Time",
+    "subtitle": "Telescope, magnet, clock & paintbrush",
+    "category": "Recognize",
+    "themeColor": "sky",
+    "coverIllustration": "telescope",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_37.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 36
+  },
+  {
+    "id": "recognize-difficult-13",
+    "packIndex": 13,
+    "level": "difficult",
+    "title": "Tropical Lagoon & Woods",
+    "subtitle": "Flamingo, forest deer, key & trophy",
+    "category": "Recognize",
+    "themeColor": "coral",
+    "coverIllustration": "flamingo",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_38.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 37
+  },
+  {
+    "id": "recognize-difficult-14",
+    "packIndex": 14,
+    "level": "difficult",
+    "title": "Marine Engineers & Whales",
+    "subtitle": "Submarine hull, whale, compass & reef",
+    "category": "Recognize",
+    "themeColor": "sky",
+    "coverIllustration": "submarine",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_39.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 38
+  },
+  {
+    "id": "recognize-difficult-15",
+    "packIndex": 15,
+    "level": "difficult",
+    "title": "Autumn Forest Harvest",
+    "subtitle": "Acorn seed, squirrel, hedgehog & squash",
+    "category": "Recognize",
+    "themeColor": "yellow",
+    "coverIllustration": "acorn",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_40.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 39
+  },
+  {
+    "id": "recognize-difficult-16",
+    "packIndex": 16,
+    "level": "difficult",
+    "title": "Bakery Morning Delights",
+    "subtitle": "Croissant bake, cold milk, avocado & fruit",
+    "category": "Recognize",
+    "themeColor": "coral",
+    "coverIllustration": "croissant",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_41.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 40
+  },
+  {
+    "id": "recognize-difficult-17",
+    "packIndex": 17,
+    "level": "difficult",
+    "title": "Clean Energy & Farming",
+    "subtitle": "Windmill sails, farm tractor, plum & koala",
+    "category": "Recognize",
+    "themeColor": "green",
+    "coverIllustration": "windmill",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_42.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 41
+  },
+  {
+    "id": "recognize-difficult-18",
+    "packIndex": 18,
+    "level": "difficult",
+    "title": "Brass & String Stage",
+    "subtitle": "Trumpet valves, violin bow, trophy & brush",
+    "category": "Recognize",
+    "themeColor": "yellow",
+    "coverIllustration": "trumpet",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_43.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 42
+  },
+  {
+    "id": "recognize-difficult-19",
+    "packIndex": 19,
+    "level": "difficult",
+    "title": "Trail & Astronomy Gear",
+    "subtitle": "Star lens, lantern, tent & padded pack",
+    "category": "Recognize",
+    "themeColor": "sky",
+    "coverIllustration": "backpack",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_44.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 43
+  },
+  {
+    "id": "recognize-difficult-20",
+    "packIndex": 20,
+    "level": "difficult",
+    "title": "Motion, Clocks & Curiosity",
+    "subtitle": "Scooter, skateboard, magnet & clock hands",
+    "category": "Recognize",
+    "themeColor": "coral",
+    "coverIllustration": "clock",
+    "coverImage": "/src/assets/images/3d_covers/cover_recognize_45.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 44
+  },
+  {
+    "id": "crossword-difficult-1",
+    "packIndex": 1,
+    "level": "difficult",
+    "title": "Jungle & Zoo",
+    "subtitle": "Five wild animals around the world",
+    "category": "Crossword Fun",
+    "themeColor": "green",
+    "coverIllustration": "giraffe",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_26.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 25
+  },
+  {
+    "id": "crossword-difficult-2",
+    "packIndex": 2,
+    "level": "difficult",
+    "title": "Sea Creatures",
+    "subtitle": "Five amazing ocean swimmers",
+    "category": "Crossword Fun",
+    "themeColor": "sky",
+    "coverIllustration": "dolphin",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_27.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 26
+  },
+  {
+    "id": "crossword-difficult-3",
+    "packIndex": 3,
+    "level": "difficult",
+    "title": "Fruit Basket",
+    "subtitle": "Five colourful juicy fruits",
+    "category": "Crossword Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "banana",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_28.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 27
+  },
+  {
+    "id": "crossword-difficult-4",
+    "packIndex": 4,
+    "level": "difficult",
+    "title": "Garden Blooms",
+    "subtitle": "Flowers and growing plants",
+    "category": "Crossword Fun",
+    "themeColor": "green",
+    "coverIllustration": "flower",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_29.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 28
+  },
+  {
+    "id": "crossword-difficult-5",
+    "packIndex": 5,
+    "level": "difficult",
+    "title": "Sweet Bakery",
+    "subtitle": "Freshly baked sweet treats",
+    "category": "Crossword Fun",
+    "themeColor": "coral",
+    "coverIllustration": "cupcake",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_30.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
     "variantSeed": 29
+  },
+  {
+    "id": "crossword-difficult-6",
+    "packIndex": 6,
+    "level": "difficult",
+    "title": "Big Vehicles",
+    "subtitle": "Wheels, tracks, and space rides",
+    "category": "Crossword Fun",
+    "themeColor": "sky",
+    "coverIllustration": "rocket",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_31.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 30
+  },
+  {
+    "id": "crossword-difficult-7",
+    "packIndex": 7,
+    "level": "difficult",
+    "title": "Storybook World",
+    "subtitle": "Knights, dragons, and castles",
+    "category": "Crossword Fun",
+    "themeColor": "coral",
+    "coverIllustration": "castle",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_32.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 31
+  },
+  {
+    "id": "crossword-difficult-8",
+    "packIndex": 8,
+    "level": "difficult",
+    "title": "Camping Fun",
+    "subtitle": "Outdoor adventures in nature",
+    "category": "Crossword Fun",
+    "themeColor": "green",
+    "coverIllustration": "tree",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_33.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 32
+  },
+  {
+    "id": "crossword-difficult-9",
+    "packIndex": 9,
+    "level": "difficult",
+    "title": "Sky & Weather",
+    "subtitle": "Rainbows, snowmen, and breezes",
+    "category": "Crossword Fun",
+    "themeColor": "sky",
+    "coverIllustration": "rainbow",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_34.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 33
+  },
+  {
+    "id": "crossword-difficult-10",
+    "packIndex": 10,
+    "level": "difficult",
+    "title": "Classroom & Art",
+    "subtitle": "Tools for drawing, writing & measuring",
+    "category": "Crossword Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "book",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_35.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 34
+  },
+  {
+    "id": "crossword-difficult-11",
+    "packIndex": 11,
+    "level": "difficult",
+    "title": "Mountain Hike",
+    "subtitle": "Climb high peaks and follow the trail",
+    "category": "Crossword Fun",
+    "themeColor": "green",
+    "coverIllustration": "compass",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_36.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 35
+  },
+  {
+    "id": "crossword-difficult-12",
+    "packIndex": 12,
+    "level": "difficult",
+    "title": "Music Concert",
+    "subtitle": "Instruments & sounds on the big stage",
+    "category": "Crossword Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "trumpet",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_37.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 36
+  },
+  {
+    "id": "crossword-difficult-13",
+    "packIndex": 13,
+    "level": "difficult",
+    "title": "Kitchen Bakery",
+    "subtitle": "Warm bread, butter & fresh ingredients",
+    "category": "Crossword Fun",
+    "themeColor": "coral",
+    "coverIllustration": "croissant",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_38.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 37
+  },
+  {
+    "id": "crossword-difficult-14",
+    "packIndex": 14,
+    "level": "difficult",
+    "title": "Ocean Harbour",
+    "subtitle": "Sailing ships, coral reefs & deep seas",
+    "category": "Crossword Fun",
+    "themeColor": "sky",
+    "coverIllustration": "sailboat",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_39.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 38
+  },
+  {
+    "id": "crossword-difficult-15",
+    "packIndex": 15,
+    "level": "difficult",
+    "title": "Space Rockets",
+    "subtitle": "Blast off past planets, rings & craters",
+    "category": "Crossword Fun",
+    "themeColor": "sky",
+    "coverIllustration": "telescope",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_40.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 39
+  },
+  {
+    "id": "crossword-difficult-16",
+    "packIndex": 16,
+    "level": "difficult",
+    "title": "Animal Heroes",
+    "subtitle": "Furry friends from forests & burrows",
+    "category": "Crossword Fun",
+    "themeColor": "green",
+    "coverIllustration": "koala",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_41.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 40
+  },
+  {
+    "id": "crossword-difficult-17",
+    "packIndex": 17,
+    "level": "difficult",
+    "title": "Fun Science",
+    "subtitle": "Explore magnets, atoms, light & balance",
+    "category": "Crossword Fun",
+    "themeColor": "sky",
+    "coverIllustration": "magnet",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_42.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 41
+  },
+  {
+    "id": "crossword-difficult-18",
+    "packIndex": 18,
+    "level": "difficult",
+    "title": "Farm Harvest",
+    "subtitle": "Autumn picking, sheep & farm wheels",
+    "category": "Crossword Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "pumpkin",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_43.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 42
+  },
+  {
+    "id": "crossword-difficult-19",
+    "packIndex": 19,
+    "level": "difficult",
+    "title": "Playground Fun",
+    "subtitle": "Active outdoor play with friends",
+    "category": "Crossword Fun",
+    "themeColor": "coral",
+    "coverIllustration": "scooter",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_44.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 43
+  },
+  {
+    "id": "crossword-difficult-20",
+    "packIndex": 20,
+    "level": "difficult",
+    "title": "World Treasures",
+    "subtitle": "Trophies, crowns, pearls & golden awards",
+    "category": "Crossword Fun",
+    "themeColor": "yellow",
+    "coverIllustration": "trophy",
+    "coverImage": "/src/assets/images/3d_covers/cover_crossword_45.jpg",
+    "offlineAlways": true,
+    "ageHint": "",
+    "variantSeed": 44
   }
 ]

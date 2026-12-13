@@ -59,7 +59,7 @@ export const HomeHero: React.FC<HomeHeroProps> = ({
 }) => (
   <section
     aria-label="Welcome to Brain Puzzle"
-    className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#38BDF8] via-[#0EA5E9] to-[#0284C7] p-5 sm:p-8 lg:p-10 text-white shadow-[0_18px_40px_-10px_rgba(14,165,233,0.4)] border border-sky-300/60"
+    className="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-[#7DD3FC] via-[#38BDF8] to-[#2EC4B6] p-5 sm:p-8 lg:p-10 text-white shadow-[0_18px_40px_-10px_rgba(14,165,233,0.4)] border border-sky-300/60"
   >
     {/* Soft decorative sky clouds */}
     <svg
@@ -140,11 +140,11 @@ export const HomeHero: React.FC<HomeHeroProps> = ({
           </p>
         )}
 
-        <h1 className="font-display font-bold text-3xl sm:text-5xl lg:text-[52px] text-white leading-[1.08] tracking-tight text-balance drop-shadow-xs">
+        <h1 className="font-display font-semibold text-[34px] sm:text-5xl lg:text-[52px] text-white leading-[1.12] tracking-wide text-balance drop-shadow-xs">
           Play. Think. Grow.
         </h1>
 
-        <p className="text-sky-50 text-base sm:text-lg font-medium max-w-xl mx-auto md:mx-0 leading-relaxed">
+        <p className="text-white/95 text-base sm:text-lg font-semibold max-w-xl mx-auto md:mx-0 leading-relaxed">
           Fun puzzles that build bright minds — Maths, English, Colouring, Jigsaw, Memory, Mazes and more, all in one happy app.
         </p>
 
@@ -292,7 +292,7 @@ export const HomeHowItWorks: React.FC = () => {
   return (
     <section aria-label="How It Works" className="space-y-3">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <h2 className="font-display font-bold text-2xl text-slate-900">How It Works</h2>
+        <h2 className="font-display font-semibold text-[28px] text-[#17365D]">How It Works</h2>
         <p className="text-sm text-slate-600">Three simple steps to learn and play.</p>
       </div>
 
@@ -354,7 +354,7 @@ export const HomeWhyParentsLoveIt: React.FC = () => {
   return (
     <section aria-label="Why Parents Love It" className="space-y-4">
       <div>
-        <h2 className="font-display font-bold text-2xl text-slate-900">Why Parents Love It</h2>
+        <h2 className="font-display font-semibold text-[28px] text-[#17365D]">Why Parents Love It</h2>
         <p className="text-sm text-slate-600">Thoughtfully built for calm, independent play at home or in class.</p>
       </div>
 
