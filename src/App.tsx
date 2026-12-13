@@ -1,8 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import {
   ArrowLeft,
-  Award,
-  Calendar,
   Check,
   CheckCircle2,
   ChevronRight,
@@ -12,11 +10,8 @@ import {
   Lock,
   Play,
   Puzzle,
-  Search,
   Settings,
-  Star,
   WifiOff,
-  X,
 } from 'lucide-react';
 import {
   AppProgressState,
@@ -35,7 +30,6 @@ import {
   CATEGORY_CARDS,
   DIFFICULT_CATALOG_FALLBACK,
   INTERMEDIATE_CATALOG_FALLBACK,
-  MASCOT_IMAGE,
   RANK_BADGES,
   STICKER_REWARDS,
 } from './data/puzzlesCatalog';
@@ -44,7 +38,6 @@ import {
   getCategoryLevelCompletedCount,
   getCategoryUnlockHint,
   getCompletedCountForLevel,
-  getLevelAgeLabel,
   getPuzzleStars,
   getSuggestedLevelForAge,
   getTodayKey,
@@ -65,8 +58,14 @@ import { ParentsArea } from './components/ParentsArea';
 import { AboutPage, PrivacyPolicyPage } from './components/AboutPrivacyPages';
 import { FamilyBannerAd, AppOpenAd } from './components/FamilyBannerAd';
 import { OfflineNoticeCard } from './components/OfflineNoticeCard';
-import { PWAInstallButton } from './components/PWAInstallButton';
 import { ProfileSetupModal } from './components/ProfileSetupModal';
+import {
+  HomeFooter,
+  HomeHero,
+  HomeHowItWorks,
+  HomeWhyParentsLoveIt,
+  PuzzlesDailyCard,
+} from './components/HomeSections';
 
 const CATEGORY_THEME_STYLES: Record<
   CategoryMeta['themeColor'],
@@ -112,8 +111,6 @@ export default function App() {
   const [intermediateOnline, setIntermediateOnline] = useState<PuzzleItem[] | null>(null);
   const [difficultOnline, setDifficultOnline] = useState<PuzzleItem[] | null>(null);
   const [loadingOnlinePacks, setLoadingOnlinePacks] = useState(false);
-
-  const [searchQuery, setSearchQuery] = useState('');
 
   useEffect(() => {
     saveProgress(progress);
@@ -168,13 +165,6 @@ export default function App() {
   const voiceEnabled = progress.settings.voiceEnabled;
   const childAvatar = getAvatarById(progress.profile?.avatarId);
   const suggestedLevel = getSuggestedLevelForAge(progress.profile?.age ?? 6);
-
-  const highestRank = useMemo(() => {
-    if (progress.earnedRanks.includes('difficult')) return RANK_BADGES[2];
-    if (progress.earnedRanks.includes('intermediate')) return RANK_BADGES[1];
-    if (progress.earnedRanks.includes('basic')) return RANK_BADGES[0];
-    return null;
-  }, [progress.earnedRanks]);
 
   const todayKey = getTodayKey();
   const dailyPuzzle = useMemo(() => {
@@ -293,22 +283,6 @@ export default function App() {
 
     return { sticker: newlyUnlockedSticker, rank: newlyEarnedRank };
   };
-
-  // Search puzzles by name across all 270 puzzles (respecting level locks)
-  const searchResults = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase();
-    if (!q) return [];
-    const categoryTitleByKey = Object.fromEntries(
-      CATEGORY_CARDS.map((c) => [c.category, c.title.toLowerCase()])
-    );
-    return allPuzzles.filter(
-      (p) =>
-        p.title.toLowerCase().includes(q) ||
-        p.subtitle.toLowerCase().includes(q) ||
-        p.category.toLowerCase().includes(q) ||
-        (categoryTitleByKey[p.category] ?? '').includes(q)
-    );
-  }, [allPuzzles, searchQuery]);
 
   const favouritePuzzles = useMemo(
     () => allPuzzles.filter((p) => progress.favourites.includes(p.id)),
@@ -684,8 +658,6 @@ export default function App() {
     );
   }
 
-  const isSearchingHome = activeTab === 'home' && searchQuery.trim().length > 0;
-
   return (
     <div className="min-h-screen app-bg-sky text-slate-900 pb-28 selection:bg-sky-200">
       <main className="max-w-6xl mx-auto px-4 pt-4">
@@ -701,255 +673,71 @@ export default function App() {
 
         {/* HOME TAB */}
         {activeTab === 'home' && (
-          <div className="space-y-6">
-            {/* Playful Header + Child Greeting */}
-            <header className="card-depth bg-white/90 backdrop-blur-md rounded-3xl border border-sky-100 p-3.5 sm:p-4 flex flex-wrap items-center justify-between gap-3 shadow-sm">
-              <div className="flex items-center gap-3.5 min-w-0">
-                <img
-                  src={MASCOT_IMAGE}
-                  alt="Brain Puzzle mascot"
-                  referrerPolicy="no-referrer"
-                  className="w-14 h-14 rounded-2xl object-cover ring-2 ring-sky-200/80 shadow-xs shrink-0 bg-white"
-                />
-                <div className="min-w-0">
-                  <h1 className="font-display font-bold text-2xl sm:text-3xl text-slate-900 leading-tight truncate">
-                    Brain Puzzle
-                  </h1>
-                  <p className="text-xs sm:text-sm font-bold text-sky-600">Play. Think. Grow.</p>
-                </div>
-              </div>
-
-              <div className="flex items-center gap-2 shrink-0">
-                {progress.profile && (
-                  <button
-                    type="button"
-                    onClick={() => {
-                      soundFX.tap(soundEnabled);
-                      setShowProfileModal(true);
-                    }}
-                    className="btn-tactile min-h-[44px] pl-2 pr-3.5 rounded-2xl bg-white border border-slate-200/90 shadow-xs flex items-center gap-2 hover:bg-sky-50"
-                  >
-                    <img
-                      src={childAvatar.image}
-                      alt={childAvatar.label}
-                      className="w-8 h-8 rounded-xl object-cover ring-1 ring-sky-200 shadow-xs"
-                    />
-                    <span className="font-display font-bold text-sm text-slate-900 max-w-[120px] truncate">
-                      Hi, {progress.profile.name}!
-                    </span>
-                  </button>
-                )}
-
-                <PWAInstallButton compact />
-
-                <button
-                  type="button"
-                  onClick={() => {
-                    soundFX.tap(soundEnabled);
-                    setActiveTab('settings');
-                  }}
-                  aria-label="Stars, badges, and stickers"
-                  className="btn-tactile min-h-[44px] px-3.5 rounded-2xl bg-gradient-to-r from-amber-50 to-yellow-100 border border-amber-300/80 text-amber-950 font-display font-bold text-sm flex items-center gap-1.5 shadow-[0_2px_8px_rgba(245,158,11,0.15)] tabular-nums"
-                >
-                  <Star className="w-4 h-4 fill-yellow-400 text-yellow-500" />
-                  <span>{totalStars}</span>
-                </button>
-              </div>
-            </header>
-
-            {/* Category Detail View OR Main Categories Home */}
+          <div className="space-y-8">
+            {/* Category Detail View OR Rich Home Page */}
             {selectedCategory ? (
               renderCategoryDetail(selectedCategory)
             ) : (
               <>
-                {/* Welcome Greeting & Current Rank Strip */}
-                {progress.profile && (
-                  <div className="card-depth bg-gradient-to-r from-white via-sky-50/50 to-white border border-sky-100 px-4 py-3.5 rounded-3xl flex flex-wrap items-center justify-between gap-3 shadow-xs">
-                    <div className="flex items-center gap-3">
-                      <img
-                        src={childAvatar.image}
-                        alt={childAvatar.label}
-                        className="w-12 h-12 rounded-2xl object-cover ring-2 ring-white shadow-sm shrink-0"
-                      />
-                      <div>
-                        <p className="font-display font-bold text-base sm:text-lg text-slate-900 leading-snug">
-                          Hi, {progress.profile.name}! Pick a puzzle game to play!
-                        </p>
-                        <p className="text-xs sm:text-sm font-semibold text-slate-600 mt-0.5">
-                          Age {progress.profile.age} · Suggested:{' '}
-                          <span className="font-bold text-sky-700">
-                            {suggestedLevel === 'basic'
-                              ? 'Basic'
-                              : suggestedLevel === 'intermediate'
-                              ? 'Intermediate'
-                              : 'Difficult'}{' '}
-                            ({getLevelAgeLabel(suggestedLevel)})
-                          </span>
-                        </p>
-                      </div>
+                {/* 1. HERO (replaces top header card with rich sky-blue hero, single greeting, logo, stars & CTA) */}
+                <HomeHero
+                  profile={progress.profile}
+                  childAvatar={childAvatar}
+                  totalStars={totalStars}
+                  onStartPlaying={() => {
+                    soundFX.tap(soundEnabled);
+                    document.getElementById('puzzle-categories')?.scrollIntoView({
+                      behavior: 'smooth',
+                      block: 'start',
+                    });
+                  }}
+                  onOpenProfile={() => {
+                    soundFX.tap(soundEnabled);
+                    setShowProfileModal(true);
+                  }}
+                  onOpenRewards={() => {
+                    soundFX.tap(soundEnabled);
+                    setActiveTab('settings');
+                  }}
+                />
+
+                {/* 2. PUZZLE CATEGORIES */}
+                <section id="puzzle-categories" aria-label="Puzzle Categories" className="space-y-4 scroll-mt-4">
+                  <div className="flex flex-wrap items-center justify-between gap-3">
+                    <div>
+                      <h2 className="font-display font-bold text-2xl sm:text-3xl text-slate-900">
+                        Puzzle Categories
+                      </h2>
+                      <p className="text-sm text-slate-600">
+                        Choose any category to start Basic and unlock Intermediate &amp; Difficult.
+                      </p>
                     </div>
-
-                    <button
-                      type="button"
-                      onClick={() => {
-                        soundFX.tap(soundEnabled);
-                        setActiveTab('settings');
-                      }}
-                      className="btn-tactile min-h-[40px] px-3.5 rounded-2xl bg-white border border-amber-200/80 text-xs font-bold text-slate-800 inline-flex items-center gap-1.5 shadow-xs hover:bg-amber-50"
-                    >
-                      <Award className="w-4 h-4 text-amber-500" />
-                      <span>
-                        {highestRank ? `Rank: ${highestRank.title}` : 'Next: Bronze Explorer'}
-                      </span>
-                    </button>
+                    <span className="inline-flex items-center gap-1.5 text-xs font-bold text-sky-800 bg-white border border-sky-200/80 rounded-xl px-3 py-1.5 shadow-xs">
+                      <Globe className="w-3.5 h-3.5 text-sky-500" />
+                      <span>12 Categories · 30 Activities Each</span>
+                    </span>
                   </div>
-                )}
 
-                {/* Search Bar for finding a puzzle by name */}
-                <div className="relative group">
-                  <Search className="w-5 h-5 text-sky-500 absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none transition-colors group-focus-within:text-sky-600" />
-                  <input
-                    type="search"
-                    value={searchQuery}
-                    onChange={(e) => setSearchQuery(e.target.value)}
-                    placeholder="Find a puzzle by name..."
-                    aria-label="Search puzzles by name"
-                    className="w-full min-h-[52px] rounded-2xl bg-white border border-slate-200/90 pl-11 pr-11 text-base font-semibold text-slate-900 placeholder:text-slate-400 shadow-[0_4px_16px_-2px_rgba(15,23,42,0.04)] focus:outline-none focus:border-sky-400 focus:ring-4 focus:ring-sky-100 transition-all"
-                  />
-                  {searchQuery && (
-                    <button
-                      type="button"
-                      onClick={() => setSearchQuery('')}
-                      aria-label="Clear search"
-                      className="absolute right-2.5 top-1/2 -translate-y-1/2 min-h-[38px] min-w-[38px] flex items-center justify-center rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors"
-                    >
-                      <X className="w-5 h-5" />
-                    </button>
-                  )}
-                </div>
+                  {renderCategoryCardsGrid()}
+                </section>
 
-                {isSearchingHome ? (
-                  <section className="space-y-4">
-                    <div className="flex items-center justify-between">
-                      <h2 className="font-display font-bold text-xl sm:text-2xl text-slate-900">Search Results</h2>
-                      <span className="text-xs font-bold text-slate-600 bg-white border border-slate-200 px-3 py-1 rounded-xl shadow-xs tabular-nums">
-                        {searchResults.length} {searchResults.length === 1 ? 'puzzle' : 'puzzles'}
-                      </span>
-                    </div>
-                    {searchResults.length > 0 ? (
-                      renderPuzzleGrid(searchResults)
-                    ) : (
-                      <div className="card-depth rounded-3xl bg-white border border-slate-200/80 p-8 text-center space-y-3">
-                        <p className="font-display font-bold text-lg text-slate-900">No puzzles matched that name.</p>
-                        <p className="text-sm text-slate-600">Try searching for animals, maze, fruits, or rhymes.</p>
-                        <button
-                          type="button"
-                          onClick={() => setSearchQuery('')}
-                          className="btn-tactile min-h-[44px] px-5 rounded-2xl bg-sky-400 text-slate-950 font-bold text-sm shadow-xs"
-                        >
-                          Back to Categories
-                        </button>
-                      </div>
-                    )}
-                  </section>
-                ) : (
-                  <div className="space-y-6">
-                    {/* Daily Puzzle Spotlight — Always Playable, Never Locked */}
-                    <section
-                      aria-label="Daily Puzzle"
-                      className="card-depth rounded-3xl bg-gradient-to-br from-amber-50/90 via-white to-sky-50/90 border border-amber-200/90 p-5 sm:p-6 shadow-[0_12px_32px_-6px_rgba(245,158,11,0.15)] relative overflow-hidden"
-                    >
-                      <div className="flex flex-col sm:flex-row items-center gap-5">
-                        <div
-                          className={`relative w-full sm:w-48 aspect-[4/3] rounded-2xl overflow-hidden ring-4 ring-white shadow-md shrink-0 ${
-                            dailyPuzzle.category === 'Colouring Fun' ? 'bg-white p-2' : 'bg-slate-100'
-                          }`}
-                        >
-                          <img
-                            src={dailyPuzzle.coverImage}
-                            alt={dailyPuzzle.title}
-                            referrerPolicy="no-referrer"
-                            className={`w-full h-full ${
-                              dailyPuzzle.category === 'Colouring Fun' ? 'object-contain' : 'object-cover'
-                            }`}
-                          />
-                        </div>
+                {/* 3. HOW IT WORKS */}
+                <HomeHowItWorks />
 
-                        <div className="flex-1 text-center sm:text-left min-w-0">
-                          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2">
-                            <span className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-amber-400 to-yellow-400 text-amber-950 px-3 py-1 text-xs font-bold shadow-xs">
-                              <Calendar className="w-3.5 h-3.5" />
-                              <span>Daily Puzzle</span>
-                            </span>
-                            <span
-                              className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1 text-xs font-bold shadow-xs ${
-                                isDailySolvedToday
-                                  ? 'bg-emerald-500 text-white'
-                                  : 'bg-white text-sky-900 border border-sky-200'
-                              }`}
-                            >
-                              {isDailySolvedToday && <CheckCircle2 className="w-3.5 h-3.5" />}
-                              <span>{isDailySolvedToday ? 'Completed Today' : 'Always Playable · Offline Ready'}</span>
-                            </span>
-                          </div>
+                {/* 4. WHY PARENTS LOVE IT */}
+                <HomeWhyParentsLoveIt />
 
-                          <h2 className="font-display font-bold mt-2.5 text-2xl sm:text-3xl text-slate-900">
-                            {dailyPuzzle.title}
-                          </h2>
-                          <p className="mt-1 text-sm text-slate-700">
-                            {dailyPuzzle.subtitle} ·{' '}
-                            <span className="font-semibold text-sky-700">
-                              {CATEGORY_CARDS.find((c) => c.category === dailyPuzzle.category)?.title ??
-                                dailyPuzzle.category}
-                            </span>
-                          </p>
-                        </div>
-
-                        <button
-                          type="button"
-                          onClick={() => handleOpenPuzzle(dailyPuzzle)}
-                          className="btn-tactile min-h-[48px] px-6 rounded-2xl bg-gradient-to-r from-sky-400 to-sky-500 hover:from-sky-500 hover:to-sky-600 text-slate-950 font-bold text-base shadow-[0_4px_14px_rgba(56,189,248,0.35)] inline-flex items-center gap-2 shrink-0"
-                        >
-                          <Play className="w-4 h-4 fill-slate-950" />
-                          <span>{isDailySolvedToday ? 'Play Again' : 'Play Daily Puzzle'}</span>
-                        </button>
-                      </div>
-                    </section>
-
-                    <section aria-label="Puzzle Categories" className="space-y-4">
-                      <div className="flex flex-wrap items-center justify-between gap-2">
-                        <div>
-                          <h2 className="font-display font-bold text-2xl text-slate-900">
-                            Puzzle Categories
-                          </h2>
-                          <p className="text-sm text-slate-600">
-                            Choose any category to start Basic and unlock Intermediate &amp; Difficult.
-                          </p>
-                        </div>
-                        <span className="inline-flex items-center gap-1.5 text-xs font-bold text-sky-800 bg-white border border-sky-200/80 rounded-xl px-3 py-1.5 shadow-xs">
-                          <Globe className="w-3.5 h-3.5 text-sky-500" />
-                          <span>12 Categories · 30 Activities Each</span>
-                        </span>
-                      </div>
-
-                      {renderCategoryCardsGrid()}
-
-                      <div className="pt-6 pb-2 text-center space-y-0.5">
-                        <img
-                          src="/assets/aistudio/zeenix-logo-circular-profile_8105af0f.png"
-                          alt="Zeenix Technologies"
-                          className="w-11 h-11 rounded-full object-cover mx-auto mb-2 shadow-xs ring-1 ring-slate-200/70 select-none"
-                        />
-                        <p className="text-xs text-slate-400 font-medium">
-                          © 2026 Zeenix Technologies — Innovating Beyond Limits.
-                        </p>
-                        <p className="text-[11px] text-slate-400/90 font-normal">
-                          Worldwide: United States of America, United Kingdom, Canada, Australia, Brazil, Turkey.
-                        </p>
-                      </div>
-                    </section>
-                  </div>
-                )}
+                {/* 5. BRAIN PUZZLE INTRO FOOTER & ZEENIX TECHNOLOGIES END BLOCK */}
+                <HomeFooter
+                  onNavigateTab={(tab) => {
+                    soundFX.tap(soundEnabled);
+                    if (tab === 'home' || tab === 'puzzles') {
+                      setSelectedCategory(null);
+                    }
+                    setActiveTab(tab);
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                  }}
+                />
               </>
             )}
 
@@ -971,6 +759,11 @@ export default function App() {
                     Finish Basic in a category to unlock Intermediate, then finish Intermediate to unlock Difficult.
                   </p>
                 </div>
+                <PuzzlesDailyCard
+                  dailyPuzzle={dailyPuzzle}
+                  isDailySolvedToday={isDailySolvedToday}
+                  onPlayDaily={() => handleOpenPuzzle(dailyPuzzle)}
+                />
                 {renderCategoryCardsGrid()}
               </>
             )}
@@ -1084,7 +877,6 @@ export default function App() {
                   soundFX.tap(soundEnabled);
                   if (id === 'home') {
                     setSelectedCategory(null);
-                    setSearchQuery('');
                   }
                   setActiveTab(id);
                 }}
