@@ -12,7 +12,7 @@ import {
   UserCheck,
   WifiOff,
 } from 'lucide-react';
-import { CATEGORY_CARDS, MASCOT_IMAGE } from '../data/puzzlesCatalog';
+import { CATEGORY_CARDS } from '../data/puzzlesCatalog';
 import {
   AvatarOption,
   ChildProfile,
@@ -59,7 +59,7 @@ export const HomeHero: React.FC<HomeHeroProps> = ({
 }) => (
   <section
     aria-label="Welcome to Brain Puzzle"
-    className="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-[#7DD3FC] via-[#38BDF8] to-[#2EC4B6] p-5 sm:p-8 lg:p-10 text-white shadow-[0_18px_40px_-10px_rgba(14,165,233,0.4)] border border-sky-300/60"
+    className="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-[#FFE873] via-[#FFD166] to-[#FFB25E] p-5 sm:p-8 lg:p-10 text-[#17365D] shadow-[0_18px_40px_-10px_rgba(245,158,11,0.45)] border border-amber-300/70"
   >
     {/* Soft decorative sky clouds */}
     <svg
@@ -89,14 +89,14 @@ export const HomeHero: React.FC<HomeHeroProps> = ({
     </svg>
 
     {/* Top Row Inside Hero: Brand Logo + Quick Stars & Avatar Controls */}
-    <div className="relative z-10 flex items-center justify-between gap-3 pb-5 mb-5 border-b border-white/20">
+    <div className="relative z-10 flex items-center justify-between gap-3 pb-5 mb-5 border-b border-[#17365D]/15">
       <div className="flex items-center gap-3 min-w-0">
         <img
           src="/icon.svg"
           alt="Brain Puzzle logo"
           className="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl shadow-md ring-2 ring-white/85 bg-[#38BDF8] shrink-0"
         />
-        <span className="font-display font-bold text-xl sm:text-2xl text-white tracking-tight whitespace-nowrap truncate">
+        <span className="font-display font-bold text-xl sm:text-2xl text-[#17365D] tracking-tight whitespace-nowrap truncate">
           Brain Puzzle
         </span>
       </div>
@@ -131,62 +131,41 @@ export const HomeHero: React.FC<HomeHeroProps> = ({
       </div>
     </div>
 
-    <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-7 lg:gap-10">
+    <div className="relative z-10 flex flex-col items-center gap-6">
       {/* Left Hero Copy + Single Friendly Greeting + CTA */}
-      <div className="flex-1 text-center md:text-left space-y-3.5">
+      <div className="text-center space-y-3.5 max-w-2xl">
         {profile && (
-          <p className="text-sm sm:text-base font-bold text-yellow-200 tracking-wide">
+          <p className="text-sm sm:text-base font-bold text-[#9A3412] tracking-wide">
             Hi, {profile.name}! Ready for a new puzzle?
           </p>
         )}
 
-        <h1 className="font-display font-semibold text-[34px] sm:text-5xl lg:text-[52px] text-white leading-[1.12] tracking-wide text-balance drop-shadow-xs">
+        <h1 className="font-display font-semibold text-[34px] sm:text-5xl lg:text-[52px] text-[#17365D] leading-[1.12] tracking-wide text-balance drop-shadow-xs">
           Play. Think. Grow.
         </h1>
 
-        <p className="text-white/95 text-base sm:text-lg font-semibold max-w-xl mx-auto md:mx-0 leading-relaxed">
+        <p className="text-[#243B53]/90 text-base sm:text-lg font-semibold max-w-xl mx-auto leading-relaxed">
           Fun puzzles that build bright minds — Maths, English, Colouring, Jigsaw, Memory, Mazes and more, all in one happy app.
         </p>
 
-        <div className="pt-1 flex flex-wrap items-center justify-center md:justify-start gap-3">
+        <div className="pt-1 flex flex-wrap items-center justify-center gap-3">
           <button
             type="button"
             onClick={onStartPlaying}
-            className="btn-tactile min-h-[54px] px-7 rounded-2xl bg-[#FACC15] hover:bg-yellow-300 text-slate-950 font-display font-bold text-base sm:text-lg inline-flex items-center gap-2.5 shadow-[0_10px_24px_-4px_rgba(250,204,21,0.55)]"
+            className="btn-tactile min-h-[54px] px-7 rounded-2xl bg-[#17365D] hover:bg-[#1E4A7A] text-white font-display font-bold text-base sm:text-lg inline-flex items-center gap-2.5 shadow-[0_10px_24px_-4px_rgba(23,54,93,0.5)]"
           >
-            <Play className="w-5 h-5 fill-slate-950 shrink-0" />
+            <Play className="w-5 h-5 fill-[#FFD166] text-[#FFD166] shrink-0" />
             <span>Start Playing</span>
           </button>
         </div>
       </div>
 
-      {/* Right Mascot Visual with Colourful Puzzle Pieces */}
-      <div className="relative shrink-0 py-2 px-3">
-        <PuzzlePieceSvg
-          color="#FACC15"
-          className="w-12 h-12 sm:w-14 sm:h-14 absolute -top-2 -left-2 -rotate-12 drop-shadow-md z-20"
+      <div className="w-full max-w-3xl overflow-hidden rounded-[28px] ring-4 ring-white/70 shadow-[0_18px_36px_-8px_rgba(154,52,18,0.35)]">
+        <img
+          src="/src/assets/images/hero-collage.jpg"
+          alt="Crossword, colouring, ABC blocks and numbers collage"
+          className="w-full aspect-[13/5] object-cover select-none"
         />
-        <PuzzlePieceSvg
-          color="#4ADE80"
-          className="w-11 h-11 sm:w-12 sm:h-12 absolute -top-1 -right-2 rotate-12 drop-shadow-md z-20"
-        />
-        <PuzzlePieceSvg
-          color="#FF6B6B"
-          className="w-11 h-11 sm:w-13 sm:h-13 absolute -bottom-2 -left-1 rotate-12 drop-shadow-md z-20"
-        />
-        <PuzzlePieceSvg
-          color="#FFFFFF"
-          className="w-10 h-10 sm:w-12 sm:h-12 absolute -bottom-1 -right-1 -rotate-12 drop-shadow-md z-20"
-        />
-
-        <div className="relative w-44 h-44 sm:w-52 sm:h-52 lg:w-56 lg:h-56 rounded-[28px] overflow-hidden ring-4 ring-white/95 shadow-[0_18px_36px_-8px_rgba(15,23,42,0.28)] bg-white">
-          <img
-            src={MASCOT_IMAGE}
-            alt="Brain Puzzle mascot with puzzle pieces"
-            referrerPolicy="no-referrer"
-            className="w-full h-full object-cover select-none"
-          />
-        </div>
       </div>
     </div>
   </section>
