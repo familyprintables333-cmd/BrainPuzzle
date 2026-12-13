@@ -240,20 +240,90 @@ export const PuzzlesDailyCard: React.FC<PuzzlesDailyCardProps> = ({
   );
 };
 
+
+export const HomeBenefits: React.FC = () => {
+  const benefits = [
+    {
+      title: 'Stronger Memory',
+      desc: 'Memory games help children remember pictures, words and patterns with ease.',
+      image: '/src/assets/images/cat_banner_memory_1797151418060.jpg',
+      alt: 'Bright 3D memory game artwork for children',
+    },
+    {
+      title: 'Better Focus',
+      desc: 'Spot-the-difference and matching activities train careful looking and attention.',
+      image: '/src/assets/images/cat_banner_spot_1797151417035.jpg',
+      alt: 'Bright 3D spot the difference artwork for children',
+    },
+    {
+      title: 'Maths & English Skills',
+      desc: 'Friendly numbers, letters and words build strong early school skills step by step.',
+      image: '/src/assets/images/cat_banner_maths.jpg',
+      alt: 'Bright 3D maths artwork for children',
+    },
+    {
+      title: 'Creativity & Colour',
+      desc: 'Colouring pictures let children choose colours, express ideas and enjoy calm play.',
+      image: '/src/assets/images/cat_banner_colouring_1797151415711.jpg',
+      alt: 'Bright 3D colouring artwork for children',
+    },
+    {
+      title: 'Problem Solving',
+      desc: 'Mazes, riddles and puzzles teach children to think, plan and find clever answers.',
+      image: '/src/assets/images/cat_banner_mazes_1797151418772.jpg',
+      alt: 'Bright 3D maze artwork for children',
+    },
+    {
+      title: 'Confidence to Learn',
+      desc: 'Stars, badges and gentle levels help every child feel proud of each small win.',
+      image: '/src/assets/images/cat_banner_stories.jpg',
+      alt: 'Bright 3D picture story artwork for children',
+    },
+  ];
+
+  return (
+    <section aria-label="Educational Benefits for Kids" className="space-y-4">
+      <div>
+        <h2 className="font-display font-semibold text-[28px] sm:text-3xl text-[#17365D]">
+          Educational Benefits for Kids
+        </h2>
+        <p className="mt-1 text-[15px] leading-relaxed text-slate-600">
+          Every activity is made to help young minds learn while they play — happily, safely and at their own pace.
+        </p>
+      </div>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        {benefits.map(({ title, desc, image, alt }) => (
+          <article
+            key={title}
+            className="card-depth overflow-hidden rounded-3xl bg-white border border-amber-100 shadow-xs"
+          >
+            <img src={image} alt={alt} loading="lazy" className="w-full aspect-[16/9] object-cover select-none" />
+            <div className="p-5">
+              <h3 className="font-display font-bold text-lg text-[#17365D] leading-snug">{title}</h3>
+              <p className="mt-1 text-sm text-slate-600 leading-relaxed">{desc}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+};
+
 export const HomeHowItWorks: React.FC = () => {
   const steps = [
     {
       step: '1',
-      title: 'Pick a category',
-      desc: 'Choose from 13 fun learning topics.',
+      title: 'Tap Start Playing',
+      desc: 'Open the Puzzles section with one tap.',
       Icon: LayoutGrid,
       iconBg: 'bg-sky-100 text-sky-600 border-sky-200',
       stepBg: 'bg-[#38BDF8] text-slate-950',
     },
     {
       step: '2',
-      title: 'Choose your level',
-      desc: 'Start Basic, unlock Intermediate & Difficult.',
+      title: 'Pick a category & level',
+      desc: 'Choose from 13 topics, then start with Basic.',
       Icon: Layers,
       iconBg: 'bg-yellow-100 text-amber-700 border-amber-200',
       stepBg: 'bg-[#FACC15] text-slate-950',
@@ -269,9 +339,9 @@ export const HomeHowItWorks: React.FC = () => {
   ];
 
   return (
-    <section aria-label="How It Works" className="space-y-3">
+    <section aria-label="How to Use Brain Puzzle" className="space-y-3">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <h2 className="font-display font-semibold text-[28px] text-[#17365D]">How It Works</h2>
+        <h2 className="font-display font-semibold text-[28px] text-[#17365D]">How to Use Brain Puzzle</h2>
         <p className="text-sm text-slate-600">Three simple steps to learn and play.</p>
       </div>
 

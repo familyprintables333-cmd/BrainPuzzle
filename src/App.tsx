@@ -4,7 +4,6 @@ import {
   Check,
   CheckCircle2,
   ChevronRight,
-  Globe,
   Home,
   Lock,
   Play,
@@ -60,6 +59,7 @@ import { FamilyBannerAd, AppOpenAd } from './components/FamilyBannerAd';
 import { OfflineNoticeCard } from './components/OfflineNoticeCard';
 import { ProfileSetupModal } from './components/ProfileSetupModal';
 import {
+  HomeBenefits,
   HomeFooter,
   HomeHero,
   HomeHowItWorks,
@@ -640,10 +640,9 @@ export default function App() {
                   totalStars={totalStars}
                   onStartPlaying={() => {
                     soundFX.tap(soundEnabled);
-                    document.getElementById('puzzle-categories')?.scrollIntoView({
-                      behavior: 'smooth',
-                      block: 'start',
-                    });
+                    setSelectedCategory(null);
+                    setActiveTab('puzzles');
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
                   }}
                   onOpenProfile={() => {
                     soundFX.tap(soundEnabled);
@@ -655,27 +654,10 @@ export default function App() {
                   }}
                 />
 
-                {/* 2. PUZZLE CATEGORIES */}
-                <section id="puzzle-categories" aria-label="Puzzle Categories" className="space-y-4 scroll-mt-4">
-                  <div className="flex flex-wrap items-center justify-between gap-3">
-                    <div>
-                      <h2 className="font-display font-semibold text-[28px] sm:text-3xl text-[#17365D]">
-                        Puzzle Categories
-                      </h2>
-                      <p className="mt-1 text-[15px] leading-relaxed text-slate-600">
-                        Choose any category to start Basic and unlock Intermediate &amp; Difficult.
-                      </p>
-                    </div>
-                    <span className="inline-flex items-center gap-1.5 text-xs font-bold text-sky-800 bg-white border border-sky-200/80 rounded-xl px-3 py-1.5 shadow-xs">
-                      <Globe className="w-3.5 h-3.5 text-sky-500" />
-                      <span>13 Categories · 45 Activities Each</span>
-                    </span>
-                  </div>
+                {/* 2. EDUCATIONAL BENEFITS (categories live in Puzzles tab) */}
+                <HomeBenefits />
 
-                  {renderCategoryCardsGrid()}
-                </section>
-
-                {/* 3. HOW IT WORKS */}
+                {/* 3. HOW TO USE */}
                 <HomeHowItWorks />
 
                 {/* 4. WHY PARENTS LOVE IT */}
