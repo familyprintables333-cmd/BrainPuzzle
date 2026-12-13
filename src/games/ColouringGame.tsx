@@ -14,21 +14,56 @@ interface ColouringGameProps {
 }
 
 const PALETTE = [
-  { name: 'Red', hex: '#ef4444' },
-  { name: 'Rose', hex: '#f43f5e' },
-  { name: 'Orange', hex: '#f97316' },
-  { name: 'Amber', hex: '#f59e0b' },
-  { name: 'Yellow', hex: '#eab308' },
-  { name: 'Lime', hex: '#84cc16' },
-  { name: 'Green', hex: '#22c55e' },
-  { name: 'Teal', hex: '#14b8a6' },
-  { name: 'Sky Blue', hex: '#0ea5e9' },
-  { name: 'Royal Blue', hex: '#3b82f6' },
-  { name: 'Indigo', hex: '#6366f1' },
-  { name: 'Purple', hex: '#a855f7' },
+  // Reds, Corals & Pinks (6)
+  { name: 'Bright Red', hex: '#ef4444' },
+  { name: 'Crimson Red', hex: '#b91c1c' },
+  { name: 'Coral', hex: '#fb7185' },
+  { name: 'Rose Pink', hex: '#f43f5e' },
   { name: 'Hot Pink', hex: '#ec4899' },
-  { name: 'Brown', hex: '#854d0e' },
-  { name: 'Grey', hex: '#64748b' },
+  { name: 'Pastel Pink', hex: '#fbcfe8', light: true },
+
+  // Oranges, Gold & Yellows (7)
+  { name: 'Bright Orange', hex: '#f97316' },
+  { name: 'Tangerine', hex: '#fb923c' },
+  { name: 'Peach', hex: '#fdba74' },
+  { name: 'Gold Yellow', hex: '#f59e0b' },
+  { name: 'Marigold', hex: '#fbbf24' },
+  { name: 'Sunny Yellow', hex: '#facc15' },
+  { name: 'Pastel Yellow', hex: '#fef08a', light: true },
+
+  // Greens & Turquoises (8)
+  { name: 'Lime Green', hex: '#84cc16' },
+  { name: 'Spring Green', hex: '#4ade80' },
+  { name: 'Leaf Green', hex: '#22c55e' },
+  { name: 'Forest Green', hex: '#15803d' },
+  { name: 'Pastel Mint', hex: '#bbf7d0', light: true },
+  { name: 'Turquoise', hex: '#2dd4bf' },
+  { name: 'Teal', hex: '#0d9488' },
+  { name: 'Aqua', hex: '#22d3ee' },
+
+  // Blues & Purples (8)
+  { name: 'Pastel Sky', hex: '#bae6fd', light: true },
+  { name: 'Sky Blue', hex: '#38bdf8' },
+  { name: 'Ocean Blue', hex: '#0284c7' },
+  { name: 'Royal Blue', hex: '#2563eb' },
+  { name: 'Navy Blue', hex: '#1e3a8a' },
+  { name: 'Lavender', hex: '#d8b4fe' },
+  { name: 'Purple', hex: '#9333ea' },
+  { name: 'Plum', hex: '#6b21a8' },
+
+  // Skin Tones & Earthy Browns (7)
+  { name: 'Fair Peach Skin', hex: '#fde2c8', light: true },
+  { name: 'Light Warm Skin', hex: '#f5cba7' },
+  { name: 'Golden Tan Skin', hex: '#e0ac69' },
+  { name: 'Caramel Brown', hex: '#c68642' },
+  { name: 'Rich Chestnut', hex: '#8d5524' },
+  { name: 'Deep Espresso', hex: '#4e2a14' },
+  { name: 'Earthy Clay', hex: '#a16207' },
+
+  // Neutrals: White, Greys & Black (4)
+  { name: 'White', hex: '#fefefe', light: true },
+  { name: 'Light Grey', hex: '#cbd5e1', light: true },
+  { name: 'Slate Grey', hex: '#64748b' },
   { name: 'Black', hex: '#0f172a' },
 ];
 
@@ -513,46 +548,68 @@ export const ColouringGame: React.FC<ColouringGameProps> = ({
         Pick a colour or the eraser below, then tap any white area in the picture to fill it!
       </p>
 
-      {/* 16-Colour Palette + Eraser above the picture */}
-      <div className="flex flex-wrap items-center justify-center gap-2 p-3 rounded-2xl bg-slate-50 border border-slate-200 shadow-inner">
-        {PALETTE.map((col) => {
-          const isSelected = selectedColor === col.hex;
-          return (
-            <button
-              key={col.name}
-              type="button"
-              onClick={() => {
-                soundFX.tap(soundEnabled);
-                setSelectedColor(col.hex);
-              }}
-              title={col.name}
-              aria-label={col.name}
-              className={`w-9 h-9 sm:w-10 sm:h-10 rounded-full transition-all border-2 shadow-xs ${
-                isSelected
-                  ? 'scale-125 border-slate-900 ring-4 ring-sky-200 z-10'
-                  : 'border-white hover:scale-110'
-              }`}
-              style={{ backgroundColor: col.hex }}
+      {/* 40-Colour Palette + Eraser above the picture (2-row swipeable strip on mobile, 10x4 grid on tablet/desktop) */}
+      <div className="p-3 rounded-2xl bg-slate-50 border border-slate-200 shadow-inner space-y-2.5">
+        <div className="flex items-center justify-between gap-2 px-1">
+          <div className="flex items-center gap-2 min-w-0">
+            <span
+              className="w-5 h-5 rounded-full border border-slate-300 shrink-0 shadow-xs"
+              style={{ backgroundColor: selectedColor }}
+              aria-hidden="true"
             />
-          );
-        })}
+            <span className="text-xs font-bold text-slate-700 truncate">
+              {selectedColor === WHITE_HEX
+                ? 'Eraser (Tap to clear area)'
+                : PALETTE.find((c) => c.hex === selectedColor)?.name ?? 'Selected Colour'}
+            </span>
+          </div>
 
-        {/* Eraser Tool */}
-        <button
-          type="button"
-          onClick={() => {
-            soundFX.tap(soundEnabled);
-            setSelectedColor(WHITE_HEX);
-          }}
-          className={`btn-tactile min-h-[38px] px-3 rounded-xl border flex items-center gap-1.5 font-bold text-xs transition-all shadow-xs ${
-            selectedColor === WHITE_HEX
-              ? 'bg-sky-100 border-sky-400 text-sky-950 ring-2 ring-sky-300'
-              : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-50'
-          }`}
+          <button
+            type="button"
+            onClick={() => {
+              soundFX.tap(soundEnabled);
+              setSelectedColor(WHITE_HEX);
+            }}
+            className={`btn-tactile min-h-[34px] px-3 rounded-xl border flex items-center gap-1.5 font-bold text-xs transition-all shadow-xs shrink-0 ${
+              selectedColor === WHITE_HEX
+                ? 'bg-sky-100 border-sky-400 text-sky-950 ring-2 ring-sky-300'
+                : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-50'
+            }`}
+          >
+            <Eraser className="w-3.5 h-3.5 text-slate-600" />
+            <span>Eraser</span>
+          </button>
+        </div>
+
+        <div
+          aria-label="Colour palette with 40 colours"
+          className="grid grid-rows-2 grid-flow-col auto-cols-max sm:grid-flow-row sm:grid-rows-none sm:grid-cols-10 gap-2.5 overflow-x-auto sm:overflow-visible py-2 px-2 justify-items-center touch-pan-x"
         >
-          <Eraser className="w-4 h-4 text-slate-600" />
-          <span>Eraser</span>
-        </button>
+          {PALETTE.map((col) => {
+            const isSelected = selectedColor === col.hex;
+            return (
+              <button
+                key={col.name}
+                type="button"
+                onClick={() => {
+                  soundFX.tap(soundEnabled);
+                  setSelectedColor(col.hex);
+                }}
+                title={col.name}
+                aria-label={col.name}
+                aria-pressed={isSelected}
+                className={`w-9 h-9 sm:w-9 sm:h-9 rounded-full transition-all border-2 shadow-xs shrink-0 ${
+                  isSelected
+                    ? 'scale-115 border-slate-900 ring-3 ring-sky-300 z-10'
+                    : col.light
+                    ? 'border-slate-300 hover:scale-110'
+                    : 'border-white hover:scale-110'
+                }`}
+                style={{ backgroundColor: col.hex }}
+              />
+            );
+          })}
+        </div>
       </div>
 
       {/* Responsive HTML Canvas Area */}
