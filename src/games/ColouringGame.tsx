@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Check, Download, Eraser, ImageOff, Loader2, Palette, RotateCcw, Trash2 } from 'lucide-react';
 import { DifficultyLevel } from '../types/puzzle';
 import { soundFX } from '../utils/sound';
+import { getColouringArtwork, saveColouringArtwork } from '../utils/storage';
 
 interface ColouringGameProps {
   puzzleId: string;
@@ -143,6 +144,7 @@ function rgbIntToTuple(rgb: number): [number, number, number] {
 }
 
 export const ColouringGame: React.FC<ColouringGameProps> = ({
+  puzzleId,
   packIndex,
   variantSeed,
   level,
@@ -290,6 +292,19 @@ export const ColouringGame: React.FC<ColouringGameProps> = ({
       wallMaskRef.current = wallArr;
       fillGridRef.current = fillArr;
 
+      // Restore the child's saved coloured version, if any, so reopening a
+      // completed picture shows their colours instead of a blank outline.
+      const savedArt = getColouringArtwork(puzzleId);
+      if (savedArt) {
+        const savedImg = new Image();
+        savedImg.onload = () => {
+          if (cancelled) return;
+          ctx.drawImage(savedImg, 0, 0, w, h);
+          setHasAnyFill(true);
+        };
+        savedImg.src = savedArt;
+      }
+
       setLoading(false);
     };
 
@@ -304,7 +319,7 @@ export const ColouringGame: React.FC<ColouringGameProps> = ({
     return () => {
       cancelled = true;
     };
-  }, [picture.imageSrc, packIndex, variantSeed, level]);
+  }, [picture.imageSrc, packIndex, variantSeed, level, puzzleId]);
 
   // Fast scanline flood-fill that respects dark outline walls and fills anti-aliased fringes smoothly
   const floodFillAt = (startX: number, startY: number) => {
@@ -513,8 +528,27 @@ export const ColouringGame: React.FC<ColouringGameProps> = ({
     renderFromFillGrid(resetGrid);
   };
 
+  // Persist a small copy of the child's coloured picture for the card grid.
+  const persistArtwork = useCallback(() => {
+    const canvas = canvasRef.current;
+    if (!canvas || !canvas.width) return;
+    try {
+      const scale = Math.min(1, 512 / Math.max(canvas.width, canvas.height));
+      const thumb = document.createElement('canvas');
+      thumb.width = Math.max(1, Math.round(canvas.width * scale));
+      thumb.height = Math.max(1, Math.round(canvas.height * scale));
+      const tctx = thumb.getContext('2d');
+      if (!tctx) return;
+      tctx.fillStyle = WHITE_HEX;
+      tctx.fillRect(0, 0, thumb.width, thumb.height);
+      tctx.drawImage(canvas, 0, 0, thumb.width, thumb.height);
+      saveColouringArtwork(puzzleId, thumb.toDataURL('image/jpeg', 0.85));
+    } catch { /* ignore */ }
+  }, [puzzleId]);
+
   const handleDone = () => {
     if (completed || loadError) return;
+    persistArtwork();
     setCompleted(true);
     soundFX.win(soundEnabled);
     onComplete(3);

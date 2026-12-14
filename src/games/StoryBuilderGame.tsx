@@ -145,7 +145,7 @@ export const StoryBuilderGame: React.FC<StoryBuilderGameProps> = ({
             return (
               <div
                 key={idx}
-                className={`aspect-square rounded-2xl border-2 flex flex-col items-center justify-center p-1.5 ${
+                className={`w-full min-w-0 aspect-square rounded-2xl border-2 flex flex-col items-center justify-center p-1.5 ${
                   card
                     ? 'bg-white border-emerald-400 shadow-sm'
                     : 'bg-white/60 border-dashed border-amber-300'
@@ -185,7 +185,7 @@ export const StoryBuilderGame: React.FC<StoryBuilderGameProps> = ({
                 key={card.id}
                 type="button"
                 onClick={() => handleToggleCard(card)}
-                className={`tap-bounce rounded-2xl border-2 p-2.5 flex flex-col items-center justify-center gap-1.5 transition-all ${
+                className={`tap-bounce w-full h-full min-w-0 rounded-2xl border-2 p-2.5 flex flex-col items-center justify-center gap-1.5 transition-all ${
                   selected
                     ? 'bg-emerald-50 border-emerald-400 shadow-sm'
                     : 'bg-sky-50 border-sky-200 hover:border-sky-400'

@@ -2,6 +2,7 @@ import { AppProgressState, DifficultyLevel, PuzzleCategory } from '../types/puzz
 
 const STORAGE_KEY = 'brain_puzzle_progress_v3';
 const LEGACY_STORAGE_KEY = 'brain_puzzle_progress_v2';
+const COLOURING_ARTWORK_KEY = 'brain_puzzle_colouring_artwork_v1';
 
 export const PUZZLES_PER_CATEGORY_BY_LEVEL: Record<DifficultyLevel, number> = {
   basic: 10,
@@ -113,6 +114,7 @@ export function resetProgress(keepProfile = false): AppProgressState {
     },
   };
   saveProgress(fresh);
+  try { window.localStorage.removeItem(COLOURING_ARTWORK_KEY); } catch { /* ignore */ }
   return fresh;
 }
 
@@ -191,4 +193,26 @@ export function getLevelAgeLabel(level: DifficultyLevel): string {
   if (level === 'basic') return 'Basic';
   if (level === 'intermediate') return 'Intermediate';
   return 'Difficult';
+}
+
+// Child's own coloured picture per colouring activity, kept on this device
+// so a completed card shows their coloured version, not the blank outline.
+export function getColouringArtwork(puzzleId: string): string | null {
+  if (typeof window === 'undefined') return null;
+  try {
+    const raw = window.localStorage.getItem(COLOURING_ARTWORK_KEY);
+    if (!raw) return null;
+    const map = JSON.parse(raw) as Record<string, string>;
+    return typeof map[puzzleId] === 'string' ? map[puzzleId] : null;
+  } catch { return null; }
+}
+
+export function saveColouringArtwork(puzzleId: string, dataUrl: string): void {
+  if (typeof window === 'undefined') return;
+  try {
+    const raw = window.localStorage.getItem(COLOURING_ARTWORK_KEY);
+    const map = raw ? (JSON.parse(raw) as Record<string, string>) : {};
+    map[puzzleId] = dataUrl;
+    window.localStorage.setItem(COLOURING_ARTWORK_KEY, JSON.stringify(map));
+  } catch { /* quota full: card simply keeps the outline */ }
 }

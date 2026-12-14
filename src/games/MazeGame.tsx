@@ -173,6 +173,7 @@ export const MazeGame: React.FC<MazeGameProps> = ({
         style={{
           backgroundColor: actors.bg,
           gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))`,
+          gridTemplateRows: `repeat(${grid.length}, minmax(0, 1fr))`,
         }}
       >
         {grid.map((row, r) =>
@@ -191,7 +192,7 @@ export const MazeGame: React.FC<MazeGameProps> = ({
                   else tryMoveTo(r, c);
                 }}
                 aria-label={`Maze cell ${r + 1},${c + 1}`}
-                className={`relative w-full h-full rounded-xl overflow-hidden flex items-center justify-center transition-transform ${
+                className={`relative w-full h-full min-w-0 min-h-0 rounded-xl overflow-hidden flex items-center justify-center transition-transform ${
                   cell === 1 ? '' : 'border border-sky-100'
                 }`}
                 style={{

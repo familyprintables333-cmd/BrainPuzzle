@@ -202,7 +202,7 @@ export const JigsawGame: React.FC<JigsawGameProps> = ({
       {/* Puzzle Board */}
       <div
         className="mx-auto w-full max-w-[360px] aspect-square rounded-3xl bg-slate-50 border border-slate-200 ring-4 ring-sky-100/70 p-2.5 grid gap-2 shadow-inner"
-        style={{ gridTemplateColumns: `repeat(${gridSize}, minmax(0, 1fr))` }}
+        style={{ gridTemplateColumns: `repeat(${gridSize}, minmax(0, 1fr))`, gridTemplateRows: `repeat(${gridSize}, minmax(0, 1fr))` }}
       >
         {piecesMeta.map((_, slotIdx) => {
           const placedPieceId = slots[slotIdx];
@@ -221,7 +221,7 @@ export const JigsawGame: React.FC<JigsawGameProps> = ({
                 }
               }}
               aria-label={`Puzzle slot ${slotIdx + 1}`}
-              className={`relative w-full h-full rounded-2xl overflow-hidden border transition-all flex items-center justify-center ${
+              className={`relative w-full h-full min-w-0 min-h-0 rounded-2xl overflow-hidden border transition-all flex items-center justify-center ${
                 isCorrect
                   ? 'border-emerald-500 shadow-xs ring-2 ring-emerald-200'
                   : placedPieceId !== null

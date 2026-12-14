@@ -106,7 +106,7 @@ export const OddOneOutGame: React.FC<OddOneOutGameProps> = ({
               type="button"
               onClick={() => handlePick(idx)}
               disabled={isEliminated}
-              className={`tap-bounce min-h-[136px] rounded-3xl border-[3px] p-3 flex flex-col items-center justify-center gap-2 transition-all ${
+              className={`tap-bounce w-full h-full min-w-0 min-h-[136px] rounded-3xl border-[3px] p-3 flex flex-col items-center justify-center gap-2 transition-all ${
                 isOdd
                   ? 'bg-emerald-50 border-emerald-400 shadow-md'
                   : isWrong

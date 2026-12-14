@@ -109,7 +109,7 @@ export const ShadowMatchGame: React.FC<ShadowMatchGameProps> = ({
               type="button"
               onClick={() => handlePick(opt.label)}
               aria-label={`Shadow option ${opt.label}`}
-              className={`tap-bounce w-28 h-28 sm:w-32 sm:h-32 rounded-3xl border-3 p-2 overflow-hidden flex flex-col items-center justify-center transition-all ${
+              className={`tap-bounce w-[calc(33.333%-8px)] max-w-32 aspect-square rounded-3xl border-3 p-2 overflow-hidden flex flex-col items-center justify-center transition-all ${
                 isMatch
                   ? 'bg-emerald-50 border-emerald-400 shadow-md'
                   : isWrong
@@ -122,7 +122,7 @@ export const ShadowMatchGame: React.FC<ShadowMatchGameProps> = ({
               <KidIllustration
                 name={opt.illustration}
                 shadowMode={!isMatch}
-                className="w-24 h-24 rounded-2xl"
+                className="w-full h-full min-w-0 min-h-0 rounded-2xl"
               />
             </button>
           );

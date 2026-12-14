@@ -2,6 +2,7 @@ import React from 'react';
 import { CheckCircle2, Globe, Lock, WifiOff } from 'lucide-react';
 import { PuzzleItem } from '../types/puzzle';
 import { CATEGORY_CARDS, isPuzzleOfflineReady } from '../data/puzzlesCatalog';
+import { getColouringArtwork } from '../utils/storage';
 
 interface PuzzleCardProps {
   puzzle: PuzzleItem;
@@ -28,6 +29,11 @@ export const PuzzleCard: React.FC<PuzzleCardProps> = ({
   const needsInternetNow = !isOnline && !offlineReady;
   const categoryLabel = CATEGORY_TITLES[puzzle.category] ?? puzzle.category;
   const isCompleted = earnedStars > 0;
+  // Completed colouring shows the child's own coloured picture.
+  const coverSrc =
+    puzzle.category === 'Colouring Fun' && isCompleted
+      ? getColouringArtwork(puzzle.id) ?? puzzle.coverImage
+      : puzzle.coverImage;
 
   return (
     <div
@@ -54,7 +60,7 @@ export const PuzzleCard: React.FC<PuzzleCardProps> = ({
           }`}
         >
           <img
-            src={puzzle.coverImage}
+            src={coverSrc}
             alt={puzzle.title}
             referrerPolicy="no-referrer"
             className={`w-full h-full transition-transform duration-300 ${

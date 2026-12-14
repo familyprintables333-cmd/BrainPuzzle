@@ -199,7 +199,7 @@ export const MemoryGame: React.FC<MemoryGameProps> = ({
               type="button"
               onClick={() => handleCardTap(idx)}
               aria-label={isOpen ? card.illustration.replace('_', ' ') : `Hidden card ${idx + 1}`}
-              className={`btn-tactile aspect-square rounded-2xl overflow-hidden flex items-center justify-center transition-all ${
+              className={`btn-tactile w-full min-w-0 aspect-square rounded-2xl overflow-hidden flex items-center justify-center transition-all ${
                 isPeeked
                   ? 'bg-yellow-50 border-2 border-amber-400 ring-4 ring-yellow-300 shadow-lg scale-105 p-1'
                   : card.matched

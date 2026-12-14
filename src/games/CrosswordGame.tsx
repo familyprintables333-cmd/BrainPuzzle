@@ -467,13 +467,9 @@ export const CrosswordGame: React.FC<CrosswordGameProps> = ({
         checkedStatus[r][c] === 'correct' && entries[r][c].toUpperCase() === solutionGrid[r][c]
     );
 
-  // Adaptive cell sizing so wide grids fit comfortably on phones
-  const cellSizeClass =
-    puzzle.cols >= 8
-      ? 'w-9 h-9 sm:w-11 sm:h-11 text-base sm:text-lg'
-      : puzzle.cols >= 6
-      ? 'w-10 h-10 sm:w-12 sm:h-12 text-lg sm:text-xl'
-      : 'w-11 h-11 sm:w-13 sm:h-13 text-xl sm:text-2xl';
+  // Every cell is an equal square: the grid track width decides the size,
+  // never the letter inside, so filled and empty boxes stay identical.
+  const cellSizeClass = 'w-full aspect-square min-w-0 text-lg sm:text-2xl';
 
   return (
     <div className="max-w-3xl mx-auto p-4 sm:p-6 bg-white rounded-3xl card-depth border border-sky-200 space-y-4 sm:space-y-5">
@@ -527,9 +523,11 @@ export const CrosswordGame: React.FC<CrosswordGameProps> = ({
       {/* Crossword Grid */}
       <div className="flex justify-center py-1">
         <div
-          className="inline-grid gap-1 sm:gap-1.5 p-2.5 sm:p-3.5 rounded-3xl bg-sky-50/80 border border-sky-200/80 shadow-inner"
+          className="grid w-full gap-1 sm:gap-1.5 p-2.5 sm:p-3.5 rounded-3xl bg-sky-50/80 border border-sky-200/80 shadow-inner"
           style={{
             gridTemplateColumns: `repeat(${puzzle.cols}, minmax(0, 1fr))`,
+            gridTemplateRows: `repeat(${puzzle.rows}, minmax(0, 1fr))`,
+            maxWidth: `${puzzle.cols * 56 + 28}px`,
           }}
         >
           {solutionGrid.map((rowArr, r) =>
@@ -568,7 +566,7 @@ export const CrosswordGame: React.FC<CrosswordGameProps> = ({
                   type="button"
                   onClick={() => handleCellTap(r, c)}
                   aria-label={`Row ${r + 1} Column ${c + 1}${letter ? `, letter ${letter}` : ', empty'}`}
-                  className={`relative ${cellSizeClass} rounded-xl border-2 font-display font-bold flex items-center justify-center transition-all select-none shadow-xs ${cellStyle}`}
+                  className={`relative ${cellSizeClass} rounded-xl border-2 font-display font-bold flex items-center justify-center overflow-hidden transition-all select-none shadow-xs ${cellStyle}`}
                 >
                   {num !== null && (
                     <span className="absolute top-0.5 left-1 text-[9px] sm:text-[10px] font-bold text-slate-500 leading-none">
