@@ -11,11 +11,11 @@ export const PUZZLES_PER_CATEGORY_BY_LEVEL: Record<DifficultyLevel, number> = {
 };
 export const CATEGORY_TOTAL_PUZZLES = 45; // 10 Basic + 15 Intermediate + 20 Difficult
 export const LEVEL_TOTAL_PUZZLES: Record<DifficultyLevel, number> = {
-  basic: 130,        // 13 categories × 10
-  intermediate: 195, // 13 categories × 15
-  difficult: 260,    // 13 categories × 20
+  basic: 140,        // 14 categories × 10
+  intermediate: 210, // 14 categories × 15
+  difficult: 280,    // 14 categories × 20
 };
-export const TOTAL_PUZZLES_ALL = 585; // 130 + 195 + 260
+export const TOTAL_PUZZLES_ALL = 630; // 140 + 210 + 280
 
 export function getPuzzlesPerCategoryForLevel(level: DifficultyLevel): number {
   return PUZZLES_PER_CATEGORY_BY_LEVEL[level];
@@ -35,6 +35,7 @@ const CATEGORY_SLUGS: Record<PuzzleCategory, string> = {
   'Maths Fun': 'maths',
   'Colouring Fun': 'colouring',
   'Crossword Fun': 'crossword',
+  'Shapes Match': 'shapes',
 };
 
 const DEFAULT_STATE: AppProgressState = {

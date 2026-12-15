@@ -13,7 +13,8 @@ export type PuzzleCategory =
   | 'English Fun'
   | 'Maths Fun'
   | 'Colouring Fun'
-  | 'Crossword Fun';
+  | 'Crossword Fun'
+  | 'Shapes Match';
 
 export type NavTab = 'home' | 'puzzles' | 'settings';
 

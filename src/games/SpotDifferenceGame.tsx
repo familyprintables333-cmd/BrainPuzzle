@@ -27,6 +27,7 @@ export const SpotDifferenceGame: React.FC<SpotDifferenceGameProps> = ({
   const [hintId, setHintId] = useState<string | null>(null);
   const [mistakes, setMistakes] = useState(0);
   const [missFlash, setMissFlash] = useState(false);
+  const [missMessage, setMissMessage] = useState('');
   const completedRef = useRef(false);
 
   useEffect(() => {
@@ -35,6 +36,7 @@ export const SpotDifferenceGame: React.FC<SpotDifferenceGameProps> = ({
     setHintId(null);
     setMistakes(0);
     setMissFlash(false);
+    setMissMessage('');
   }, [puzzleId, variantSeed]);
 
   useEffect(() => {
@@ -59,6 +61,7 @@ export const SpotDifferenceGame: React.FC<SpotDifferenceGameProps> = ({
     soundFX.oops(soundEnabled);
     setMistakes((m) => m + 1);
     setMissFlash(true);
+    setMissMessage('Good try! Look closely and tap a colour that changed.');
     window.setTimeout(() => setMissFlash(false), 300);
   };
 
@@ -103,22 +106,24 @@ export const SpotDifferenceGame: React.FC<SpotDifferenceGameProps> = ({
         {/* Localized 3D-integrated colour changes on Picture B */}
         {isModified &&
           activeDiffs.map((diff) => {
-            const wPct = diff.rx * 2;
-            const hPct = diff.ry * 2;
+            const wPct = diff.rx * 1.45;
+            const hPct = diff.ry * 1.45;
             return (
               <div
                 key={`patch-${diff.id}`}
                 aria-hidden="true"
-                className="absolute pointer-events-none rounded-full"
+                className="absolute pointer-events-none"
                 style={{
-                  left: `${diff.x - diff.rx}%`,
-                  top: `${diff.y - diff.ry}%`,
+                  left: `${diff.x - wPct / 2}%`,
+                  top: `${diff.y - hPct / 2}%`,
                   width: `${wPct}%`,
                   height: `${hPct}%`,
                   backdropFilter: diff.filter,
                   WebkitBackdropFilter: diff.filter,
-                  maskImage: 'radial-gradient(ellipse, black 55%, transparent 100%)',
-                  WebkitMaskImage: 'radial-gradient(ellipse, black 55%, transparent 100%)',
+                  borderRadius: '58% 42% 55% 45% / 48% 60% 40% 52%',
+                  opacity: 0.62,
+                  maskImage: 'radial-gradient(ellipse, black 35%, rgba(0,0,0,0.6) 62%, transparent 88%)',
+                  WebkitMaskImage: 'radial-gradient(ellipse, black 35%, rgba(0,0,0,0.6) 62%, transparent 88%)',
                 }}
               />
             );
@@ -136,7 +141,7 @@ export const SpotDifferenceGame: React.FC<SpotDifferenceGameProps> = ({
               key={`spot-${diff.id}`}
               type="button"
               onClick={(e) => handleDiffTap(diff.id, e)}
-              aria-label={`Difference: ${diff.label}`}
+              aria-label="Tap a difference"
               className="absolute rounded-full flex items-center justify-center focus-visible:outline-2 focus-visible:outline-yellow-400"
               style={{
                 left: `${diff.x - boxW / 2}%`,
@@ -190,6 +195,9 @@ export const SpotDifferenceGame: React.FC<SpotDifferenceGameProps> = ({
       <p className="text-sm font-semibold text-slate-600 text-center">
         Look closely and tap all {targetCount} differences between Picture A and Picture B!
       </p>
+      {missMessage && foundIds.length < targetCount && (
+        <p className="text-sm font-semibold text-rose-600 text-center" aria-live="polite">{missMessage}</p>
+      )}
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         {renderPicture(false, 'Picture A')}

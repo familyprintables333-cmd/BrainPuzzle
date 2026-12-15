@@ -31,6 +31,7 @@ import { EnglishGame } from '../games/EnglishGame';
 import { MathsGame } from '../games/MathsGame';
 import { ColouringGame } from '../games/ColouringGame';
 import { CrosswordGame } from '../games/CrosswordGame';
+import { ShapesMatchGame } from '../games/ShapesMatchGame';
 import { soundFX } from '../utils/sound';
 
 interface PuzzlePlayScreenProps {
@@ -336,6 +337,18 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
             level={level}
             soundEnabled={soundEnabled}
             voiceEnabled={voiceEnabled}
+            onComplete={handleGameComplete}
+            onUseHint={handleUseHint}
+          />
+        );
+      case 'Shapes Match':
+        return (
+          <ShapesMatchGame
+            key={key}
+            puzzleId={puzzle.id}
+            variantSeed={puzzle.variantSeed}
+            level={level}
+            soundEnabled={soundEnabled}
             onComplete={handleGameComplete}
             onUseHint={handleUseHint}
           />
