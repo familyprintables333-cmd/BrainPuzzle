@@ -81,6 +81,11 @@ export const SpotDifferenceGame: React.FC<SpotDifferenceGameProps> = ({
     setMistakes(0);
   };
 
+  // Picture B is a pre-generated variant (scripts/generate-spot-b.py):
+  // object pixels are recoloured in the image itself, so there is no
+  // circular/blob overlay highlighting the differences before a tap.
+  const modifiedSrc = imageSrc.replace('/3d_scenes/', '/3d_scenes/spot_b/').replace(/\.jpg$/, '_b.jpg');
+
   const renderPicture = (isModified: boolean, label: string) => (
     <div>
       <p className="text-xs font-bold text-slate-600 mb-1.5 flex items-center justify-between">
@@ -96,38 +101,12 @@ export const SpotDifferenceGame: React.FC<SpotDifferenceGameProps> = ({
         }`}
       >
         <img
-          src={imageSrc}
+          src={isModified ? modifiedSrc : imageSrc}
           alt={label}
           referrerPolicy="no-referrer"
           draggable={false}
           className="w-full h-full object-cover"
         />
-
-        {/* Localized 3D-integrated colour changes on Picture B */}
-        {isModified &&
-          activeDiffs.map((diff) => {
-            const wPct = diff.rx * 1.45;
-            const hPct = diff.ry * 1.45;
-            return (
-              <div
-                key={`patch-${diff.id}`}
-                aria-hidden="true"
-                className="absolute pointer-events-none"
-                style={{
-                  left: `${diff.x - wPct / 2}%`,
-                  top: `${diff.y - hPct / 2}%`,
-                  width: `${wPct}%`,
-                  height: `${hPct}%`,
-                  backdropFilter: diff.filter,
-                  WebkitBackdropFilter: diff.filter,
-                  borderRadius: '58% 42% 55% 45% / 48% 60% 40% 52%',
-                  opacity: 0.62,
-                  maskImage: 'radial-gradient(ellipse, black 35%, rgba(0,0,0,0.6) 62%, transparent 88%)',
-                  WebkitMaskImage: 'radial-gradient(ellipse, black 35%, rgba(0,0,0,0.6) 62%, transparent 88%)',
-                }}
-              />
-            );
-          })}
 
         {/* Interactive Hotspot Targets on both Picture A and Picture B */}
         {activeDiffs.map((diff) => {
