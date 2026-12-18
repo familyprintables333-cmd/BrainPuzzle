@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Check, Lightbulb, RotateCcw } from 'lucide-react';
 import { DifficultyLevel } from '../types/puzzle';
-import { soundFX } from '../utils/sound';
+import { soundFX } from '../utils/sound'; import { Shape3D, ShapesBanner3D } from '../components/PremiumShapes3D';
 
 type ShapeId = 'circle'|'square'|'triangle'|'rectangle'|'star'|'heart'|'diamond'|'oval'|'pentagon'|'hexagon'|'crescent'|'cross';
 interface ShapeDef { id: ShapeId; name: string; color: string; sides: string }
@@ -20,24 +20,7 @@ const SHAPES: ShapeDef[] = [
   { id:'cross', name:'Cross', color:'#14B8A6', sides:'Plus shape' },
 ];
 
-function points(n:number, r=42, rot=-90){ return Array.from({length:n},(_,i)=>{const a=(rot+i*360/n)*Math.PI/180;return `${50+r*Math.cos(a)},${50+r*Math.sin(a)}`}).join(' '); }
-export const ShapeSvg: React.FC<{id:ShapeId; fill:string; stroke?:string; dash?:boolean}> = ({id,fill,stroke='#ffffff',dash}) => {
-  const common={fill,stroke,strokeWidth:dash?3:2.5,strokeDasharray:dash?'6 5':undefined,strokeLinejoin:'round' as const};
-  return (<svg viewBox="0 0 100 100" className="w-full h-full" aria-hidden="true">
-    {id==='circle'&&<circle cx="50" cy="50" r="40" {...common}/>}
-    {id==='oval'&&<ellipse cx="50" cy="50" rx="44" ry="30" {...common}/>}
-    {id==='square'&&<rect x="14" y="14" width="72" height="72" rx="8" {...common}/>}
-    {id==='rectangle'&&<rect x="8" y="26" width="84" height="48" rx="8" {...common}/>}
-    {id==='triangle'&&<polygon points="50,10 90,86 10,86" {...common}/>}
-    {id==='diamond'&&<polygon points="50,6 88,50 50,94 12,50" {...common}/>}
-    {id==='pentagon'&&<polygon points={points(5)} {...common}/>}
-    {id==='hexagon'&&<polygon points={points(6,42,0)} {...common}/>}
-    {id==='star'&&<polygon points={Array.from({length:10},(_,i)=>{const a=(-90+i*36)*Math.PI/180;const r=i%2?18:44;return `${50+r*Math.cos(a)},${50+r*Math.sin(a)}`}).join(' ')} {...common}/>}
-    {id==='heart'&&<path d="M50 88 C20 62 10 44 10 30 C10 16 20 8 32 8 C42 8 48 14 50 20 C52 14 58 8 68 8 C80 8 90 16 90 30 C90 44 80 62 50 88Z" {...common}/>}
-    {id==='crescent'&&<path d="M66 8 A42 42 0 1 0 66 92 A33 33 0 1 1 66 8Z" {...common}/>}
-    {id==='cross'&&<path d="M38 10 H62 V38 H90 V62 H62 V90 H38 V62 H10 V38 H38Z" {...common}/>}
-  </svg>);
-};
+export const ShapeSvg: React.FC<{id:ShapeId; fill:string; stroke?:string; dash?:boolean}> = ({id,dash}) => (<Shape3D name={id} outline={!!dash} className="w-full h-full" />);
 
 interface Props { puzzleId:string; variantSeed:number; level:DifficultyLevel; soundEnabled:boolean; onComplete:(stars:number)=>void; onUseHint:()=>boolean }
 export const ShapesMatchGame: React.FC<Props> = ({puzzleId,variantSeed,level,soundEnabled,onComplete,onUseHint}) => {
@@ -67,7 +50,7 @@ export const ShapesMatchGame: React.FC<Props> = ({puzzleId,variantSeed,level,sou
   };
   const hint=()=>{const rem=targets.find(s=>!matched.includes(s.id));if(!rem||!onUseHint())return;soundFX.tap(soundEnabled);setHintId(rem.id);setSelected(rem.id);setMessage(`Hint: find the ${rem.name} outline.`);};
   const cols = count<=4?'grid-cols-2 sm:grid-cols-4':count<=6?'grid-cols-3':'grid-cols-4';
-  return (<div className="space-y-4">
+  return (<div className="space-y-4"><div className="rounded-3xl overflow-hidden ring-1 ring-black/5 shadow-md"><ShapesBanner3D variant={variantSeed} wide className="w-full h-28 sm:h-36 block" /></div>
     <div className="flex items-center justify-between gap-2">
       <p className="font-bold text-slate-700">Matched: {matched.length} / {targets.length}</p>
       <div className="flex gap-2">
@@ -79,7 +62,7 @@ export const ShapesMatchGame: React.FC<Props> = ({puzzleId,variantSeed,level,sou
     <div className={`grid ${cols} gap-3`}>
       {targets.map(shape=>{const isMatched=matched.includes(shape.id);return (
         <button key={shape.id} type="button" onClick={()=>tapOutline(shape)} aria-label={`Outline ${shape.name}`}
-          className={`relative aspect-square rounded-2xl border-2 p-3 bg-white flex flex-col items-center justify-center ${hintId===shape.id?'border-yellow-400 animate-pulse':isMatched?'border-emerald-300 bg-emerald-50':'border-sky-200'}`}>
+          className={`relative aspect-square rounded-3xl border-2 p-3 bg-gradient-to-b from-white to-sky-50 shadow-[inset_0_2px_0_rgba(255,255,255,0.95),0_10px_20px_rgba(56,189,248,0.16)] flex flex-col items-center justify-center ${hintId===shape.id?'border-yellow-400 animate-pulse':isMatched?'border-emerald-300 bg-emerald-50':'border-sky-200'}`}>
           <div className="w-full flex-1 min-h-0"><ShapeSvg id={shape.id} fill={isMatched?shape.color:'#F1F5F9'} stroke={isMatched?'#ffffff':'#94A3B8'} dash={!isMatched}/></div>
           {level!=='difficult'&&<span className="text-xs font-bold text-slate-600">{shape.name}</span>}
           {isMatched&&<span className="absolute top-1.5 right-1.5 bg-emerald-500 text-white rounded-full p-0.5"><Check className="w-3.5 h-3.5"/></span>}
@@ -89,7 +72,7 @@ export const ShapesMatchGame: React.FC<Props> = ({puzzleId,variantSeed,level,sou
     <div className={`grid ${cols} gap-3`}>
       {options.map(shape=>{const used=matched.includes(shape.id);return (
         <button key={shape.id} type="button" disabled={used} onClick={()=>{soundFX.tap(soundEnabled);setSelected(shape.id);setMessage(`You picked the ${shape.name}. Now tap its outline above.`);}} aria-label={`Shape ${shape.name}`}
-          className={`aspect-square rounded-2xl border-2 p-3 bg-white flex flex-col items-center justify-center transition ${used?'opacity-25 border-slate-200':selected===shape.id?'border-yellow-400 ring-4 ring-yellow-200 scale-105':'border-sky-100'}`}>
+          className={`aspect-square rounded-3xl border-2 p-3 bg-gradient-to-b from-white to-violet-50 shadow-[inset_0_2px_0_rgba(255,255,255,0.95),0_12px_22px_rgba(124,58,237,0.16)] flex flex-col items-center justify-center transition ${used?'opacity-25 border-slate-200':selected===shape.id?'border-yellow-400 ring-4 ring-yellow-200 scale-105':'border-sky-100'}`}>
           <div className="w-full flex-1 min-h-0"><ShapeSvg id={shape.id} fill={shape.color}/></div>
           {level==='basic'&&<span className="text-xs font-bold text-slate-600">{shape.name}</span>}
         </button>);})}
