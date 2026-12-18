@@ -50,7 +50,7 @@ export const ShapesMatchGame: React.FC<Props> = ({puzzleId,variantSeed,level,sou
   };
   const hint=()=>{const rem=targets.find(s=>!matched.includes(s.id));if(!rem||!onUseHint())return;soundFX.tap(soundEnabled);setHintId(rem.id);setSelected(rem.id);setMessage(`Hint: find the ${rem.name} outline.`);};
   const cols = count<=4?'grid-cols-2 sm:grid-cols-4':count<=6?'grid-cols-3':'grid-cols-4';
-  return (<div className="space-y-4"><div className="rounded-3xl overflow-hidden ring-1 ring-black/5 shadow-md"><ShapesBanner3D variant={variantSeed} wide className="w-full h-28 sm:h-36 block" /></div>
+  return (<div className="space-y-4"><div className="rounded-3xl overflow-hidden ring-1 ring-black/5 shadow-md"><ShapesBanner3D variant={variantSeed} wide className="w-full aspect-[40/13] block" /></div>
     <div className="flex items-center justify-between gap-2">
       <p className="font-bold text-slate-700">Matched: {matched.length} / {targets.length}</p>
       <div className="flex gap-2">
