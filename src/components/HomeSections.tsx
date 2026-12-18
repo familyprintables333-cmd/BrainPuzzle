@@ -19,7 +19,7 @@ import {
   NavTab,
   PuzzleItem,
 } from '../types/puzzle';
-import { PWAInstallButton } from './PWAInstallButton';
+import { PWAInstallButton } from './PWAInstallButton'; import { ShapesBanner3D } from './PremiumShapes3D';
 
 const PuzzlePieceSvg: React.FC<{ color: string; className?: string }> = ({ color, className = '' }) => (
   <svg
@@ -196,14 +196,13 @@ export const PuzzlesDailyCard: React.FC<PuzzlesDailyCardProps> = ({
             dailyPuzzle.category === 'Colouring Fun' ? 'bg-white p-1.5' : 'bg-slate-100'
           }`}
         >
-          <img
-            src={dailyPuzzle.coverImage}
+          {dailyPuzzle.category === 'Shapes Match' ? (<ShapesBanner3D hero className="w-full h-full" />) : (<img src={dailyPuzzle.coverImage}
             alt={dailyPuzzle.title}
             referrerPolicy="no-referrer"
             className={`w-full h-full ${
               dailyPuzzle.category === 'Colouring Fun' ? 'object-contain' : 'object-cover'
             }`}
-          />
+          />)}
         </div>
 
         <div className="min-w-0">
