@@ -18,7 +18,7 @@ export type PremiumShapeName =
 /** Clear teaching sequence used in every banner, left to right. */
 export const SHAPE_SEQUENCE: PremiumShapeName[] = [
   'circle', 'square', 'triangle', 'rectangle', 'star', 'heart',
-  'oval', 'diamond', 'pentagon', 'hexagon', 'crescent', 'cross',
+  'diamond', 'oval', 'pentagon', 'hexagon', 'crescent', 'cross',
 ];
 
 const PATHS: Record<PremiumShapeName, string> = {
@@ -158,8 +158,8 @@ const CONFETTI = ['#FFFFFF', '#FDE68A', '#F9A8D4', '#6EE7B7', '#7DD3FC'];
  * repeated rough image.
  */
 export const ShapesBanner3D: React.FC<{
-  variant?: number; hero?: boolean; className?: string;
-}> = ({ variant = 0, hero = false, className }) => {
+  variant?: number; hero?: boolean; wide?: boolean; className?: string;
+}> = ({ variant = 0, hero = false, wide = false, className }) => {
   const uid = useId().replace(/[^a-zA-Z0-9]/g, '');
   const v = Math.abs(Math.floor(variant));
   const [bgA, bgB, bgC] = BANNER_BG[(hero ? 0 : v) % BANNER_BG.length];
@@ -175,12 +175,12 @@ export const ShapesBanner3D: React.FC<{
   const slots = arrangements[v % arrangements.length];
   const confetti = Array.from({ length: 26 }, (_, i) => ({
     cx: (v * 41 + i * 57 + 18) % 400,
-    cy: (v * 29 + i * 37 + 12) % 300,
+    cy: (v * 29 + i * 37 + 12) % (wide ? 190 : 300),
     r: 1.8 + ((i + v) % 3),
     fill: CONFETTI[(i + v) % CONFETTI.length],
     opacity: 0.35 + ((i * 7 + v) % 4) * 0.14,
   }));
-  const height = 300;
+  const height = wide ? 190 : 300;
   return (
     <svg viewBox={`0 0 400 ${height}`} preserveAspectRatio="xMidYMid slice" className={className} role="img" aria-label="Glossy 3D shapes in sequence">
       <ShapeDefs uid={uid} names={SHAPE_SEQUENCE} />
@@ -199,8 +199,8 @@ export const ShapesBanner3D: React.FC<{
       <ellipse cx="86" cy="34" rx="150" ry="86" fill={`url(#${uid}-glow)`} />
       <ellipse cx="338" cy={height - 18} rx="140" ry="78" fill={`url(#${uid}-glow)`} opacity="0.55" />
       <path d={`M-20 ${height - 52} Q200 ${height - 118} 420 ${height - 52} L420 ${height} L-20 ${height} Z`} fill="#FFFFFF" opacity="0.16" />
-      <ellipse cx="200" cy={268} rx="178" ry="24" fill="#FFFFFF" opacity="0.20" />
-      <ellipse cx="200" cy={264} rx="142" ry="17" fill="#FFFFFF" opacity="0.18" />
+      <ellipse cx="200" cy={wide ? 166 : 268} rx="178" ry="24" fill="#FFFFFF" opacity="0.20" />
+      <ellipse cx="200" cy={wide ? 162 : 264} rx="142" ry="17" fill="#FFFFFF" opacity="0.18" />
       {confetti.map((c, i) => (
         <circle key={i} cx={c.cx} cy={c.cy} r={c.r} fill={c.fill} opacity={c.opacity} />
       ))}
@@ -222,7 +222,7 @@ export const ShapesBanner3D: React.FC<{
           })
         : shapes.map((name, i) => (
             <ShapeGroup key={`${name}-${i}`} uid={uid} name={name} size={slots[i].s}
-              x={slots[i].x - slots[i].s / 2} y={slots[i].y - slots[i].s / 2} rotate={slots[i].r} />
+              x={slots[i].x - slots[i].s / 2} y={slots[i].y - (wide ? 58 : 0) - slots[i].s / 2} rotate={slots[i].r} />
           ))}
     </svg>
   );
