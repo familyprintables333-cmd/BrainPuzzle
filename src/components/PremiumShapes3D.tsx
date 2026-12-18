@@ -168,19 +168,19 @@ export const ShapesBanner3D: React.FC<{
     ? SHAPE_SEQUENCE
     : Array.from({ length: 5 }, (_, i) => SHAPE_SEQUENCE[(start + i) % SHAPE_SEQUENCE.length]);
   const arrangements = [
-    [{ x: 52, y: 128, s: 82, r: -6 }, { x: 128, y: 106, s: 94, r: 4 }, { x: 204, y: 94, s: 112, r: 0 }, { x: 282, y: 106, s: 94, r: -4 }, { x: 356, y: 128, s: 82, r: 6 }],
-    [{ x: 52, y: 104, s: 88, r: 5 }, { x: 128, y: 132, s: 84, r: -5 }, { x: 204, y: 100, s: 110, r: 0 }, { x: 282, y: 132, s: 84, r: 5 }, { x: 356, y: 104, s: 88, r: -5 }],
-    [{ x: 50, y: 138, s: 74, r: -4 }, { x: 122, y: 124, s: 86, r: 3 }, { x: 198, y: 108, s: 100, r: 0 }, { x: 278, y: 100, s: 106, r: -3 }, { x: 354, y: 118, s: 88, r: 5 }],
+    [{ x: 52, y: 166, s: 82, r: -6 }, { x: 128, y: 144, s: 94, r: 4 }, { x: 204, y: 132, s: 112, r: 0 }, { x: 282, y: 144, s: 94, r: -4 }, { x: 356, y: 166, s: 82, r: 6 }],
+    [{ x: 52, y: 142, s: 88, r: 5 }, { x: 128, y: 170, s: 84, r: -5 }, { x: 204, y: 138, s: 110, r: 0 }, { x: 282, y: 170, s: 84, r: 5 }, { x: 356, y: 142, s: 88, r: -5 }],
+    [{ x: 50, y: 176, s: 74, r: -4 }, { x: 122, y: 162, s: 86, r: 3 }, { x: 198, y: 146, s: 100, r: 0 }, { x: 278, y: 138, s: 106, r: -3 }, { x: 354, y: 156, s: 88, r: 5 }],
   ];
   const slots = arrangements[v % arrangements.length];
   const confetti = Array.from({ length: 26 }, (_, i) => ({
     cx: (v * 41 + i * 57 + 18) % 400,
-    cy: (v * 29 + i * 37 + 12) % (hero ? 300 : 225),
+    cy: (v * 29 + i * 37 + 12) % 300,
     r: 1.8 + ((i + v) % 3),
     fill: CONFETTI[(i + v) % CONFETTI.length],
     opacity: 0.35 + ((i * 7 + v) % 4) * 0.14,
   }));
-  const height = hero ? 300 : 225;
+  const height = 300;
   return (
     <svg viewBox={`0 0 400 ${height}`} preserveAspectRatio="xMidYMid slice" className={className} role="img" aria-label="Glossy 3D shapes in sequence">
       <ShapeDefs uid={uid} names={SHAPE_SEQUENCE} />
@@ -199,8 +199,8 @@ export const ShapesBanner3D: React.FC<{
       <ellipse cx="86" cy="34" rx="150" ry="86" fill={`url(#${uid}-glow)`} />
       <ellipse cx="338" cy={height - 18} rx="140" ry="78" fill={`url(#${uid}-glow)`} opacity="0.55" />
       <path d={`M-20 ${height - 52} Q200 ${height - 118} 420 ${height - 52} L420 ${height} L-20 ${height} Z`} fill="#FFFFFF" opacity="0.16" />
-      <ellipse cx="200" cy={hero ? 268 : 198} rx="178" ry="24" fill="#FFFFFF" opacity="0.20" />
-      <ellipse cx="200" cy={hero ? 264 : 194} rx="142" ry="17" fill="#FFFFFF" opacity="0.18" />
+      <ellipse cx="200" cy={268} rx="178" ry="24" fill="#FFFFFF" opacity="0.20" />
+      <ellipse cx="200" cy={264} rx="142" ry="17" fill="#FFFFFF" opacity="0.18" />
       {confetti.map((c, i) => (
         <circle key={i} cx={c.cx} cy={c.cy} r={c.r} fill={c.fill} opacity={c.opacity} />
       ))}
