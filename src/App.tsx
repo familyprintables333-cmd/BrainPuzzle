@@ -299,9 +299,7 @@ export default function App() {
               {cat.category === 'Shapes Match' ? (<ShapesBanner3D hero className="w-full h-full group-hover:scale-105 transition-transform duration-500 ease-out" />) : (<img src={cat.image}
                 alt={cat.title}
                 referrerPolicy="no-referrer"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" />)
-
-              {/* Status Badges Overlay */}
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" />)}              {/* Status Badges Overlay */}
               <div className="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-end gap-1.5 pointer-events-none">
 
                 <span className="glass-pill rounded-xl px-2.5 py-1 text-xs font-bold bg-white/95 text-slate-900 shadow-xs tabular-nums">
