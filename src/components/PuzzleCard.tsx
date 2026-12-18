@@ -2,7 +2,7 @@ import React from 'react';
 import { CheckCircle2, Globe, Lock, WifiOff } from 'lucide-react';
 import { PuzzleItem } from '../types/puzzle';
 import { CATEGORY_CARDS, isPuzzleOfflineReady } from '../data/puzzlesCatalog';
-import { getColouringArtwork } from '../utils/storage';
+import { getColouringArtwork } from '../utils/storage';import { ShapesBanner3D } from './PremiumShapes3D';
 
 interface PuzzleCardProps {
   puzzle: PuzzleItem;
@@ -33,7 +33,7 @@ export const PuzzleCard: React.FC<PuzzleCardProps> = ({
   const coverSrc =
     puzzle.category === 'Colouring Fun' && isCompleted
       ? getColouringArtwork(puzzle.id) ?? puzzle.coverImage
-      : puzzle.coverImage;
+      : puzzle.coverImage; const shapesVariant = Number(puzzle.coverImage.match(/cover_shapes_(\d+)/)?.[1] ?? 1) - 1;
 
   return (
     <div
@@ -59,7 +59,7 @@ export const PuzzleCard: React.FC<PuzzleCardProps> = ({
             puzzle.category === 'Colouring Fun' ? 'bg-white p-2.5' : 'bg-slate-50'
           }`}
         >
-          <img
+          {puzzle.category === 'Shapes Match' ? (<ShapesBanner3D variant={shapesVariant} className={`w-full h-full transition-transform duration-300 ${isLocked ? 'grayscale-[50%] brightness-75' : 'group-hover:scale-[1.04]'}`} />) : (<img
             src={coverSrc}
             alt={puzzle.title}
             referrerPolicy="no-referrer"
@@ -70,7 +70,7 @@ export const PuzzleCard: React.FC<PuzzleCardProps> = ({
                 ? 'grayscale-[50%] brightness-75'
                 : 'group-hover:scale-[1.04]'
             }`}
-          />
+          />)}
 
           {/* Online tag only when internet is needed */}
           {!offlineReady && (
