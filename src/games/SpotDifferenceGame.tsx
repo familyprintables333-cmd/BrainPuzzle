@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { CheckCircle2, Lightbulb, RotateCcw } from 'lucide-react';
+import { CheckCircle2, RotateCcw } from 'lucide-react';
 import { SPOT_DIFFS_BY_PACK } from '../data/puzzleContent';
 import { soundFX } from '../utils/sound';
 
@@ -9,7 +9,6 @@ interface SpotDifferenceGameProps {
   variantSeed: number;
   soundEnabled: boolean;
   onComplete: (stars: number) => void;
-  onUseHint: () => boolean;
 }
 
 export const SpotDifferenceGame: React.FC<SpotDifferenceGameProps> = ({
@@ -18,13 +17,12 @@ export const SpotDifferenceGame: React.FC<SpotDifferenceGameProps> = ({
   variantSeed,
   soundEnabled,
   onComplete,
-  onUseHint,
 }) => {
   const activeDiffs = SPOT_DIFFS_BY_PACK[variantSeed % SPOT_DIFFS_BY_PACK.length];
   const targetCount = activeDiffs.length;
 
   const [foundIds, setFoundIds] = useState<string[]>([]);
-  const [hintId, setHintId] = useState<string | null>(null);
+  
   const [mistakes, setMistakes] = useState(0);
   const [missFlash, setMissFlash] = useState(false);
   const [missMessage, setMissMessage] = useState('');
@@ -33,7 +31,6 @@ export const SpotDifferenceGame: React.FC<SpotDifferenceGameProps> = ({
   useEffect(() => {
     completedRef.current = false;
     setFoundIds([]);
-    setHintId(null);
     setMistakes(0);
     setMissFlash(false);
     setMissMessage('');
@@ -54,7 +51,6 @@ export const SpotDifferenceGame: React.FC<SpotDifferenceGameProps> = ({
     if (foundIds.includes(id)) return;
     soundFX.success(soundEnabled);
     setFoundIds((prev) => [...prev, id]);
-    if (hintId === id) setHintId(null);
   };
 
   const handleMissTap = () => {
@@ -65,19 +61,12 @@ export const SpotDifferenceGame: React.FC<SpotDifferenceGameProps> = ({
     window.setTimeout(() => setMissFlash(false), 300);
   };
 
-  const handleHint = () => {
-    const remaining = activeDiffs.find((d) => !foundIds.includes(d.id));
-    if (!remaining) return;
-    if (!onUseHint()) return;
-    soundFX.tap(soundEnabled);
-    setHintId(remaining.id);
-  };
+  
 
   const handleReset = () => {
     soundFX.tap(soundEnabled);
     completedRef.current = false;
     setFoundIds([]);
-    setHintId(null);
     setMistakes(0);
   };
 
@@ -100,18 +89,11 @@ export const SpotDifferenceGame: React.FC<SpotDifferenceGameProps> = ({
           missFlash ? 'border-rose-400' : 'border-sky-200'
         }`}
       >
-        <img
-          src={isModified ? modifiedSrc : imageSrc}
-          alt={label}
-          referrerPolicy="no-referrer"
-          draggable={false}
-          className="w-full h-full object-cover"
-        />
+        <SpotScene isModified={isModified} diffs={diffs} variantSeed={variantSeed} />
 
         {/* Interactive Hotspot Targets on both Picture A and Picture B */}
         {activeDiffs.map((diff) => {
           const found = foundIds.includes(diff.id);
-          const hinted = hintId === diff.id;
           const boxW = Math.max(diff.rx * 2.1, 16);
           const boxH = Math.max(diff.ry * 2.1, 16);
 
@@ -132,12 +114,7 @@ export const SpotDifferenceGame: React.FC<SpotDifferenceGameProps> = ({
               {found && (
                 <span className="w-full h-full rounded-full border-4 border-emerald-400 shadow-[0_0_0_2px_rgba(255,255,255,0.95)] bg-emerald-400/15" />
               )}
-              {hinted && !found && (
-                <span className="w-full h-full rounded-full border-4 border-dashed border-yellow-300 shadow-[0_0_0_2px_rgba(15,23,42,0.5)] animate-pulse" />
-              )}
-            </button>
-          );
-        })}
+              
       </div>
     </div>
   );
@@ -152,14 +129,7 @@ export const SpotDifferenceGame: React.FC<SpotDifferenceGameProps> = ({
           </span>
         </div>
         <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={handleHint}
-            className="tap-bounce min-h-[44px] px-3 rounded-xl bg-yellow-300 text-slate-950 font-bold text-sm flex items-center gap-1.5 hover:bg-yellow-200"
-          >
-            <Lightbulb className="w-4 h-4" />
-            <span>Hint</span>
-          </button>
+          
           <button
             type="button"
             onClick={handleReset}

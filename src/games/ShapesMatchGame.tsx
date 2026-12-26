@@ -27,7 +27,7 @@ export const ShapesMatchGame: React.FC<Props> = ({puzzleId,variantSeed,level,sou
   const count = level==='basic'?4:level==='intermediate'?6:8;
   const poolSize = level==='basic'?6:level==='intermediate'?10:12;
   const targets = useMemo(()=>{
-    const pool=SHAPES.slice(0,poolSize); const start=(variantSeed*3)%pool.length;
+    const pool=SHAPES; const start=(variantSeed*5)%pool.length;
     const rotated=[...pool.slice(start),...pool.slice(0,start)]; const picked=rotated.slice(0,count);
     // deterministic shuffle by seed
     return picked.map((s,i)=>({s,k:(variantSeed+1)*(i+3)%7})).sort((a,b)=>a.k-b.k).map(x=>x.s);

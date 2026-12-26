@@ -16,10 +16,7 @@ export type PremiumShapeName =
   | 'oval' | 'diamond' | 'pentagon' | 'hexagon' | 'crescent' | 'cross';
 
 /** Clear teaching sequence used in every banner, left to right. */
-export const SHAPE_SEQUENCE: PremiumShapeName[] = [
-  'circle', 'square', 'triangle', 'rectangle', 'star', 'heart',
-  'diamond', 'oval', 'pentagon', 'hexagon', 'crescent', 'cross',
-];
+export const SHAPE_SEQUENCE: ShapeKind[] = ['star','heart','hexagon','diamond','pentagon','oval','square','circle','triangle','rectangle','crescent','cross'];
 
 const PATHS: Record<PremiumShapeName, string> = {
   circle: 'M50 6a44 44 0 1 1-.01 0Z',

@@ -1,4 +1,15 @@
 import React from 'react';
+import CategoryArt3D from './CategoryArt3D';
+// 3D benefit artwork: Microsoft Fluent Emoji (MIT licence), stored locally.
+import trophy3d from '../assets/images/benefits3d/trophy.png';
+import star3d from '../assets/images/benefits3d/star.png';
+import rocket3d from '../assets/images/benefits3d/rocket.png';
+import graduationCap3d from '../assets/images/benefits3d/graduation-cap.png';
+import abacus3d from '../assets/images/benefits3d/abacus.png';
+import inputNumbers3d from '../assets/images/benefits3d/input-numbers.png';
+import books3d from '../assets/images/benefits3d/books.png';
+import openBook3d from '../assets/images/benefits3d/open-book.png';
+import pencil3d from '../assets/images/benefits3d/pencil.png';
 import {
   BookOpen,
   Calendar,
@@ -196,13 +207,7 @@ export const PuzzlesDailyCard: React.FC<PuzzlesDailyCardProps> = ({
             dailyPuzzle.category === 'Colouring Fun' ? 'bg-white p-1.5' : 'bg-slate-100'
           }`}
         >
-          {dailyPuzzle.category === 'Shapes Match' ? (<ShapesBanner3D hero className="w-full h-full" />) : (<img src={dailyPuzzle.coverImage}
-            alt={dailyPuzzle.title}
-            referrerPolicy="no-referrer"
-            className={`w-full h-full ${
-              dailyPuzzle.category === 'Colouring Fun' ? 'object-contain' : 'object-cover'
-            }`}
-          />)}
+          {dailyPuzzle.category === 'Shapes Match' ? (<ShapesBanner3D hero className="w-full h-full" />) : (<CategoryArt3D category={dailyPuzzle.category} title={dailyPuzzle.title} variant={3} className="h-full w-full" />)}
         </div>
 
         <div className="min-w-0">
@@ -244,37 +249,37 @@ export const HomeBenefits: React.FC = () => {
   const benefits = [
     {
       title: 'Stronger Memory',
-      desc: 'Memory games help children remember pictures, words and patterns with ease.',
+      desc: 'Memory games in these kids brain games ask children to hold pictures, positions and patterns in mind, then recall them after a short delay. This gentle recall practice strengthens working memory and helps children remember instructions, words and sequences more easily in everyday learning.',
       image: '/src/assets/images/cat_banner_memory_1797151418060.jpg',
       alt: 'Bright 3D memory game artwork for children',
     },
     {
       title: 'Better Focus',
-      desc: 'Spot-the-difference and matching activities train careful looking and attention.',
+      desc: 'Spot-the-difference and matching challenges encourage children to look carefully, compare details and stay with one task until it is finished. The calm design supports attention control and careful observation without rushing young learners.',
       image: '/src/assets/images/cat_banner_spot_1797151417035.jpg',
       alt: 'Bright 3D spot the difference artwork for children',
     },
     {
       title: 'Maths & English Skills',
-      desc: 'Friendly numbers, letters and words build strong early school skills step by step.',
+      desc: 'Counting, number patterns, letters and word play build early maths and English foundations, while tapping, dragging and choosing answers also practise fine motor skills, hand-eye coordination and careful finger control.',
       image: '/src/assets/images/cat_banner_maths.jpg',
       alt: 'Bright 3D maths artwork for children',
     },
     {
       title: 'Creativity & Colour',
-      desc: 'Colouring pictures let children choose colours, express ideas and enjoy calm play.',
+      desc: 'Colouring activities let children choose palettes, blend shades and decide how a picture should look, building colour awareness, imagination and pride in their own ideas through relaxed creative play.',
       image: '/src/assets/images/cat_banner_colouring_1797151415711.jpg',
       alt: 'Bright 3D colouring artwork for children',
     },
     {
       title: 'Problem Solving',
-      desc: 'Mazes, riddles and puzzles teach children to think, plan and find clever answers.',
+      desc: 'Mazes, riddles and logic puzzles teach children to plan a route, test an idea and try another approach when the first one does not work, building the step-by-step thinking used in innovative technology and everyday problem solving.',
       image: '/src/assets/images/cat_banner_mazes_1797151418772.jpg',
       alt: 'Bright 3D maze artwork for children',
     },
     {
       title: 'Confidence to Learn',
-      desc: 'Stars, badges and gentle levels help every child feel proud of each small win.',
+      desc: 'Small wins, stars and gradually harder levels show children that practice works. Each completed puzzle builds a can-do mindset, so new maths, reading and thinking challenges feel exciting rather than scary.',
       image: '/src/assets/images/cat_banner_stories.jpg',
       alt: 'Bright 3D picture story artwork for children',
     },
@@ -297,7 +302,28 @@ export const HomeBenefits: React.FC = () => {
             key={title}
             className="card-depth overflow-hidden rounded-3xl bg-white border border-amber-100 shadow-xs"
           >
-            <img src={image} alt={alt} loading="lazy" className="w-full aspect-[16/9] object-cover select-none" />
+            {title === 'Maths & English Skills' ? (
+          <div role="img" aria-label="Sharp 3D maths and English learning artwork" className="grid aspect-[16/9] w-full grid-cols-2 overflow-hidden">
+            <div className="relative flex items-center justify-center bg-gradient-to-br from-sky-300 via-blue-400 to-indigo-500">
+              <img src={abacus3d} alt="" className="benefit-float w-3/5 max-w-[170px] drop-shadow-[0_18px_16px_rgba(30,41,59,0.35)]" />
+              <img src={inputNumbers3d} alt="" className="benefit-float-delayed absolute bottom-3 right-3 w-1/4 max-w-[72px] drop-shadow-[0_10px_10px_rgba(30,41,59,0.3)]" />
+            </div>
+            <div className="relative flex items-center justify-center bg-gradient-to-br from-rose-200 via-pink-300 to-fuchsia-400">
+              <img src={openBook3d} alt="" className="benefit-float-delayed w-3/5 max-w-[170px] drop-shadow-[0_18px_16px_rgba(80,7,36,0.3)]" />
+              <img src={pencil3d} alt="" className="benefit-float absolute bottom-3 left-3 w-1/5 max-w-[58px] drop-shadow-[0_10px_10px_rgba(80,7,36,0.3)]" />
+              <img src={books3d} alt="" className="absolute right-3 top-3 w-1/4 max-w-[72px] drop-shadow-[0_10px_10px_rgba(80,7,36,0.28)]" />
+            </div>
+          </div>
+        ) : title === 'Confidence to Learn' ? (
+          <div role="img" aria-label="Sharp 3D trophy, star and rocket confidence artwork" className="relative flex aspect-[16/9] w-full items-center justify-center overflow-hidden bg-gradient-to-br from-amber-200 via-orange-300 to-rose-400">
+            <img src={trophy3d} alt="" className="benefit-float w-2/5 max-w-[190px] drop-shadow-[0_20px_18px_rgba(124,45,18,0.35)]" />
+            <img src={star3d} alt="" className="benefit-float-delayed absolute left-5 top-4 w-1/5 max-w-[82px] drop-shadow-[0_12px_12px_rgba(124,45,18,0.3)]" />
+            <img src={rocket3d} alt="" className="benefit-float absolute bottom-3 right-5 w-1/4 max-w-[96px] drop-shadow-[0_14px_14px_rgba(124,45,18,0.32)]" />
+            <img src={graduationCap3d} alt="" className="absolute bottom-3 left-5 w-1/4 max-w-[92px] drop-shadow-[0_12px_12px_rgba(124,45,18,0.3)]" />
+          </div>
+        ) : (
+          <img src={image} alt={alt} referrerPolicy="no-referrer" loading="lazy" className="aspect-[16/9] w-full object-cover" />
+        )}
             <div className="p-5">
               <h3 className="font-display font-bold text-lg text-[#17365D] leading-snug">{title}</h3>
               <p className="mt-1 text-sm text-slate-600 leading-relaxed">{desc}</p>
