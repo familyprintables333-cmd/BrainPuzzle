@@ -196,7 +196,7 @@ export const CrosswordGame: React.FC<CrosswordGameProps> = ({
         text: 'Awesome! Every word is spelled right!',
       });
       const penalty = Math.max(0, attemptsUsed - 1) + hintCount;
-      const stars = penalty === 0 ? 3 : penalty <= 2 ? 2 : 1;
+      const stars = penalty === 0 ? 3 : 1;
       onComplete(stars);
     },
     [onComplete, soundEnabled]

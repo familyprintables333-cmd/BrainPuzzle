@@ -159,7 +159,7 @@ export const CROSSWORD_PUZZLES: Record<DifficultyLevel, CrosswordPuzzleData[]> =
       { word: 'BLUE', dir: 'down', r: 0, c: 2, clue: 'Colour of the clear daytime sky and sea', pictureType: 'color', pictureValue: '#38bdf8' },
       { word: 'PINK', dir: 'down', r: 1, c: 4, clue: 'Light rosy colour like cotton candy', pictureType: 'color', pictureValue: '#f472b6' },
       { word: 'GREEN', dir: 'across', r: 3, c: 0, clue: 'Colour of fresh grass and tree leaves', pictureType: 'color', pictureValue: '#22c55e' },
-      { word: 'RED', dir: 'down', r: 3, c: 1, clue: 'Colour of strawberries and fire trucks', pictureType: 'color', pictureValue: '#ef4444' },
+      { word: 'RED', dir: 'down', r: 3, c: 1, clue: 'Colour of strawfruits and fire trucks', pictureType: 'color', pictureValue: '#ef4444' },
     ]),
   ],
 
@@ -202,7 +202,7 @@ export const CROSSWORD_PUZZLES: Record<DifficultyLevel, CrosswordPuzzleData[]> =
     // 6. Forest Walk (5x6)
     buildPuzzle('crossword-intermediate-6', 'Forest Walk', 'Discover woodland friends and treasures', [
       { word: 'DEER', dir: 'down', r: 0, c: 3, clue: 'Gentle woodland animal with slender legs', pictureType: 'emoji', pictureValue: '🦌' },
-      { word: 'BEAR', dir: 'down', r: 1, c: 0, clue: 'Big furry forest animal that loves berries', pictureType: '3d', pictureValue: 'bear' },
+      { word: 'BEAR', dir: 'down', r: 1, c: 0, clue: 'Big furry forest animal that loves fruits', pictureType: '3d', pictureValue: 'bear' },
       { word: 'LEAF', dir: 'across', r: 1, c: 2, clue: 'Green flutter on a summer branch', pictureType: 'emoji', pictureValue: '🍃' },
       { word: 'ACORN', dir: 'across', r: 3, c: 0, clue: 'Little nut with a cap from an oak tree', pictureType: 'emoji', pictureValue: '🌰' },
     ]),

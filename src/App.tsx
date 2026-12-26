@@ -775,7 +775,7 @@ export default function App() {
           })}
         </div>
       </nav>
-      <AppOpenAd isOnline={isOnline} />
+      
     </div>
   );
 }

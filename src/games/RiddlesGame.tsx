@@ -66,7 +66,7 @@ export const RiddlesGame: React.FC<RiddlesGameProps> = ({
       setShowPictureHint(false);
     } else {
       soundFX.win(soundEnabled);
-      const stars = wrongAttempts === 0 ? 3 : wrongAttempts <= 2 ? 2 : 1;
+      const stars = wrongAttempts === 0 ? 3 : 1;
       onComplete(stars);
     }
   };

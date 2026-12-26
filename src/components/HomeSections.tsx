@@ -354,13 +354,13 @@ export const HomeWhyParentsLoveIt: React.FC = () => {
   const pillars = [
     {
       title: 'Safe, Calm Play',
-      desc: 'A calm, child-friendly space for kids brain games, without pop-up ads interrupting your little learner.',
+      desc: 'A calm, child-friendly space for kids brain games, with only a small banner ad interrupting your little learner.',
       Icon: ShieldCheck,
       iconClass: 'bg-sky-100 text-sky-600 border-sky-200',
     },
     {
       title: 'Works Offline',
-      desc: 'Favorite puzzles stay ready to play at home, in class, or on the go, even when Wi-Fi is out of reach.',
+      desc: 'Favourite puzzles stay ready to play at home, in class, or on the go, even when Wi-Fi is out of reach.',
       Icon: WifiOff,
       iconClass: 'bg-emerald-100 text-emerald-700 border-emerald-200',
     },
@@ -372,7 +372,7 @@ export const HomeWhyParentsLoveIt: React.FC = () => {
     },
     {
       title: 'Skills That Grow',
-      desc: 'Counting, reading, colors, logic, and memory grow step by step as children move through each level.',
+      desc: 'Counting, reading, colours, logic, and memory grow step by step as children move through each level.',
       Icon: BookOpen,
       iconClass: 'bg-yellow-100 text-amber-700 border-amber-200',
     },
@@ -492,7 +492,7 @@ export const HomeFooter: React.FC<HomeFooterProps> = ({ onNavigateTab }) => {
           alt="Zeenix Technologies"
           className="w-11 h-11 rounded-full object-cover mx-auto mb-2 shadow-xs ring-1 ring-slate-200/70 select-none"
         />
-        <div aria-label="Zeenix Technologies on social media" className="mb-3 flex flex-wrap items-center justify-center gap-3 text-slate-500"><a href="https://www.instagram.com/zeenix_technologies/" target="_blank" rel="noreferrer" aria-label="Zeenix Technologies on Instagram" title="Instagram" className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-500/50 text-inherit no-underline"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a><a href="https://www.facebook.com/profile.php?id=61597232351770" target="_blank" rel="noopener noreferrer" aria-label="Zeenix Technologies on Facebook" title="Facebook" className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-500/50"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><span aria-label="YouTube" title="YouTube" className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-500/50"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></span><span aria-label="Twitter / X" title="Twitter / X" className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-500/50"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></span></div><p className="text-xs text-slate-500 font-medium">
+        <div aria-label="Zeenix Technologies on social media" className="mb-3 flex flex-wrap items-center justify-center gap-3 text-slate-500"><a onClick={(e)=>{if(window.prompt('For grown-ups only: what is 7 + 5?')!=='12')e.preventDefault();}} href="https://www.instagram.com/zeenix_technologies/" target="_blank" rel="noreferrer" aria-label="Zeenix Technologies on Instagram" title="Instagram" className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-500/50 text-inherit no-underline"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a><a onClick={(e)=>{if(window.prompt('For grown-ups only: what is 7 + 5?')!=='12')e.preventDefault();}} href="https://www.facebook.com/profile.php?id=61597232351770" target="_blank" rel="noopener noreferrer" aria-label="Zeenix Technologies on Facebook" title="Facebook" className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-500/50"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><span aria-label="YouTube" title="YouTube" className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-500/50"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></span><span aria-label="Twitter / X" title="Twitter / X" className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-500/50"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></span></div><p className="text-xs text-slate-500 font-medium">
           © 2026 Zeenix Technologies — Innovating Beyond Limits.
         </p>
         <p className="text-[11px] text-slate-400 font-normal">

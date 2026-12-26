@@ -814,7 +814,7 @@ const RIDDLE_BANK: RiddleItem[] = [
       { label: 'Frog', illustration: 'frog' },
     ],
     answer: 'Strawberry',
-    funFact: 'Strawberries are the only fruit with tiny seeds on the outside!',
+    funFact: 'Strawfruits are the only fruit with tiny seeds on the outside!',
   },
   {
     id: 'rb-18',
@@ -1024,7 +1024,7 @@ const RIDDLE_BANK: RiddleItem[] = [
   {
     id: 'rb-32',
     question: 'We grow together in a purple bunch on sunny wooden vines. What are we?',
-    hintText: 'Tiny round berries packed in clusters!',
+    hintText: 'Tiny round fruits packed in clusters!',
     hintIllustration: 'grapes',
     choices: [
       { label: 'Cherry', illustration: 'cherry' },
@@ -1222,7 +1222,7 @@ const RIDDLE_BANK: RiddleItem[] = [
       { label: 'Pear', illustration: 'pear' },
     ],
     answer: 'Pineapple',
-    funFact: 'A pineapple actually grows as dozens of tiny berries joined together!',
+    funFact: 'A pineapple actually grows as dozens of tiny fruits joined together!',
   },
   {
     id: 'rb-66',
@@ -1563,7 +1563,7 @@ const RIDDLE_BANK: RiddleItem[] = [
   {
     id: 'rb-59',
     question: 'We hang as a glossy red pair on a green stem and make great cupcake toppers. What are we?',
-    hintText: 'Two small bright red berries joined together!',
+    hintText: 'Two small bright red fruits joined together!',
     hintIllustration: 'cherry',
     choices: [
       { label: 'Cherry', illustration: 'cherry' },
@@ -1897,7 +1897,7 @@ export interface OddOneOutRound {
 const ODD_BANK: OddOneOutRound[] = [
   // Pack 0
   { id: 'ob-01', prompt: 'Spot the item that is NOT a fruit!', items: [{ label: 'Apple', illustration: 'apple' }, { label: 'Banana', illustration: 'banana' }, { label: 'Car', illustration: 'car' }, { label: 'Grapes', illustration: 'grapes' }], oddIndex: 2, explanation: 'A car has wheels — the other three are sweet fruits!' },
-  { id: 'ob-02', prompt: 'Spot the one that does NOT belong with these berries!', items: [{ label: 'Strawberry', illustration: 'strawberry' }, { label: 'Cherry', illustration: 'cherry' }, { label: 'Watermelon', illustration: 'watermelon' }, { label: 'Drum', illustration: 'drum' }], oddIndex: 3, explanation: 'A drum is a musical instrument, not a yummy fruit!' },
+  { id: 'ob-02', prompt: 'Spot the one that does NOT belong with these fruits!', items: [{ label: 'Strawberry', illustration: 'strawberry' }, { label: 'Cherry', illustration: 'cherry' }, { label: 'Watermelon', illustration: 'watermelon' }, { label: 'Drum', illustration: 'drum' }], oddIndex: 3, explanation: 'A drum is a musical instrument, not a yummy fruit!' },
   // Pack 1
   { id: 'ob-03', prompt: 'Spot the friend that does NOT fly!', items: [{ label: 'Bird', illustration: 'bird' }, { label: 'Butterfly', illustration: 'butterfly' }, { label: 'Cow', illustration: 'cow' }, { label: 'Owl', illustration: 'owl' }], oddIndex: 2, explanation: 'Cows walk on the meadow — birds, owls, and butterflies have wings!' },
   { id: 'ob-04', prompt: 'Spot what does NOT travel on roads!', items: [{ label: 'Car', illustration: 'car' }, { label: 'Bus', illustration: 'bus' }, { label: 'Fire Truck', illustration: 'fire_truck' }, { label: 'Boat', illustration: 'boat' }], oddIndex: 3, explanation: 'Boats float on water while the rest drive on roads!' },
@@ -1946,7 +1946,7 @@ const ODD_BANK: OddOneOutRound[] = [
   { id: 'ob-37', prompt: 'Spot the one that does NOT wear a tall pointy shape!', items: [{ label: 'Castle', illustration: 'castle' }, { label: 'Rocket', illustration: 'rocket' }, { label: 'Carrot', illustration: 'carrot' }, { label: 'Watermelon', illustration: 'watermelon' }], oddIndex: 3, explanation: 'Watermelon is plump and oval — castle spires, rockets, and carrots taper to points!' },
   { id: 'ob-38', prompt: 'Spot the one that does NOT belong at a birthday party!', items: [{ label: 'Cake', illustration: 'cake' }, { label: 'Balloon', illustration: 'balloon' }, { label: 'Crown', illustration: 'crown' }, { label: 'Snail', illustration: 'snail' }], oddIndex: 3, explanation: 'Garden snails nap under leaves rather than at birthday parties!' },
   { id: 'ob-39', prompt: 'Spot what is NOT powered by wind!', items: [{ label: 'Kite', illustration: 'kite' }, { label: 'Sailboat', illustration: 'sailboat' }, { label: 'Balloon', illustration: 'balloon' }, { label: 'Train', illustration: 'train' }], oddIndex: 3, explanation: 'Trains chug along steel tracks on engines rather than riding wind!' },
-  { id: 'ob-40', prompt: 'Spot the fruit that grows UNDER a bush/vine on the ground, not high on a tree!', items: [{ label: 'Apple', illustration: 'apple' }, { label: 'Pear', illustration: 'pear' }, { label: 'Orange', illustration: 'orange' }, { label: 'Strawberry', illustration: 'strawberry' }], oddIndex: 3, explanation: 'Strawberries hug low ground bushes while apples, pears, and oranges hang on trees!' },
+  { id: 'ob-40', prompt: 'Spot the fruit that grows UNDER a bush/vine on the ground, not high on a tree!', items: [{ label: 'Apple', illustration: 'apple' }, { label: 'Pear', illustration: 'pear' }, { label: 'Orange', illustration: 'orange' }, { label: 'Strawberry', illustration: 'strawberry' }], oddIndex: 3, explanation: 'Strawfruits hug low ground bushes while apples, pears, and oranges hang on trees!' },
   // New Intermediate Packs 20..24 (ob-61..ob-70)
   { id: 'ob-61', prompt: 'Spot the item that is NOT a juicy fruit!', items: [{ label: 'Pineapple', illustration: 'pineapple' }, { label: 'Avocado', illustration: 'avocado' }, { label: 'Plum', illustration: 'plum' }, { label: 'Tractor', illustration: 'tractor' }], oddIndex: 3, explanation: 'Tractors drive farm fields — pineapple, avocado, and plum are fruits!' },
   { id: 'ob-62', prompt: 'Spot what does NOT live under the ocean!', items: [{ label: 'Whale', illustration: 'whale' }, { label: 'Crab', illustration: 'crab' }, { label: 'Seahorse', illustration: 'seahorse' }, { label: 'Koala', illustration: 'koala' }], oddIndex: 3, explanation: 'Koalas sleep in tall gum trees, while whales, crabs, and seahorses love ocean water!' },
@@ -2206,7 +2206,7 @@ export interface StoryDeck {
 export const STORY_DECKS: StoryDeck[] = [
   // Basic 0..9
   {
-    title: 'Ice Cream Cart Treat',
+    title: 'Cupcake Park Treat Treat',
     opener: 'On a warm sunny afternoon, Maya spotted the pastel ice cream cart.',
     ending: 'Everyone licked happy cones under the shady park oak!',
     cards: [
@@ -2267,7 +2267,7 @@ export const STORY_DECKS: StoryDeck[] = [
       { id: 'st4-3', title: 'Snail', illustration: 'snail', sentence: 'A tiny spiral snail explored a mossy stepping stone.' },
       { id: 'st4-4', title: 'Bird', illustration: 'bird', sentence: 'A cheerful songbird perched beside the splashing water.' },
       { id: 'st4-5', title: 'Sun', illustration: 'sun', sentence: 'Golden light shimmered through the glass roof.' },
-      { id: 'st4-6', title: 'Strawberry', illustration: 'strawberry', sentence: 'Wild red berries ripened along the border path.' },
+      { id: 'st4-6', title: 'Strawberry', illustration: 'strawberry', sentence: 'Wild red fruits ripened along the border path.' },
     ],
   },
   {
@@ -2279,7 +2279,7 @@ export const STORY_DECKS: StoryDeck[] = [
       { id: 'st5-2', title: 'Mushroom', illustration: 'mushroom', sentence: 'Spotted forest mushrooms sprouted beside mossy roots.' },
       { id: 'st5-3', title: 'Fox', illustration: 'fox', sentence: 'A friendly fox trotted down the leafy forest trail.' },
       { id: 'st5-4', title: 'Owl', illustration: 'owl', sentence: 'A wise owl blinked softly from a high branch.' },
-      { id: 'st5-5', title: 'Bear', illustration: 'bear', sentence: 'A sleepy brown bear gathered berries before winter.' },
+      { id: 'st5-5', title: 'Bear', illustration: 'bear', sentence: 'A sleepy brown bear gathered fruits before winter.' },
       { id: 'st5-6', title: 'Book', illustration: 'book', sentence: 'Warm stories awaited indoors by the window.' },
     ],
   },
@@ -2476,7 +2476,7 @@ export const STORY_DECKS: StoryDeck[] = [
       { id: 'st30-1', title: 'Croissant', illustration: 'croissant', sentence: 'Warm golden croissants cooled on a wooden tray.' },
       { id: 'st30-2', title: 'Milk', illustration: 'milk', sentence: 'Tall glasses of fresh milk stood ready beside plates.' },
       { id: 'st30-3', title: 'Squirrel', illustration: 'squirrel', sentence: 'Our helpful baker squirrel dusted sugar lightly.' },
-      { id: 'st30-4', title: 'Strawberry', illustration: 'strawberry', sentence: 'Bright red berries topped every sweet plate.' },
+      { id: 'st30-4', title: 'Strawberry', illustration: 'strawberry', sentence: 'Bright red fruits topped every sweet plate.' },
       { id: 'st30-5', title: 'Cupcake', illustration: 'cupcake', sentence: 'Swirly frosted cupcakes winked from the window shelf.' },
       { id: 'st30-6', title: 'Bird', illustration: 'bird', sentence: 'Songbirds hummed cheerfully outside the treehouse door.' },
     ],
@@ -2647,7 +2647,7 @@ export const STORY_DECKS: StoryDeck[] = [
       { id: 'st28-1', title: 'Tree', illustration: 'tree', sentence: 'Sturdy oak branches held the cozy rope ladder.' },
       { id: 'st28-2', title: 'Book', illustration: 'book', sentence: 'Secret adventure journals sat piled on wooden cushions.' },
       { id: 'st28-3', title: 'Owl', illustration: 'owl', sentence: 'Our friendly owl neighbour hooted good evening.' },
-      { id: 'st28-4', title: 'Cherry', illustration: 'cherry', sentence: 'Sweet cherries and berries filled the snack tin.' },
+      { id: 'st28-4', title: 'Cherry', illustration: 'cherry', sentence: 'Sweet cherries and fruits filled the snack tin.' },
       { id: 'st28-5', title: 'Castle', illustration: 'castle', sentence: 'Distant lights twinkled like a fairytale castle.' },
       { id: 'st28-6', title: 'Moon', illustration: 'moon', sentence: 'Gentle silver moonlight peeked through the doorway.' },
     ],
@@ -2865,7 +2865,7 @@ export const RECOGNIZE_PACKS: RecognizeItem[][] = [
   // 7: Juicy Berry Harvest
   [
     { id: 'rec7-1', name: 'Watermelon', illustration: 'watermelon', clue: 'Big green-striped summer fruit full of pink juice.' },
-    { id: 'rec7-2', name: 'Grapes', illustration: 'grapes', clue: 'Sweet round purple berries clustered on vines.' },
+    { id: 'rec7-2', name: 'Grapes', illustration: 'grapes', clue: 'Sweet round purple fruits clustered on vines.' },
     { id: 'rec7-3', name: 'Pear', illustration: 'pear', clue: 'Bell-shaped golden green orchard fruit.' },
     { id: 'rec7-4', name: 'Carrot', illustration: 'carrot', clue: 'Crisp orange root vegetable loved by bunnies!' },
   ],
@@ -2901,7 +2901,7 @@ export const RECOGNIZE_PACKS: RecognizeItem[][] = [
   ],
   // 12: Woodland Neighbours
   [
-    { id: 'rec12-1', name: 'Bear', illustration: 'bear', clue: 'Fuzzy forest bear who loves sweet berries and naps.' },
+    { id: 'rec12-1', name: 'Bear', illustration: 'bear', clue: 'Fuzzy forest bear who loves sweet fruits and naps.' },
     { id: 'rec12-2', name: 'Fox', illustration: 'fox', clue: 'Quick orange woodland friend with a fluffy tail.' },
     { id: 'rec12-3', name: 'Owl', illustration: 'owl', clue: 'Nocturnal forest bird watching from oak hollows.', soundText: 'Hoo, hooo!' },
     { id: 'rec12-4', name: 'Panda', illustration: 'panda', clue: 'Gentle black-and-white bear munching fresh bamboo.' },
@@ -3025,7 +3025,7 @@ export const RECOGNIZE_PACKS: RecognizeItem[][] = [
     { id: 'rec24-1', name: 'Tree', illustration: 'tree', clue: 'Produces fresh oxygen and deep cool shade.' },
     { id: 'rec24-2', name: 'Mushroom', illustration: 'mushroom', clue: 'Forest decomposer spreading tiny microscopic spores.' },
     { id: 'rec24-3', name: 'Strawberry', illustration: 'strawberry', clue: 'Fragrant garden fruit dotted with outer seeds.' },
-    { id: 'rec24-4', name: 'Grapes', illustration: 'grapes', clue: 'Vine berries ripening in sunny summer clusters.' },
+    { id: 'rec24-4', name: 'Grapes', illustration: 'grapes', clue: 'Vine fruits ripening in sunny summer clusters.' },
   ],
   // 25: City Rescue & Transit
   [

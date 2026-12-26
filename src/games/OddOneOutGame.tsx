@@ -69,7 +69,7 @@ export const OddOneOutGame: React.FC<OddOneOutGameProps> = ({
       setEliminatedIdx(null);
     } else {
       soundFX.win(soundEnabled);
-      const stars = mistakes === 0 ? 3 : mistakes <= 2 ? 2 : 1;
+      const stars = mistakes === 0 ? 3 : 1;
       onComplete(stars);
     }
   };

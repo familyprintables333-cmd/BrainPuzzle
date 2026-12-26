@@ -90,27 +90,27 @@ export const PrivacyPolicyPage: React.FC<PageProps> = ({ onBack }) => (
           <ShieldCheck className="w-7 h-7" />
         </div>
         <div>
-          <h2 className="font-display font-bold text-xl sm:text-2xl text-slate-900">Zero Data Collected</h2>
-          <p className="text-xs sm:text-sm font-semibold text-emerald-700">COPPA compliant · Safe for kids and classrooms</p>
+          <h2 className="font-display font-bold text-xl sm:text-2xl text-slate-900">What Is Stored on This Device</h2>
+          <p className="text-xs sm:text-sm font-semibold text-emerald-700">Information for parents and guardians · Safe for kids and classrooms</p>
         </div>
       </div>
 
       <div className="space-y-3.5 text-sm sm:text-base text-slate-700 leading-relaxed font-medium">
         <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/70">
           <p className="font-bold text-slate-900 mb-0.5">No Accounts or Sign-Up</p>
-          <p className="text-sm text-slate-600">Brain Puzzle never asks for email addresses, passwords, phone numbers, real photos, or locations.</p>
+          <p className="text-sm text-slate-600">Brain Puzzle has no accounts and never asks for email addresses, passwords, phone numbers, real photos, or precise location. A parent or guardian may enter a first name or nickname and age range for the local child profile; this is optional and is not sent to us.</p>
         </div>
         <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/70">
           <p className="font-bold text-slate-900 mb-0.5">Saved Only on Your Device</p>
-          <p className="text-sm text-slate-600">Your child&apos;s first name, age, chosen 3D avatar, stars, rank badges, unlocked stickers, and sound preferences are stored strictly on this device only.</p>
+          <p className="text-sm text-slate-600">Profile name or nickname, age range, avatar, stars, badges, stickers, progress and sound preferences are stored only in this browser or device storage. They stay there until a parent deletes them by using reset or clear-data controls where available, or by clearing the browser or app data. We do not receive or retain this information on our servers.</p>
         </div>
         <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/70">
-          <p className="font-bold text-slate-900 mb-0.5">Microphone Use (Optional)</p>
-          <p className="text-sm text-slate-600">In the Picture Story Builder, if you choose &ldquo;Tell your story&rdquo; and allow microphone access, your voice stays strictly inside your own browser session to play back to you and is never uploaded or stored on any server.</p>
+          <p className="font-bold text-slate-900 mb-0.5">No Microphone Use</p>
+          <p className="text-sm text-slate-600">Brain Puzzle does not request or use microphone access. Picture Story Builder uses picture choices only, and children can tell the story in their own words without recording.</p>
         </div>
         <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/70">
-          <p className="font-bold text-slate-900 mb-0.5">Kid-Safe Advertising</p>
-          <p className="text-sm text-slate-600">When offline, no ads are ever shown. When online, only child-safe AdMob banner ads and optional short rewarded hint ads appear—never full-screen interstitials, never App Open ads, and never interrupting play.</p>
+          <p className="font-bold text-slate-900 mb-0.5">Advertising and Third Parties</p>
+          <p className="text-sm text-slate-600">When offline, no ads are shown. When online, Brain Puzzle shows only a small banner or footer ad. There are no app-open, interstitial, pop-up, or rewarded ads, and hints are free. Ads are provided through Google advertising services such as AdSense or AdMob, which may process device information, approximate location derived from IP address, and ad interaction data under Google policies. External social links are behind a parental gate.</p>
         </div>
       </div>
     </div>

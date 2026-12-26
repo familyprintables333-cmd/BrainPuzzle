@@ -260,7 +260,7 @@ export const StoryBuilderGame: React.FC<StoryBuilderGameProps> = ({
           ) : (
             <div className="rounded-2xl bg-yellow-100 border-2 border-yellow-400 p-4 text-center space-y-3">
               <p className="text-base font-bold text-slate-900">
-                Tell your story out loud! Look at your pictures and use your big storyteller voice.
+                Tell your story in your own words! Look at your pictures and use your big storyteller voice.
               </p>
               <button
                 type="button"

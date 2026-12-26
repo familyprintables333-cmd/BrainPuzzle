@@ -117,7 +117,7 @@ export const RecognizeGame: React.FC<RecognizeGameProps> = ({
       setPickedSound(null);
     } else {
       soundFX.win(soundEnabled);
-      const stars = mistakes === 0 ? 3 : mistakes <= 2 ? 2 : 1;
+      const stars = mistakes === 0 ? 3 : 1;
       onComplete(stars);
     }
   };

@@ -239,7 +239,7 @@ export const JigsawGame: React.FC<JigsawGameProps> = ({
                   style={getBgStyle(placedPieceId)}
                 />
               ) : (
-                <span className="text-sm font-bold text-slate-400 tabular-nums">{slotIdx + 1}</span>
+                
               )}
             </button>
           );

@@ -78,7 +78,7 @@ export const MemoryGame: React.FC<MemoryGameProps> = ({
     if (pairCount > 0 && matchedPairs === pairCount && !completedRef.current) {
       completedRef.current = true;
       soundFX.win(soundEnabled);
-      const stars = moves <= pairCount + 4 ? 3 : moves <= pairCount * 2 ? 2 : 1;
+      const stars = moves <= pairCount ? 3 : 1;
       const timer = window.setTimeout(() => onComplete(stars), 450);
       return () => window.clearTimeout(timer);
     }

@@ -48,29 +48,29 @@ const MATHS_QUESTIONS_BY_LEVEL: Record<DifficultyLevel, QuestionItem[]> = {
       explanation: 'There are 5 bright shining stars!',
     },
     {
-      prompt: 'Count the 3D strawberries and find number four:',
+      prompt: 'Count the 3D strawfruits and find number four:',
       visual: { type: 'repeat', item: 'strawberry', count: 4 },
       options: ['2', '4', '6', '8'],
       correctIndex: 1,
-      explanation: 'You found number 4 with 4 sweet strawberries!',
+      explanation: 'You found number 4 with 4 sweet strawfruits!',
     },
     {
       prompt: 'Count the 3D balloons and find number seven:',
       visual: { type: 'repeat', item: 'balloon', count: 7 },
       options: ['7', '5', '3', '9'],
       correctIndex: 0,
-      explanation: 'You found number 7 with 7 cheerful balloons!',
+      explanation: 'You found number 7 with 7 cheerful hot-air balloons!',
     },
     {
       prompt: 'What number comes next? 1, 2, 3, _',
-      visual: { type: 'repeat', item: 'duck', count: 3 },
+      visual: { type: 'repeat', item: 'duck', count: 4 },
       options: ['3', '4', '5', '6'],
       correctIndex: 1,
-      explanation: '1, 2, 3, 4! Four little ducks!',
+      explanation: '1, 2, 3, 4! Next is 4: 1, 2, 3, 4!',
     },
     {
       prompt: 'What number comes next? 5, 6, 7, _',
-      visual: { type: 'repeat', item: 'turtle', count: 5 },
+      visual: { type: 'repeat', item: 'turtle', count: 8 },
       options: ['7', '8', '9', '10'],
       correctIndex: 1,
       explanation: '5, 6, 7, 8! Eight turtles!',
@@ -97,11 +97,11 @@ const MATHS_QUESTIONS_BY_LEVEL: Record<DifficultyLevel, QuestionItem[]> = {
       explanation: 'Number 3 matches the group with 3 apples!',
     },
     {
-      prompt: 'Which shape has 3 sides?',
+      prompt: 'Count the sides of the shape',
       visual: { type: 'single', item: 'castle' },
-      options: ['Square', 'Circle', 'Triangle', 'Rectangle'],
+      options: ['Square', 'Circle', 'Count the sides', 'Rectangle'],
       correctIndex: 2,
-      explanation: 'A Triangle has 3 sides and 3 corners!',
+      explanation: 'A Count the sides has 3 sides and 3 corners!',
     },
   ],
   intermediate: [
@@ -114,7 +114,7 @@ const MATHS_QUESTIONS_BY_LEVEL: Record<DifficultyLevel, QuestionItem[]> = {
     },
     {
       prompt: 'What is 12 - 5 = ?',
-      visual: { type: 'repeat', item: 'clownfish', count: 7 },
+      visual: { type: 'repeat', item: 'clownfish', count: 12 },
       options: ['6', '7', '8', '9'],
       correctIndex: 1,
       explanation: '12 - 5 = 7 swimming fish!',
@@ -142,7 +142,7 @@ const MATHS_QUESTIONS_BY_LEVEL: Record<DifficultyLevel, QuestionItem[]> = {
     },
     {
       prompt: 'True or False: 15 is greater than 12',
-      visual: { type: 'compare', item: 'book', count: 5, countB: 2, labelA: '15 Books', labelB: '12 Books' },
+      visual: { type: 'compare', item: 'book', count: 15, countB: 12, labelA: '15 Books', labelB: '12 Books' },
       options: ['True', 'False'],
       correctIndex: 0,
       explanation: 'True! 15 is indeed greater than 12.',
@@ -156,7 +156,7 @@ const MATHS_QUESTIONS_BY_LEVEL: Record<DifficultyLevel, QuestionItem[]> = {
     },
     {
       prompt: 'What is 15 - 6 = ?',
-      visual: { type: 'repeat', item: 'sailboat', count: 9 },
+      visual: { type: 'repeat', item: 'sailboat', count: 15 },
       options: ['8', '9', '10', '7'],
       correctIndex: 1,
       explanation: '15 - 6 = 9 sailboats left!',
@@ -170,7 +170,7 @@ const MATHS_QUESTIONS_BY_LEVEL: Record<DifficultyLevel, QuestionItem[]> = {
     },
     {
       prompt: 'What time is shown when the clock points to 3?',
-      visual: { type: 'single', item: 'sun' },
+      visual: { type: 'single', item: 'clock' },
       options: ['3 o\'clock', '6 o\'clock', '12 o\'clock', '9 o\'clock'],
       correctIndex: 0,
       explanation: 'It is 3 o\'clock!',
@@ -184,7 +184,7 @@ const MATHS_QUESTIONS_BY_LEVEL: Record<DifficultyLevel, QuestionItem[]> = {
     },
     {
       prompt: 'What is 14 - 6 = ?',
-      visual: { type: 'repeat', item: 'crab', count: 8 },
+      visual: { type: 'repeat', item: 'crab', count: 14 },
       options: ['7', '8', '9', '6'],
       correctIndex: 1,
       explanation: '14 - 6 = 8 little beach crabs!',
@@ -263,14 +263,14 @@ const MATHS_QUESTIONS_BY_LEVEL: Record<DifficultyLevel, QuestionItem[]> = {
     },
     {
       prompt: 'What is half of 8 apples? (8 ÷ 2)',
-      visual: { type: 'compare', item: 'apple', count: 4, countB: 4, labelA: 'Half (4)', labelB: 'Half (4)' },
+      visual: { type: 'compare', item: 'apple', count: 4, countB: 4, labelA: 'Half', labelB: 'Half' },
       options: ['3', '4', '5', '2'],
       correctIndex: 1,
       explanation: 'Half of 8 is 4 apples!',
     },
     {
       prompt: 'What is a quarter of 12 stars? (12 ÷ 4)',
-      visual: { type: 'repeat', item: 'star', count: 3 },
+      visual: { type: 'repeat', item: 'star', count: 12 },
       options: ['2', '3', '4', '6'],
       correctIndex: 1,
       explanation: 'A quarter of 12 is 3 stars!',
@@ -312,7 +312,7 @@ const MATHS_QUESTIONS_BY_LEVEL: Record<DifficultyLevel, QuestionItem[]> = {
     },
     {
       prompt: 'Share 18 shells equally among 3 kids (18 ÷ 3) = ?',
-      visual: { type: 'repeat', item: 'submarine', count: 6 },
+      visual: { type: 'repeat', item: 'shell', count: 18 },
       options: ['5', '6', '7', '9'],
       correctIndex: 1,
       explanation: '18 ÷ 3 = 6 shells for each child!',
@@ -326,7 +326,7 @@ const MATHS_QUESTIONS_BY_LEVEL: Record<DifficultyLevel, QuestionItem[]> = {
     },
     {
       prompt: 'How many sides does a pentagon have?',
-      visual: { type: 'single', item: 'flamingo' },
+      visual: { type: 'single', item: 'pentagon' },
       options: ['4', '5', '6', '8'],
       correctIndex: 1,
       explanation: 'A pentagon always has 5 straight sides!',
@@ -340,7 +340,7 @@ const MATHS_QUESTIONS_BY_LEVEL: Record<DifficultyLevel, QuestionItem[]> = {
     },
     {
       prompt: 'What is half of 30? (30 ÷ 2)',
-      visual: { type: 'compare', item: 'whale', count: 5, countB: 5, labelA: 'Half (15)', labelB: 'Half (15)' },
+      visual: { type: 'compare', item: 'whale', count: 15, countB: 15, labelA: 'Half', labelB: 'Half' },
       options: ['12', '14', '15', '16'],
       correctIndex: 2,
       explanation: 'Half of 30 is 15!',
@@ -394,7 +394,7 @@ export const MathsGame: React.FC<MathsGameProps> = ({
 
     if (correct) {
       soundFX.win(soundEnabled);
-      const stars = attempts === 0 ? 3 : attempts === 1 ? 2 : 1;
+      const stars = attempts === 0 ? 3 : 1;
       onComplete(stars);
     } else {
       soundFX.tap(soundEnabled);

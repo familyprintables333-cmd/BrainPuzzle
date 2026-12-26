@@ -17,7 +17,6 @@ import {
 import { OfflineNoticeCard } from './OfflineNoticeCard';
 import { PuzzleVictoryModal } from './PuzzleVictoryModal';
 import { LevelCompletionModal } from './LevelCompletionModal';
-import { RewardedAdModal } from './FamilyBannerAd';
 import { JigsawGame } from '../games/JigsawGame';
 import { MemoryGame } from '../games/MemoryGame';
 import { SpotDifferenceGame } from '../games/SpotDifferenceGame';
@@ -150,13 +149,13 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
   };
 
   const handleUseHint = () => {
-    if (hintTokens > 0) {
+    if (true) {
       setNoHintsNotice(false);
       return onConsumeHint();
     }
     setNoHintsNotice(true);
     if (isOnline) {
-      setShowHintsAdModal(true);
+      handleUseHint();
     }
     return false;
   };
@@ -492,15 +491,15 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
               <div className="w-8 h-8 rounded-xl bg-amber-200/80 flex items-center justify-center shrink-0">
                 <Star className="w-4 h-4 fill-amber-500 text-amber-600" />
               </div>
-              <span>Need help? Watch a short ad to unlock 1 free hint!</span>
+              <span>Need help? Use a free hint any time!</span>
             </div>
             <button
               type="button"
-              onClick={() => setShowHintsAdModal(true)}
+              onClick={() => handleUseHint()}
               className="btn-tactile min-h-[40px] px-4 rounded-xl bg-yellow-300 text-slate-950 font-bold text-xs inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 hover:bg-yellow-200 shadow-xs"
             >
               <Gift className="w-4 h-4" />
-              <span>Watch Ad (1 Hint)</span>
+              <span>Use Free Hint</span>
             </button>
           </div>
         )}
@@ -554,16 +553,7 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
         }}
       />
 
-      <RewardedAdModal
-        open={showHintsAdModal}
-        rewardTitle="1 Free Hint"
-        onComplete={() => {
-          onAddHints(1);
-          setNoHintsNotice(false);
-          setShowHintsAdModal(false);
-        }}
-        onCancel={() => setShowHintsAdModal(false)}
-      />
+      
     </div>
   );
 };

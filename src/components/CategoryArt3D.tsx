@@ -69,7 +69,7 @@ const ART: Record<string, { bg: string; items: string[] }> = {
 };
 const FALLBACK = { bg: 'from-sky-200 via-cyan-300 to-blue-400', items: [star, rocket, trophy, rainbow] };
 export default function CategoryArt3D({ category, title, variant = 0, className = '' }: { category: string; title?: string; variant?: number; className?: string }) {
-  const art = ART[category] ?? FALLBACK;
+  const art = title?.startsWith('Picture Match') ? { bg: 'from-rose-200 via-pink-300 to-fuchsia-400', items: [apple, letters, books, pencil] } : (ART[category] ?? FALLBACK);
   const items = art.items.map((_, i) => art.items[(i + Math.abs(variant)) % art.items.length]);
   return (
     <div role="img" aria-label={title || category} className={`relative flex items-center justify-center overflow-hidden bg-gradient-to-br ${art.bg} ${className}`}>

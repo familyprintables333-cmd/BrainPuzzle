@@ -116,7 +116,7 @@ export const EnglishGame: React.FC<EnglishGameProps> = ({
 
     if (correct) {
       soundFX.win(soundEnabled);
-      const stars = attempts === 0 ? 3 : attempts === 1 ? 2 : 1;
+      const stars = attempts === 0 ? 3 : 1;
       onComplete(stars);
     } else {
       soundFX.tap(soundEnabled);

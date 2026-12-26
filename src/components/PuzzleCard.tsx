@@ -121,7 +121,7 @@ export const PuzzleCard: React.FC<PuzzleCardProps> = ({
 
             {isCompleted ? (
               <span className="inline-flex items-center gap-1.5 shrink-0">
-                <span className="text-amber-500 text-sm leading-none tracking-tight" aria-label="3 stars earned">★★★</span>
+                <span className="text-amber-500 text-sm leading-none tracking-tight" aria-label={`${earnedStars} stars earned`}>{'★'.repeat(earnedStars)}{'☆'.repeat(3-earnedStars)}</span>
                 <span className="text-emerald-500 text-sm font-black leading-none tracking-[-0.18em]" aria-label="Completed">✓✓</span>
               </span>
             ) : (
