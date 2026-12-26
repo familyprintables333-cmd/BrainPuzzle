@@ -1,3 +1,11 @@
+import dogImg from '../assets/images/art3d/dog.png';
+import rainbowImg from '../assets/images/art3d/rainbow.png';
+import rocketImg from '../assets/images/art3d/rocket.png';
+import owlImg from '../assets/images/art3d/owl.png';
+import frogImg from '../assets/images/art3d/frog.png';
+import butterflyImg from '../assets/images/art3d/butterfly.png';
+import turtleImg from '../assets/images/art3d/turtle.png';
+import lionImg from '../assets/images/art3d/lion.png';
 import {
   CategoryMeta,
   DifficultyLevel,
@@ -169,42 +177,15 @@ export const RANK_BADGES: RankBadgeItem[] = [
 ];
 
 // Dedicated 3D scenes used ONLY for Sticker Rewards (zero overlap with categories or puzzles)
-export const STICKER_REWARDS: StickerItem[] = [
-  {
-    id: 'sticker-reef',
-    name: 'Coral Reef Diver',
-    sceneImage: '/src/assets/images/scene_3d_ocean_reef_1796990212789.jpg',
-    requiredStars: 3,
-    color: '#38BDF8',
-  },
-  {
-    id: 'sticker-rocket',
-    name: 'Astro Explorer',
-    sceneImage: '/src/assets/images/scene_3d_space_rocket_1796990213291.jpg',
-    requiredStars: 15,
-    color: '#60A5FA',
-  },
-  {
-    id: 'sticker-garden',
-    name: 'Rainbow Meadow',
-    sceneImage: '/src/assets/images/scene_3d_garden_butterfly_1796990213994.jpg',
-    requiredStars: 45,
-    color: '#4ADE80',
-  },
-  {
-    id: 'sticker-farm',
-    name: 'Sunny Barn Buddy',
-    sceneImage: '/src/assets/images/scene_3d_farm_friends_1796990215108.jpg',
-    requiredStars: 90,
-    color: '#FACC15',
-  },
-  {
-    id: 'sticker-playroom',
-    name: 'Cozy Playroom Star',
-    sceneImage: '/src/assets/images/scene_3d_cozy_playroom_1796990215748.jpg',
-    requiredStars: 150,
-    color: '#FF6B6B',
-  },
+export const STICKER_REWARDS: StickerReward[] = [
+  { id: 'sticker-puppy', name: 'Happy Puppy', requiredStars: 1, sceneImage: dogImg },
+  { id: 'sticker-rainbow', name: 'Rainbow Friend', requiredStars: 5, sceneImage: rainbowImg },
+  { id: 'sticker-rocket', name: 'Rocket Explorer', requiredStars: 10, sceneImage: rocketImg },
+  { id: 'sticker-owl', name: 'Wise Owl', requiredStars: 20, sceneImage: owlImg },
+  { id: 'sticker-frog', name: 'Hoppy Frog', requiredStars: 35, sceneImage: frogImg },
+  { id: 'sticker-butterfly', name: 'Butterfly Buddy', requiredStars: 50, sceneImage: butterflyImg },
+  { id: 'sticker-turtle', name: 'Friendly Turtle', requiredStars: 75, sceneImage: turtleImg },
+  { id: 'sticker-lion', name: 'Brave Lion', requiredStars: 100, sceneImage: lionImg },
 ];
 
 interface PackEntry {

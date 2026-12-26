@@ -178,62 +178,7 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = ({
         </div>
       </section>
 
-      {/* Sticker Book Shelf */}
-      <section className="card-depth rounded-3xl bg-gradient-to-br from-amber-50/70 via-white to-yellow-50/60 border border-amber-200/80 p-5 sm:p-6 space-y-4 shadow-sm">
-        <div className="flex items-center justify-between">
-          <div className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-xl bg-amber-200/80 text-amber-800 flex items-center justify-center shrink-0">
-              <Award className="w-5 h-5 fill-amber-400" />
-            </div>
-            <h2 className="font-display font-bold text-lg sm:text-xl text-slate-900">My 3D Sticker Book</h2>
-          </div>
-          <span className="text-sm font-display font-bold text-amber-950 bg-amber-100 border border-amber-300/80 px-3.5 py-1 rounded-xl shadow-xs tabular-nums">
-            {totalStars} ★ Stars
-          </span>
-        </div>
-
-        <div className="grid grid-cols-2 sm:grid-cols-5 gap-3.5">
-          {STICKER_REWARDS.map((sticker) => {
-            const unlocked = totalStars >= sticker.requiredStars;
-            return (
-              <div
-                key={sticker.id}
-                className={`rounded-2xl p-3 flex flex-col items-center text-center border transition-all ${
-                  unlocked
-                    ? 'bg-white border-amber-200 shadow-xs hover:shadow-md'
-                    : 'bg-white/50 border-dashed border-amber-200/80 opacity-70'
-                }`}
-              >
-                <div className="relative w-16 h-16 rounded-2xl overflow-hidden bg-slate-100 flex items-center justify-center ring-1 ring-black/5 shadow-inner">
-                  <img
-                    src={sticker.sceneImage}
-                    alt={sticker.name}
-                    className={`w-full h-full object-cover transition-all ${
-                      unlocked ? '' : 'grayscale brightness-50 opacity-50'
-                    }`}
-                  />
-                  {!unlocked && (
-                    <span className="absolute inset-0 flex items-center justify-center bg-black/20">
-                      <span className="w-7 h-7 rounded-full bg-white/95 flex items-center justify-center shadow-xs">
-                        <Lock className="w-3.5 h-3.5 text-slate-600" />
-                      </span>
-                    </span>
-                  )}
-                </div>
-                <span className="font-display font-bold mt-2.5 text-xs text-slate-900 leading-snug">
-                  {sticker.name}
-                </span>
-                {!unlocked && (
-                  <span className="mt-1 text-[11px] font-bold text-amber-800 tabular-nums bg-amber-100/80 px-2 py-0.5 rounded-md">
-                    {sticker.requiredStars} ★ unlock
-                  </span>
-                )}
-              </div>
-            );
-          })}
-        </div>
-      </section>
-
+      <StickerBook totalStars={totalStars} earnedStickers={progress.earnedStickers} soundEnabled={progress.settings.soundEnabled} />
       {/* Sound & Voice Controls */}
       <section className="card-depth rounded-3xl bg-white border border-slate-200/80 divide-y divide-slate-100 overflow-hidden shadow-sm">
         <button
