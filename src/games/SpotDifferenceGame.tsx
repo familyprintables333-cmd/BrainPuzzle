@@ -116,6 +116,9 @@ type SpotDiff = { id: string; x: number; y: number; label: string }; const DIFF_
                 <span className="w-full h-full rounded-full border-4 border-emerald-400 shadow-[0_0_0_2px_rgba(255,255,255,0.95)] bg-emerald-400/15" />
               )}
               
+            </button>
+          );
+        })}
       </div>
     </div>
   );
