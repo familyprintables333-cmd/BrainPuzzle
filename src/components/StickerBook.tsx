@@ -1,14 +1,14 @@
 import React, { useState } from 'react';
 import { Award, Lock, Star, X } from 'lucide-react';
-import { STICKER_REWARDS, StickerReward } from '../data/puzzlesCatalog';
+import { STICKER_REWARDS, StickerItem } from '../data/puzzlesCatalog';
 import { soundFX } from '../utils/sound';
 interface Props { totalStars: number; earnedStickers: string[]; soundEnabled: boolean; }
 export default function StickerBook({ totalStars, earnedStickers, soundEnabled }: Props) {
-  const [selected, setSelected] = useState<StickerReward | null>(null);
-  const isUnlocked = (s: StickerReward) => totalStars >= s.requiredStars || earnedStickers.includes(s.id);
+  const [selected, setSelected] = useState<StickerItem | null>(null);
+  const isUnlocked = (s: StickerItem) => totalStars >= s.requiredStars || earnedStickers.includes(s.id);
   const collected = STICKER_REWARDS.filter(isUnlocked).length;
   const next = STICKER_REWARDS.find((s) => !isUnlocked(s));
-  const open = (s: StickerReward) => { setSelected(s); if (isUnlocked(s)) soundFX.win(soundEnabled); };
+  const open = (s: StickerItem) => { setSelected(s); if (isUnlocked(s)) soundFX.win(soundEnabled); };
   return (
     <div className="bg-[#FFFDF4] border-2 border-amber-200 rounded-3xl p-4 sm:p-6 shadow-sm">
       <div className="flex flex-wrap items-center justify-between gap-2 mb-1">

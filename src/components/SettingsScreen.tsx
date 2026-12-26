@@ -14,7 +14,8 @@ import {
   VolumeX,
 } from 'lucide-react';
 import { AppProgressState, SecondaryPage } from '../types/puzzle';
-import { RANK_BADGES, STICKER_REWARDS } from '../data/puzzlesCatalog';
+import { RANK_BADGES } from '../data/puzzlesCatalog';
+import StickerBook from './StickerBook';
 import { getAvatarById } from '../data/avatars';
 import {
   getCompletedCountForLevel,

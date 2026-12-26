@@ -177,7 +177,7 @@ export const RANK_BADGES: RankBadgeItem[] = [
 ];
 
 // Dedicated 3D scenes used ONLY for Sticker Rewards (zero overlap with categories or puzzles)
-export const STICKER_REWARDS: StickerReward[] = [
+export const STICKER_REWARDS: StickerItem[] = [
   { id: 'sticker-puppy', name: 'Happy Puppy', requiredStars: 1, sceneImage: dogImg },
   { id: 'sticker-rainbow', name: 'Rainbow Friend', requiredStars: 5, sceneImage: rainbowImg },
   { id: 'sticker-rocket', name: 'Rocket Explorer', requiredStars: 10, sceneImage: rocketImg },
