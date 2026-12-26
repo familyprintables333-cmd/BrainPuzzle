@@ -1,4 +1,4 @@
-import React from 'react'; import PremiumBanner3D, { bannerKindFrom } from './PremiumBanner3D';
+import React from 'react';
 import { CheckCircle2, Globe, Lock, WifiOff } from 'lucide-react';
 import { PuzzleItem } from '../types/puzzle';
 import { CATEGORY_CARDS, isPuzzleOfflineReady } from '../data/puzzlesCatalog';
@@ -59,7 +59,18 @@ export const PuzzleCard: React.FC<PuzzleCardProps> = ({
             puzzle.category === 'Colouring Fun' ? 'bg-white p-2.5' : 'bg-slate-50'
           }`}
         >
-          {puzzle.category === 'Shapes Match' ? (<ShapesBanner3D variant={shapesVariant} className="w-full h-full" />) : puzzle.category === 'Colouring Fun' ? (<img src={coverSrc} alt={puzzle.title} referrerPolicy="no-referrer" className="w-full h-full object-contain" />) : (<PremiumBanner3D kind={bannerKindFrom(puzzle.category, puzzle.title)} title={puzzle.title} variant={puzzle.title.length} className="w-full h-full" />)}
+          {puzzle.category === 'Shapes Match' ? (<ShapesBanner3D variant={shapesVariant} className={`w-full h-full transition-transform duration-300 ${isLocked ? 'grayscale-[50%] brightness-75' : 'group-hover:scale-[1.04]'}`} />) : (<img
+            src={coverSrc}
+            alt={puzzle.title}
+            referrerPolicy="no-referrer"
+            className={`w-full h-full transition-transform duration-300 ${
+              puzzle.category === 'Colouring Fun' ? 'object-contain' : 'object-cover'
+            } ${
+              isLocked
+                ? 'grayscale-[50%] brightness-75'
+                : 'group-hover:scale-[1.04]'
+            }`}
+          />)}
 
           {/* Online tag only when internet is needed */}
           {!offlineReady && (

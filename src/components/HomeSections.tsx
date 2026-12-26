@@ -19,7 +19,7 @@ import {
   NavTab,
   PuzzleItem,
 } from '../types/puzzle';
-import { PWAInstallButton } from './PWAInstallButton'; import { ShapesBanner3D } from './PremiumShapes3D'; import PremiumBanner3D, { bannerKindFrom } from './PremiumBanner3D';
+import { PWAInstallButton } from './PWAInstallButton'; import { ShapesBanner3D } from './PremiumShapes3D';
 
 const PuzzlePieceSvg: React.FC<{ color: string; className?: string }> = ({ color, className = '' }) => (
   <svg
@@ -161,7 +161,11 @@ export const HomeHero: React.FC<HomeHeroProps> = ({
       </div>
 
       <div className="w-full max-w-3xl overflow-hidden rounded-[28px] ring-4 ring-white/70 shadow-[0_18px_36px_-8px_rgba(154,52,18,0.35)]">
-        <PremiumBanner3D kind="kids" title="Colourful 3D Brain Puzzle learning games for children" variant={1} className="aspect-[16/10] w-full" />
+        <img
+          src="/src/assets/images/hero-collage.jpg"
+          alt="Crossword, colouring, ABC blocks and numbers collage"
+          className="w-full aspect-[13/5] object-cover select-none"
+        />
       </div>
     </div>
   </section>
@@ -192,7 +196,13 @@ export const PuzzlesDailyCard: React.FC<PuzzlesDailyCardProps> = ({
             dailyPuzzle.category === 'Colouring Fun' ? 'bg-white p-1.5' : 'bg-slate-100'
           }`}
         >
-          {dailyPuzzle.category === 'Shapes Match' ? (<ShapesBanner3D hero className="w-full h-full" />) : (<PremiumBanner3D kind={bannerKindFrom(dailyPuzzle.category, dailyPuzzle.title)} title={dailyPuzzle.title} variant={2} className="h-full w-full" />)}
+          {dailyPuzzle.category === 'Shapes Match' ? (<ShapesBanner3D hero className="w-full h-full" />) : (<img src={dailyPuzzle.coverImage}
+            alt={dailyPuzzle.title}
+            referrerPolicy="no-referrer"
+            className={`w-full h-full ${
+              dailyPuzzle.category === 'Colouring Fun' ? 'object-contain' : 'object-cover'
+            }`}
+          />)}
         </div>
 
         <div className="min-w-0">
@@ -287,7 +297,7 @@ export const HomeBenefits: React.FC = () => {
             key={title}
             className="card-depth overflow-hidden rounded-3xl bg-white border border-amber-100 shadow-xs"
           >
-            <PremiumBanner3D kind={bannerKindFrom(title, image)} title={alt} variant={title.length} className="aspect-[16/9] w-full" />
+            <img src={image} alt={alt} loading="lazy" className="w-full aspect-[16/9] object-cover select-none" />
             <div className="p-5">
               <h3 className="font-display font-bold text-lg text-[#17365D] leading-snug">{title}</h3>
               <p className="mt-1 text-sm text-slate-600 leading-relaxed">{desc}</p>
@@ -301,7 +311,12 @@ export const HomeBenefits: React.FC = () => {
 
 export const HomeKidsBanner: React.FC = () => (
   <section aria-label="Happy learning for children" className="overflow-hidden rounded-[28px] border border-amber-200 shadow-sm bg-[#FFF3C4]">
-    <PremiumBanner3D kind="kids" title="Happy children enjoying colourful 3D Brain Puzzle learning games" variant={4} className="aspect-[16/7] w-full sm:aspect-[16/6]" />
+    <img
+      src="/src/assets/images/kids-banner.jpg"
+      alt="Happy 3D cartoon children learning with puzzles, colours and numbers"
+      loading="lazy"
+      className="w-full aspect-[16/7] sm:aspect-[16/6] object-cover select-none"
+    />
     <div className="px-5 py-4 text-center">
       <p className="font-display font-semibold text-xl text-[#17365D]">Learn, play and shine — every single day!</p>
       <p className="mt-1 text-sm text-slate-600">Bright puzzles that make children smile while their minds grow stronger.</p>
