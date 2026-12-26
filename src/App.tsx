@@ -102,7 +102,7 @@ const LEVEL_DEFINITIONS: { id: DifficultyLevel; title: string }[] = [
 export default function App() {
   const isOnline = useOnlineStatus();
   const [progress, setProgress] = useState<AppProgressState>(() => loadProgress());
-  useEffect(() => { const stars = getTotalStars(progress); const due = STICKER_REWARDS.filter((s) => stars >= s.requiredStars).map((s) => s.id); const merged = Array.from(new Set([...progress.earnedStickers, ...due])); if (merged.length !== progress.earnedStickers.length) { const nextState = { ...progress, earnedStickers: merged }; setProgress(nextState); saveProgress(nextState); } }, []);
+  useEffect(() => { const stars = getTotalStars(progress); const due = STICKER_REWARDS.filter((s) => stars >= s.requiredStars).map((s) => s.id); const merged = Array.from(new Set([...(progress.earnedStickers ?? []), ...due])); if (merged.length !== (progress.earnedStickers ?? []).length) { const nextState = { ...progress, earnedStickers: merged }; setProgress(nextState); saveProgress(nextState); } }, []);
   const [showProfileModal, setShowProfileModal] = useState<boolean>(() => !loadProgress().profile);
   const [activeTab, setActiveTab] = useState<NavTab>('home');
   const [secondaryPage, setSecondaryPage] = useState<SecondaryPage>('none');

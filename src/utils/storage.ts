@@ -43,6 +43,7 @@ const DEFAULT_STATE: AppProgressState = {
   entries: {},
   favourites: [],
   earnedRanks: [],
+  earnedStickers: [],
   dailyCompletedDates: [],
   hintTokens: 5,
   settings: {
@@ -77,6 +78,7 @@ export function loadProgress(): AppProgressState {
       entries: parsed.entries ?? {},
       favourites: Array.isArray(parsed.favourites) ? parsed.favourites : [],
       earnedRanks: Array.isArray(parsed.earnedRanks) ? parsed.earnedRanks : [],
+      earnedStickers: Array.isArray(parsed.earnedStickers) ? parsed.earnedStickers.filter((x) => typeof x === 'string') : [],
       dailyCompletedDates: Array.isArray(parsed.dailyCompletedDates)
         ? parsed.dailyCompletedDates
         : [],
