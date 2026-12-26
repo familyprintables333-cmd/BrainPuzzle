@@ -110,7 +110,7 @@ export const PrivacyPolicyPage: React.FC<PageProps> = ({ onBack }) => (
         </div>
         <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/70">
           <p className="font-bold text-slate-900 mb-0.5">Advertising and Third Parties</p>
-          <p className="text-sm text-slate-600">When offline, no ads are shown. When online, Brain Puzzle shows only a small banner or footer ad. There are no app-open, interstitial, pop-up, or rewarded ads, and hints are free. Ads are provided through Google advertising services such as AdSense or AdMob, which may process device information, approximate location derived from IP address, and ad interaction data under Google policies. External social links are behind a parental gate.</p>
+          <p className="text-sm text-slate-600">When offline, no ads are shown. When online, Brain Puzzle shows only a small banner or footer ad. There are no app-open, interstitial, pop-up, or rewarded ads, and hints are free. Ads are provided through Google advertising services such as AdSense or AdMob, which may process device information, approximate location derived from IP address, and ad interaction data under Google policies. External social links in the footer open the Zeenix Technologies social pages.</p>
         </div>
       </div>
     </div>

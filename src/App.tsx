@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useState } from 'react';
-import CategoryArt3D from './components/CategoryArt3D';
 import {
   ArrowLeft,
   Check,
@@ -297,7 +296,7 @@ export default function App() {
           >
             {/* Top Image Frame with inner shadow and 3D artwork */}
             <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden bg-slate-100 ring-1 ring-black/5 shadow-inner">
-              {cat.category === 'Shapes Match' ? (<ShapesBanner3D hero className="w-full h-full group-hover:scale-105 transition-transform duration-500 ease-out" />) : (<CategoryArt3D category={cat.category} title={cat.title} variant={cat.title.length} className="h-full w-full" />)}              {/* Status Badges Overlay */}
+              {cat.category === 'Shapes Match' ? (<ShapesBanner3D hero className="w-full h-full group-hover:scale-105 transition-transform duration-500 ease-out" />) : (<img src={cat.image} alt={cat.category} referrerPolicy="no-referrer" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" />)}              {/* Status Badges Overlay */}
               <div className="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-end gap-1.5 pointer-events-none">
 
                 <span className="glass-pill rounded-xl px-2.5 py-1 text-xs font-bold bg-white/95 text-slate-900 shadow-xs tabular-nums">
