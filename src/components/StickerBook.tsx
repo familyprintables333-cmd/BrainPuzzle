@@ -26,7 +26,7 @@ export default function StickerBook({ totalStars, earnedStickers, soundEnabled }
           </button>
         ); })}
       </div>
-      {selected && (
+      <p className="text-[10px] text-slate-400 mt-3">3D sticker art: Microsoft Fluent Emoji, MIT licence.</p>{selected && (
         <div className="fixed inset-0 z-50 bg-slate-900/60 flex items-center justify-center p-4" onClick={() => setSelected(null)}>
           <div className="sticker-pop bg-[#FFFDF4] rounded-[2rem] border-4 border-dashed border-amber-300 p-6 text-center max-w-xs w-full shadow-2xl relative" onClick={(e) => e.stopPropagation()}>
             <button type="button" aria-label="Close" onClick={() => setSelected(null)} className="absolute top-3 right-3 w-8 h-8 rounded-full bg-slate-100 text-slate-600 flex items-center justify-center"><X className="w-4 h-4" /></button>

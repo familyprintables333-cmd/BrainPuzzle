@@ -211,5 +211,5 @@ input[type="search"]::-webkit-search-cancel-button {
 }
 
 
-@keyframes stickerPop { 0% { transform: scale(0.7) rotate(-3deg); } 60% { transform: scale(1.06) rotate(2deg); } 100% { transform: scale(1) rotate(0deg); } }
-.sticker-pop { animation: stickerPop 0.45s ease-out; }
+@keyframes stickerPop { 0% { transform: perspective(600px) rotateY(-55deg) scale(0.75); } 60% { transform: perspective(600px) rotateY(14deg) scale(1.05); } 100% { transform: perspective(600px) rotateY(0deg) scale(1); } }
+.sticker-pop { animation: stickerPop 0.7s ease-out; }

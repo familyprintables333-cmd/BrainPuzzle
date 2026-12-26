@@ -1,11 +1,11 @@
-import dogImg from '../assets/images/art3d/dog.png';
-import rainbowImg from '../assets/images/art3d/rainbow.png';
-import rocketImg from '../assets/images/art3d/rocket.png';
-import owlImg from '../assets/images/art3d/owl.png';
-import frogImg from '../assets/images/art3d/frog.png';
-import butterflyImg from '../assets/images/art3d/butterfly.png';
-import turtleImg from '../assets/images/art3d/turtle.png';
-import lionImg from '../assets/images/art3d/lion.png';
+import dogImg from '../assets/images/stickers3d/panda.png';
+import rainbowImg from '../assets/images/stickers3d/unicorn.png';
+import rocketImg from '../assets/images/stickers3d/rocket.png';
+import owlImg from '../assets/images/stickers3d/owl.png';
+import frogImg from '../assets/images/stickers3d/frog.png';
+import butterflyImg from '../assets/images/stickers3d/butterfly.png';
+import turtleImg from '../assets/images/stickers3d/turtle.png';
+import lionImg from '../assets/images/stickers3d/lion.png';
 import {
   CategoryMeta,
   DifficultyLevel,
@@ -178,8 +178,8 @@ export const RANK_BADGES: RankBadgeItem[] = [
 
 // Dedicated 3D scenes used ONLY for Sticker Rewards (zero overlap with categories or puzzles)
 export const STICKER_REWARDS: StickerItem[] = [
-  { id: 'sticker-puppy', name: 'Happy Puppy', requiredStars: 1, sceneImage: dogImg },
-  { id: 'sticker-rainbow', name: 'Rainbow Friend', requiredStars: 5, sceneImage: rainbowImg },
+  { id: 'sticker-puppy', name: 'Happy Panda', requiredStars: 1, sceneImage: dogImg },
+  { id: 'sticker-rainbow', name: 'Magic Unicorn', requiredStars: 5, sceneImage: rainbowImg },
   { id: 'sticker-rocket', name: 'Rocket Explorer', requiredStars: 10, sceneImage: rocketImg },
   { id: 'sticker-owl', name: 'Wise Owl', requiredStars: 20, sceneImage: owlImg },
   { id: 'sticker-frog', name: 'Hoppy Frog', requiredStars: 35, sceneImage: frogImg },
