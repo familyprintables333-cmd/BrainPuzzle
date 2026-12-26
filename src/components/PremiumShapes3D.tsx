@@ -13,10 +13,10 @@ import React, { useId } from 'react';
  */
 export type PremiumShapeName =
   | 'circle' | 'square' | 'triangle' | 'rectangle' | 'star' | 'heart'
-  | 'oval' | 'diamond' | 'pentagon' | 'hexagon' | 'crescent' | 'cross';
+  | 'oval' | 'diamond' | 'pentagon' | 'hexagon' | 'crescent' | 'cross' | 'zigzag' | 'wavy' | 'straight' | 'curved' | 'dotted' | 'dashed' | 'spiral' | 'arrow' | 'lightning' | 'cloud' | 'leaf' | 'egg' | 'trapezoid' | 'parallelogram' | 'octagon' | 'semicircle' | 'ring' | 'teardrop' | 'sun' | 'flower';
 
 /** Clear teaching sequence used in every banner, left to right. */
-export const SHAPE_SEQUENCE: ShapeKind[] = ['star','heart','hexagon','diamond','pentagon','oval','square','circle','triangle','rectangle','crescent','cross'];
+export const SHAPE_SEQUENCE: ShapeKind[] = ['zigzag', 'star', 'wavy', 'circle', 'spiral', 'heart', 'straight', 'triangle', 'curved', 'square', 'dotted', 'hexagon', 'dashed', 'diamond', 'arrow', 'oval', 'lightning', 'pentagon', 'cloud', 'rectangle', 'sun', 'crescent', 'flower', 'cross', 'leaf', 'egg', 'trapezoid', 'parallelogram', 'octagon', 'semicircle', 'ring', 'teardrop'];
 
 const PATHS: Record<PremiumShapeName, string> = {
   circle: 'M50 6a44 44 0 1 1-.01 0Z',
@@ -31,6 +31,26 @@ const PATHS: Record<PremiumShapeName, string> = {
   hexagon: 'M50 6l38 22v44L50 94 12 72V28Z',
   crescent: 'M67 5a45 45 0 1 0 28 76A36 36 0 0 1 67 5Z',
   cross: 'M38 9h24v29h29v24H62v29H38V62H9V38h29Z',
+  zigzag: 'M6 64 L26 34 L42 60 L58 30 L74 56 L94 26 L94 44 L74 74 L58 48 L42 78 L26 52 L6 82 Z',
+  wavy: 'M6 44 C16 24 26 64 36 44 C46 24 56 64 66 44 C76 24 86 52 94 40 L94 58 C86 70 76 42 66 62 C56 82 46 42 36 62 C26 82 16 42 6 62 Z',
+  straight: 'M12 40 H88 Q96 40 96 50 Q96 60 88 60 H12 Q4 60 4 50 Q4 40 12 40 Z',
+  curved: 'M16 82 A44 44 0 0 1 84 18 L70 12 A32 32 0 0 0 30 70 Z',
+  dotted: 'M6 50 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0 M24 50 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0 M42 50 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0 M60 50 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0 M78 50 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0',
+  dashed: 'M8 42 h14 q4 0 4 8 q0 8 -4 8 h-14 q-4 0 -4 -8 q0 -8 4 -8 Z M34 42 h14 q4 0 4 8 q0 8 -4 8 h-14 q-4 0 -4 -8 q0 -8 4 -8 Z M60 42 h14 q4 0 4 8 q0 8 -4 8 h-14 q-4 0 -4 -8 q0 -8 4 -8 Z M86 42 h8 q4 0 4 8 q0 8 -4 8 h-8 Z',
+  spiral: 'M57.5 50.0 L58.1 51.7 L58.0 53.7 L56.8 55.8 L54.8 57.5 L52.0 58.4 L48.7 58.2 L45.5 56.6 L42.9 53.8 L41.3 49.9 L41.2 45.4 L42.9 40.9 L46.2 37.0 L50.9 34.4 L56.6 33.6 L62.5 34.8 L67.9 38.3 L71.9 43.6 L73.9 50.3 L73.4 57.6 L70.2 64.6 L64.7 70.2 L57.2 73.7 L48.6 74.5 L40.1 72.1 L32.6 66.7 L27.3 58.8 L24.9 49.3 L26.1 39.2 L30.8 29.8 L38.6 22.5 L48.8 18.1 L60.2 17.6 L71.4 21.1 L81.0 28.4 L87.6 38.8 L90.2 51.2 L88.4 64.1 L82.2 75.8 L72.0 84.9 L65.0 84.9 L75.2 75.8 L81.4 64.1 L83.2 51.2 L80.6 38.8 L74.0 28.4 L64.4 21.1 L53.2 17.6 L41.8 18.1 L31.6 22.5 L23.8 29.8 L19.1 39.2 L17.9 49.3 L20.3 58.8 L25.6 66.7 L33.1 72.1 L41.6 74.5 L50.2 73.7 L57.7 70.2 L63.2 64.6 L66.4 57.6 L66.9 50.3 L64.9 43.6 L60.9 38.3 L55.5 34.8 L49.6 33.6 L43.9 34.4 L39.2 37.0 L35.9 40.9 L34.2 45.4 L34.3 49.9 L35.9 53.8 L38.5 56.6 L41.7 58.2 L45.0 58.4 L47.8 57.5 L49.8 55.8 L51.0 53.7 L51.1 51.7 L50.5 50.0 Z',
+  arrow: 'M14 38 H58 V22 L90 50 L58 78 V62 H14 Q8 62 8 56 V44 Q8 38 14 38 Z',
+  lightning: 'M56 6 L22 54 H44 L36 94 L78 40 H54 Z',
+  cloud: 'M28 78 a16 16 0 0 1 -2 -32 a22 22 0 0 1 40 -8 a17 17 0 0 1 12 40 Z',
+  leaf: 'M84 16 C50 18 22 40 18 82 C60 80 84 52 84 16 Z',
+  egg: 'M50 8 C66 8 80 36 80 58 a30 30 0 0 1 -60 0 C20 36 34 8 50 8 Z',
+  trapezoid: 'M28 22 H72 L90 78 H10 Z',
+  parallelogram: 'M30 20 H92 L70 80 H8 Z',
+  octagon: 'M32 10 H68 L90 32 V68 L68 90 H32 L10 68 V32 Z',
+  semicircle: 'M10 72 A40 40 0 0 1 90 72 Z',
+  ring: 'M50 8 a42 42 0 1 0 0.1 0 M50 30 a20 20 0 1 1 -0.1 0 Z',
+  teardrop: 'M50 6 C62 26 80 44 80 64 a30 28 0 0 1 -60 0 C20 44 38 26 50 6 Z',
+  sun: 'M94 50 L78 61 L81 81 L61 78 L50 94 L39 78 L19 81 L22 61 L6 50 L22 39 L19 19 L39 22 L50 6 L61 22 L81 19 L78 39 Z',
+  flower: 'M61 50 a15 15 0 1 0 0.1 0 M48 73 a15 15 0 1 0 0.1 0 M22 73 a15 15 0 1 0 0.1 0 M9 50 a15 15 0 1 0 0.1 0 M22 27 a15 15 0 1 0 0.1 0 M48 27 a15 15 0 1 0 0.1 0',
 };
 
 /** light / base / dark / deep extrusion colours per shape. */
@@ -47,6 +67,26 @@ const PALETTE: Record<PremiumShapeName, [string, string, string, string]> = {
   hexagon: ['#FFEDD5', '#FB923C', '#EA580C', '#7C2D12'],
   crescent: ['#FEF9C3', '#FDE047', '#CA8A04', '#854D0E'],
   cross: ['#D1FAE5', '#34D399', '#059669', '#064E3B'],
+  zigzag: ('#FDE68A', '#F59E0B', '#B45309'),
+  wavy: ('#A5F3FC', '#06B6D4', '#155E75'),
+  straight: ('#FBCFE8', '#EC4899', '#9D174D'),
+  curved: ('#BBF7D0', '#22C55E', '#166534'),
+  dotted: ('#FDE68A', '#F59E0B', '#B45309'),
+  dashed: ('#A5F3FC', '#06B6D4', '#155E75'),
+  spiral: ('#FBCFE8', '#EC4899', '#9D174D'),
+  arrow: ('#BBF7D0', '#22C55E', '#166534'),
+  lightning: ('#FDE68A', '#F59E0B', '#B45309'),
+  cloud: ('#A5F3FC', '#06B6D4', '#155E75'),
+  leaf: ('#FBCFE8', '#EC4899', '#9D174D'),
+  egg: ('#BBF7D0', '#22C55E', '#166534'),
+  trapezoid: ('#FDE68A', '#F59E0B', '#B45309'),
+  parallelogram: ('#A5F3FC', '#06B6D4', '#155E75'),
+  octagon: ('#FBCFE8', '#EC4899', '#9D174D'),
+  semicircle: ('#BBF7D0', '#22C55E', '#166534'),
+  ring: ('#FDE68A', '#F59E0B', '#B45309'),
+  teardrop: ('#A5F3FC', '#06B6D4', '#155E75'),
+  sun: ('#FBCFE8', '#EC4899', '#9D174D'),
+  flower: ('#BBF7D0', '#22C55E', '#166534'),
 };
 
 const ShapeDefs: React.FC<{ uid: string; names: PremiumShapeName[] }> = ({ uid, names }) => (

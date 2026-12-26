@@ -3,21 +3,41 @@ import { Check, Lightbulb, RotateCcw } from 'lucide-react';
 import { DifficultyLevel } from '../types/puzzle';
 import { soundFX } from '../utils/sound'; import { Shape3D, ShapesBanner3D } from '../components/PremiumShapes3D';
 
-type ShapeId = 'circle'|'square'|'triangle'|'rectangle'|'star'|'heart'|'diamond'|'oval'|'pentagon'|'hexagon'|'crescent'|'cross';
+type ShapeId = 'zigzag' | 'star' | 'wavy' | 'circle' | 'spiral' | 'heart' | 'straight' | 'triangle' | 'curved' | 'square' | 'dotted' | 'hexagon' | 'dashed' | 'diamond' | 'arrow' | 'oval' | 'lightning' | 'pentagon' | 'cloud' | 'rectangle' | 'sun' | 'crescent' | 'flower' | 'cross' | 'leaf' | 'egg' | 'trapezoid' | 'parallelogram' | 'octagon' | 'semicircle' | 'ring' | 'teardrop';
 interface ShapeDef { id: ShapeId; name: string; color: string; sides: string }
 const SHAPES: ShapeDef[] = [
-  { id:'circle', name:'Circle', color:'#FF6B6B', sides:'Round, no corners' },
-  { id:'square', name:'Square', color:'#2EC4B6', sides:'4 equal sides' },
-  { id:'triangle', name:'Triangle', color:'#FFD166', sides:'3 sides' },
-  { id:'rectangle', name:'Rectangle', color:'#6C5CE7', sides:'2 long, 2 short sides' },
-  { id:'star', name:'Star', color:'#F59E0B', sides:'5 points' },
-  { id:'heart', name:'Heart', color:'#EC4899', sides:'Love shape' },
-  { id:'diamond', name:'Diamond', color:'#0EA5E9', sides:'4 sides, pointy top' },
-  { id:'oval', name:'Oval', color:'#22C55E', sides:'Stretched circle' },
-  { id:'pentagon', name:'Pentagon', color:'#8B5CF6', sides:'5 sides' },
-  { id:'hexagon', name:'Hexagon', color:'#F97316', sides:'6 sides' },
-  { id:'crescent', name:'Crescent', color:'#EAB308', sides:'Moon shape' },
-  { id:'cross', name:'Cross', color:'#14B8A6', sides:'Plus shape' },
+  { id: 'zigzag', name: 'Zigzag Line', color: '#FF6B6B', sides: 'It zigzags up and down!' },
+  { id: 'star', name: 'Star', color: '#4ECDC4', sides: 'It has 5 points!' },
+  { id: 'wavy', name: 'Wavy Line', color: '#FFD93D', sides: 'It waves like water!' },
+  { id: 'circle', name: 'Circle', color: '#6C5CE7', sides: 'It is perfectly round!' },
+  { id: 'spiral', name: 'Spiral', color: '#00B894', sides: 'It curls round and round!' },
+  { id: 'heart', name: 'Heart', color: '#FD79A8', sides: 'It is shaped like a heart!' },
+  { id: 'straight', name: 'Straight Line', color: '#0984E3', sides: 'It goes straight across!' },
+  { id: 'triangle', name: 'Triangle', color: '#E17055', sides: 'It has 3 sides!' },
+  { id: 'curved', name: 'Curved Line', color: '#FF6B6B', sides: 'It bends in a curve!' },
+  { id: 'square', name: 'Square', color: '#4ECDC4', sides: 'It has 4 equal sides!' },
+  { id: 'dotted', name: 'Dotted Line', color: '#FFD93D', sides: 'It is made of dots!' },
+  { id: 'hexagon', name: 'Hexagon', color: '#6C5CE7', sides: 'It has 6 sides!' },
+  { id: 'dashed', name: 'Dashed Line', color: '#00B894', sides: 'It is made of dashes!' },
+  { id: 'diamond', name: 'Diamond', color: '#FD79A8', sides: 'It has 4 sides!' },
+  { id: 'arrow', name: 'Arrow', color: '#0984E3', sides: 'It points the way!' },
+  { id: 'oval', name: 'Oval', color: '#E17055', sides: 'It is a stretched circle!' },
+  { id: 'lightning', name: 'Lightning', color: '#FF6B6B', sides: 'It flashes like lightning!' },
+  { id: 'pentagon', name: 'Pentagon', color: '#4ECDC4', sides: 'It has 5 sides!' },
+  { id: 'cloud', name: 'Cloud', color: '#FFD93D', sides: 'It floats like a cloud!' },
+  { id: 'rectangle', name: 'Rectangle', color: '#6C5CE7', sides: 'It has 4 sides!' },
+  { id: 'sun', name: 'Sun', color: '#00B894', sides: 'It shines like the sun!' },
+  { id: 'crescent', name: 'Crescent', color: '#FD79A8', sides: 'It looks like the moon!' },
+  { id: 'flower', name: 'Flower', color: '#0984E3', sides: 'It has round petals!' },
+  { id: 'cross', name: 'Cross', color: '#E17055', sides: 'It has 12 sides!' },
+  { id: 'leaf', name: 'Leaf', color: '#FF6B6B', sides: 'It grows on a tree!' },
+  { id: 'egg', name: 'Egg', color: '#4ECDC4', sides: 'It is egg shaped!' },
+  { id: 'trapezoid', name: 'Trapezoid', color: '#FFD93D', sides: 'It has 4 sides!' },
+  { id: 'parallelogram', name: 'Parallelogram', color: '#6C5CE7', sides: 'It leans to one side!' },
+  { id: 'octagon', name: 'Octagon', color: '#00B894', sides: 'It has 8 sides!' },
+  { id: 'semicircle', name: 'Semicircle', color: '#FD79A8', sides: 'It is half a circle!' },
+  { id: 'ring', name: 'Ring', color: '#0984E3', sides: 'It has a hole in the middle!' },
+  { id: 'teardrop', name: 'Teardrop', color: '#E17055', sides: 'It is shaped like a drop!' },
 ];
 
 export const ShapeSvg: React.FC<{id:ShapeId; fill:string; stroke?:string; dash?:boolean}> = ({id,dash}) => (<Shape3D name={id} outline={!!dash} className="w-full h-full" />);
@@ -25,9 +45,9 @@ export const ShapeSvg: React.FC<{id:ShapeId; fill:string; stroke?:string; dash?:
 interface Props { puzzleId:string; variantSeed:number; level:DifficultyLevel; soundEnabled:boolean; onComplete:(stars:number)=>void; onUseHint:()=>boolean }
 export const ShapesMatchGame: React.FC<Props> = ({puzzleId,variantSeed,level,soundEnabled,onComplete,onUseHint}) => {
   const count = level==='basic'?4:level==='intermediate'?6:8;
-  const poolSize = level==='basic'?6:level==='intermediate'?10:12;
+  const poolSize = SHAPES.length;
   const targets = useMemo(()=>{
-    const pool=SHAPES; const start=(variantSeed*5)%pool.length;
+    const pool=SHAPES; const start=(variantSeed*7+(level==='intermediate'?11:level==='difficult'?22:0))%pool.length;
     const rotated=[...pool.slice(start),...pool.slice(0,start)]; const picked=rotated.slice(0,count);
     // deterministic shuffle by seed
     return picked.map((s,i)=>({s,k:(variantSeed+1)*(i+3)%7})).sort((a,b)=>a.k-b.k).map(x=>x.s);
