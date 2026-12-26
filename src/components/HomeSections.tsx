@@ -319,7 +319,7 @@ export const HomeKidsBanner: React.FC = () => (
     />
     <div className="px-5 py-4 text-center">
       <p className="font-display font-semibold text-xl text-[#17365D]">Learn, play and shine — every single day!</p>
-      <p className="mt-1 text-sm text-slate-600">Bright puzzles that make children smile while their minds grow stronger.</p>
+      <p className="mt-1 text-sm text-slate-600">Bright, interactive kids brain games that make children smile while their thinking skills grow stronger.</p>
     </div>
   </section>
 );
@@ -328,25 +328,25 @@ export const HomeWhyParentsLoveIt: React.FC = () => {
   const pillars = [
     {
       title: 'Safe, Calm Play',
-      desc: 'A gentle, child-friendly space with no pop-up ads interrupting your little learner.',
+      desc: 'A calm, child-friendly space for kids brain games, without pop-up ads interrupting your little learner.',
       Icon: ShieldCheck,
       iconClass: 'bg-sky-100 text-sky-600 border-sky-200',
     },
     {
       title: 'Works Offline',
-      desc: 'Puzzles stay ready to play at home, in class or on the go — even without Wi-Fi.',
+      desc: 'Favorite puzzles stay ready to play at home, in class, or on the go, even when Wi-Fi is out of reach.',
       Icon: WifiOff,
       iconClass: 'bg-emerald-100 text-emerald-700 border-emerald-200',
     },
     {
       title: 'Ready in Seconds',
-      desc: 'No accounts or passwords — children tap, play and start learning straight away.',
+      desc: 'There are no accounts or passwords to set up, so children can tap a game and start learning straight away.',
       Icon: UserCheck,
       iconClass: 'bg-rose-100 text-rose-600 border-rose-200',
     },
     {
       title: 'Skills That Grow',
-      desc: 'Counting, reading, colours, logic and memory grow step by step, level by level.',
+      desc: 'Counting, reading, colors, logic, and memory grow step by step as children move through each level.',
       Icon: BookOpen,
       iconClass: 'bg-yellow-100 text-amber-700 border-amber-200',
     },
