@@ -161,7 +161,7 @@ export const HomeHero: React.FC<HomeHeroProps> = ({
       </div>
 
       <div className="w-full max-w-3xl overflow-hidden rounded-[28px] ring-4 ring-white/70 shadow-[0_18px_36px_-8px_rgba(154,52,18,0.35)]">
-        <PremiumBanner3D kind="kids" title="Colourful 3D Brain Puzzle learning games for children" variant={1} className="h-full w-full" />
+        <PremiumBanner3D kind="kids" title="Colourful 3D Brain Puzzle learning games for children" variant={1} className="aspect-[16/10] w-full" />
       </div>
     </div>
   </section>
