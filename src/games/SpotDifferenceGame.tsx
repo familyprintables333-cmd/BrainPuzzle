@@ -81,7 +81,7 @@ type SpotDiff = { id: string; x: number; y: number; label: string }; const DIFF_
       <p className="text-xs font-bold text-slate-600 mb-1.5 flex items-center justify-between">
         <span>{label}</span>
         <span className="text-[11px] font-semibold text-sky-700">
-          {isModified ? 'Spot the colour changes' : 'Original 3D Picture'}
+          {isModified ? 'Find the differences' : 'Original 3D Picture'}
         </span>
       </p>
       <div

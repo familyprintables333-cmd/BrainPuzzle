@@ -486,7 +486,7 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
         levelUnlocked &&
         !blockedOffline &&
         puzzle.category !== 'Stories' &&
-        puzzle.category !== 'Recognize' && (
+        puzzle.category !== 'Recognize' && puzzle.category !== 'Spot the Difference' && (
           <div className="card-depth flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-gradient-to-r from-amber-50/90 via-yellow-50/80 to-amber-50/90 border border-amber-200/90 px-4 py-3 shadow-xs">
             <div className="flex items-center gap-2.5 text-sm font-semibold text-slate-800">
               <div className="w-8 h-8 rounded-xl bg-amber-200/80 flex items-center justify-center shrink-0">
