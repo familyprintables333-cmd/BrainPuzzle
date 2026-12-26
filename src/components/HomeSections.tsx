@@ -19,7 +19,7 @@ import {
   NavTab,
   PuzzleItem,
 } from '../types/puzzle';
-import { PWAInstallButton } from './PWAInstallButton'; import { ShapesBanner3D } from './PremiumShapes3D';
+import { PWAInstallButton } from './PWAInstallButton'; import { ShapesBanner3D } from './PremiumShapes3D'; import PremiumBanner3D, { bannerKindFrom } from './PremiumBanner3D';
 
 const PuzzlePieceSvg: React.FC<{ color: string; className?: string }> = ({ color, className = '' }) => (
   <svg
