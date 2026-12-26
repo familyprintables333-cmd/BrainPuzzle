@@ -192,13 +192,7 @@ export const PuzzlesDailyCard: React.FC<PuzzlesDailyCardProps> = ({
             dailyPuzzle.category === 'Colouring Fun' ? 'bg-white p-1.5' : 'bg-slate-100'
           }`}
         >
-          {dailyPuzzle.category === 'Shapes Match' ? (<ShapesBanner3D hero className="w-full h-full" />) : (<img src={dailyPuzzle.coverImage}
-            alt={dailyPuzzle.title}
-            referrerPolicy="no-referrer"
-            className={`w-full h-full ${
-              dailyPuzzle.category === 'Colouring Fun' ? 'object-contain' : 'object-cover'
-            }`}
-          />)}
+          {dailyPuzzle.category === 'Shapes Match' ? (<ShapesBanner3D hero className="w-full h-full" />) : (<PremiumBanner3D kind={bannerKindFrom(dailyPuzzle.category, dailyPuzzle.title)} title={dailyPuzzle.title} variant={2} className="h-full w-full" />)}
         </div>
 
         <div className="min-w-0">
