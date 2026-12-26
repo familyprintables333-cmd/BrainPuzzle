@@ -293,7 +293,7 @@ export const HomeBenefits: React.FC = () => {
             key={title}
             className="card-depth overflow-hidden rounded-3xl bg-white border border-amber-100 shadow-xs"
           >
-            <img src={image} alt={alt} loading="lazy" className="w-full aspect-[16/9] object-cover select-none" />
+            <PremiumBanner3D kind={bannerKindFrom(title, image)} title={alt} variant={title.length} className="aspect-[16/9] w-full" />
             <div className="p-5">
               <h3 className="font-display font-bold text-lg text-[#17365D] leading-snug">{title}</h3>
               <p className="mt-1 text-sm text-slate-600 leading-relaxed">{desc}</p>
@@ -307,12 +307,7 @@ export const HomeBenefits: React.FC = () => {
 
 export const HomeKidsBanner: React.FC = () => (
   <section aria-label="Happy learning for children" className="overflow-hidden rounded-[28px] border border-amber-200 shadow-sm bg-[#FFF3C4]">
-    <img
-      src="/src/assets/images/kids-banner.jpg"
-      alt="Happy 3D cartoon children learning with puzzles, colours and numbers"
-      loading="lazy"
-      className="w-full aspect-[16/7] sm:aspect-[16/6] object-cover select-none"
-    />
+    <PremiumBanner3D kind="kids" title="Happy children enjoying colourful 3D Brain Puzzle learning games" variant={4} className="aspect-[16/7] w-full sm:aspect-[16/6]" />
     <div className="px-5 py-4 text-center">
       <p className="font-display font-semibold text-xl text-[#17365D]">Learn, play and shine — every single day!</p>
       <p className="mt-1 text-sm text-slate-600">Bright puzzles that make children smile while their minds grow stronger.</p>
