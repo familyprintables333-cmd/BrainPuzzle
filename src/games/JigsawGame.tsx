@@ -238,9 +238,7 @@ export const JigsawGame: React.FC<JigsawGameProps> = ({
                   className="w-full h-full"
                   style={getBgStyle(placedPieceId)}
                 />
-              ) : (
-                
-              )}
+              ) : null}
             </button>
           );
         })}
