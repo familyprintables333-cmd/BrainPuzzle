@@ -595,7 +595,7 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen app-bg-sky text-[#243B53] pb-28 selection:bg-amber-200">{pendingCategory && (<RewardedAdModal rewardTitle="Open this category" onComplete={() => { const cat = pendingCategory; setPendingCategory(null); setSelectedCategory(cat); window.scrollTo({ top: 0, behavior: 'smooth' }); }} onCancel={() => setPendingCategory(null)} />)}
+    <div className="min-h-screen app-bg-sky text-[#243B53] pb-28 selection:bg-amber-200">{pendingCategory && (<RewardedAdModal open rewardTitle="Open this category" onComplete={() => { const cat = pendingCategory; setPendingCategory(null); setSelectedCategory(cat); window.scrollTo({ top: 0, behavior: 'smooth' }); }} onCancel={() => setPendingCategory(null)} />)}
       <main className="max-w-6xl mx-auto px-4 pt-4">
         {/* Offline gentle notice bar */}
         {!isOnline && (
