@@ -55,7 +55,7 @@ import { PuzzlePlayScreen } from './components/PuzzlePlayScreen';
 import { SettingsScreen } from './components/SettingsScreen';
 import { ParentsArea } from './components/ParentsArea';
 import { AboutPage, PrivacyPolicyPage } from './components/AboutPrivacyPages';
-import { FamilyBannerAd, AppOpenAd } from './components/FamilyBannerAd';
+import { FamilyBannerAd, RewardedAdModal } from './components/FamilyBannerAd';
 import { OfflineNoticeCard } from './components/OfflineNoticeCard';
 import { ProfileSetupModal } from './components/ProfileSetupModal';
 import {
@@ -106,7 +106,7 @@ export default function App() {
   const [showProfileModal, setShowProfileModal] = useState<boolean>(() => !loadProgress().profile);
   const [activeTab, setActiveTab] = useState<NavTab>('home');
   const [secondaryPage, setSecondaryPage] = useState<SecondaryPage>('none');
-  const [selectedCategory, setSelectedCategory] = useState<PuzzleCategory | null>(null);
+  const [selectedCategory, setSelectedCategory] = useState<PuzzleCategory | null>(null); const [pendingCategory, setPendingCategory] = useState<PuzzleCategory | null>(null);
   const [activePuzzle, setActivePuzzle] = useState<PuzzleItem | null>(null);
 
   const [intermediateOnline, setIntermediateOnline] = useState<PuzzleItem[] | null>(null);
@@ -291,7 +291,7 @@ export default function App() {
             type="button"
             onClick={() => {
               soundFX.tap(soundEnabled);
-              setSelectedCategory(cat.category); window.setTimeout(() => { if (isCategoryLevelUnlocked(progress, cat.category, 'intermediate')) document.getElementById('category-level-intermediate')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 400);
+              setPendingCategory(cat.category); window.setTimeout(() => { if (isCategoryLevelUnlocked(progress, cat.category, 'intermediate')) document.getElementById('category-level-intermediate')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 400);
             }}
             className={`btn-tactile text-left rounded-3xl bg-white border ${theme.card} p-4 card-depth card-depth-hover transition-all duration-300 flex flex-col group relative overflow-hidden`}
           >
@@ -595,7 +595,7 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen app-bg-sky text-[#243B53] pb-28 selection:bg-amber-200">
+    <div className="min-h-screen app-bg-sky text-[#243B53] pb-28 selection:bg-amber-200">{pendingCategory && (<RewardedAdModal rewardTitle="Open this category" onComplete={() => { const cat = pendingCategory; setPendingCategory(null); setSelectedCategory(cat); window.scrollTo({ top: 0, behavior: 'smooth' }); }} onCancel={() => setPendingCategory(null)} />)}
       <main className="max-w-6xl mx-auto px-4 pt-4">
         {/* Offline gentle notice bar */}
         {!isOnline && (
