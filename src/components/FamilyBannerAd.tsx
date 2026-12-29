@@ -281,7 +281,7 @@ interface RewardedAdModalProps {
  */
 export const RewardedAdModal: React.FC<RewardedAdModalProps> = ({
   open,
-  rewardTitle = '1 Free Hint',
+  rewardTitle = 'Open this category',
   onComplete,
   onCancel,
 }) => {
@@ -391,10 +391,10 @@ export const RewardedAdModal: React.FC<RewardedAdModalProps> = ({
             </div>
             <button
               type="button"
-              onClick={onCancel}
+              onClick={onComplete}
               className="btn-tactile w-full min-h-[44px] rounded-2xl bg-white border border-slate-200 text-slate-800 font-bold text-sm shadow-xs hover:bg-slate-50"
             >
-              Back to Puzzle
+              Continue to Category
             </button>
           </div>
         ) : (
