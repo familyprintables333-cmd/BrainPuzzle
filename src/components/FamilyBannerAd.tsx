@@ -386,7 +386,7 @@ export const RewardedAdModal: React.FC<RewardedAdModalProps> = ({
             <div>
               <h3 className="font-display font-bold text-base text-slate-900">Ad Not Available Right Now</h3>
               <p className="mt-1 text-xs text-slate-600 leading-relaxed font-medium">
-                The ad could not be loaded at this time. The hint remains locked, but you can keep playing normally without any interruption!
+                The ad could not be loaded at this time. You can continue to your category for free — hints are always free and nothing else changes.
               </p>
             </div>
             <button
