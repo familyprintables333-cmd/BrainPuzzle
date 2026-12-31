@@ -9,8 +9,8 @@ export interface CrosswordClue {
   col: number;
   answer: string;
   clue: string;
-  /** Key in 3d_items if use3d is true, or emoji / color hex for visual clue */
-  pictureType: '3d' | 'emoji' | 'color';
+  /** Key in 3d_items if use3d is true, or emoji / colour hex for visual clue */
+  pictureType: '3d' | 'emoji' | 'colour';
   pictureValue: string;
 }
 
@@ -29,7 +29,7 @@ interface RawWordInput {
   r: number;
   c: number;
   clue: string;
-  pictureType: '3d' | 'emoji' | 'color';
+  pictureType: '3d' | 'emoji' | 'colour';
   pictureValue: string;
 }
 
@@ -156,10 +156,10 @@ export const CROSSWORD_PUZZLES: Record<DifficultyLevel, CrosswordPuzzleData[]> =
     ]),
     // 10. Bright Colours (6x5)
     buildPuzzle('crossword-basic-10', 'Bright Colours', 'Rainbow shades all around us', [
-      { word: 'BLUE', dir: 'down', r: 0, c: 2, clue: 'Colour of the clear daytime sky and sea', pictureType: 'color', pictureValue: '#38bdf8' },
-      { word: 'PINK', dir: 'down', r: 1, c: 4, clue: 'Light rosy colour like cotton candy', pictureType: 'color', pictureValue: '#f472b6' },
-      { word: 'GREEN', dir: 'across', r: 3, c: 0, clue: 'Colour of fresh grass and tree leaves', pictureType: 'color', pictureValue: '#22c55e' },
-      { word: 'RED', dir: 'down', r: 3, c: 1, clue: 'Colour of strawfruits and fire trucks', pictureType: 'color', pictureValue: '#ef4444' },
+      { word: 'BLUE', dir: 'down', r: 0, c: 2, clue: 'Colour of the clear daytime sky and sea', pictureType: 'colour', pictureValue: '#38bdf8' },
+      { word: 'PINK', dir: 'down', r: 1, c: 4, clue: 'Light rosy colour like cotton candy', pictureType: 'colour', pictureValue: '#f472b6' },
+      { word: 'GREEN', dir: 'across', r: 3, c: 0, clue: 'Colour of fresh grass and tree leaves', pictureType: 'colour', pictureValue: '#22c55e' },
+      { word: 'RED', dir: 'down', r: 3, c: 1, clue: 'Colour of strawfruits and fire trucks', pictureType: 'colour', pictureValue: '#ef4444' },
     ]),
   ],
 
@@ -394,11 +394,11 @@ export const CROSSWORD_PUZZLES: Record<DifficultyLevel, CrosswordPuzzleData[]> =
     ]),
     // 16. Animal Heroes (9x8)
     buildPuzzle('crossword-difficult-16', 'Animal Heroes', 'Furry friends from forests, hills & burrows', [
-      { word: 'KOALA', dir: 'down', r: 0, c: 2, clue: 'Cuddly gray eucalyptus climber with round fuzzy ears', pictureType: '3d', pictureValue: 'koala' },
+      { word: 'KOALA', dir: 'down', r: 0, c: 2, clue: 'Cuddly grey eucalyptus climber with round fuzzy ears', pictureType: '3d', pictureValue: 'koala' },
       { word: 'BEAVER', dir: 'across', r: 2, c: 0, clue: 'Clever river builder with a flat paddle tail', pictureType: 'emoji', pictureValue: '🦫' },
       { word: 'ALPACA', dir: 'across', r: 4, c: 2, clue: 'Fluffy mountain animal known for warm soft wool', pictureType: 'emoji', pictureValue: '🦙' },
       { word: 'LEMUR', dir: 'down', r: 4, c: 3, clue: 'Ring-tailed forest leaper from sunny island trees', pictureType: 'emoji', pictureValue: '🐒' },
-      { word: 'FERRET', dir: 'across', r: 8, c: 0, clue: 'Long playful furry explorer that loves cozy tunnels', pictureType: 'emoji', pictureValue: '🦡' },
+      { word: 'FERRET', dir: 'across', r: 8, c: 0, clue: 'Long playful furry explorer that loves cosy tunnels', pictureType: 'emoji', pictureValue: '🦡' },
     ]),
     // 17. Fun Science (8x6)
     buildPuzzle('crossword-difficult-17', 'Fun Science', 'Explore magnets, atoms, light & balance', [

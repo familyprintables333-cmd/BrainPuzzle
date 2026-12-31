@@ -689,7 +689,7 @@ const RIDDLE_BANK: RiddleItem[] = [
   {
     id: 'rb-09',
     question: 'Hold me over your head so raindrops bounce right off. What am I?',
-    hintText: 'Open me on gray rainy mornings!',
+    hintText: 'Open me on grey rainy mornings!',
     hintIllustration: 'umbrella',
     choices: [
       { label: 'Cake', illustration: 'cake' },
@@ -746,7 +746,7 @@ const RIDDLE_BANK: RiddleItem[] = [
   // Pack 6 (Basic 7)
   {
     id: 'rb-13',
-    question: 'I am gray and huge with big ears and a long swinging trunk. What am I?',
+    question: 'I am grey and huge with big ears and a long swinging trunk. What am I?',
     hintText: 'I spray cool water like a fountain!',
     hintIllustration: 'elephant',
     choices: [
@@ -1154,7 +1154,7 @@ const RIDDLE_BANK: RiddleItem[] = [
   // Pack 20 (Interm 11)
   {
     id: 'rb-61',
-    question: 'I cuddle eucalyptus branches in Australia with soft gray fur and big round ears. What am I?',
+    question: 'I cuddle eucalyptus branches in Australia with soft grey fur and big round ears. What am I?',
     hintText: 'I love peaceful naps high up in gum trees!',
     hintIllustration: 'koala',
     choices: [
@@ -1169,7 +1169,7 @@ const RIDDLE_BANK: RiddleItem[] = [
   {
     id: 'rb-62',
     question: 'I curl into a tiny prickly ball when startled and snuffle under garden leaves. What am I?',
-    hintText: 'My nose pokes gently out from cozy spines!',
+    hintText: 'My nose pokes gently out from cosy spines!',
     hintIllustration: 'hedgehog',
     choices: [
       { label: 'Squirrel', illustration: 'squirrel' },
@@ -1285,7 +1285,7 @@ const RIDDLE_BANK: RiddleItem[] = [
   {
     id: 'rb-70',
     question: 'My four wooden sails spin round and round whenever fresh breezes blow across tulip fields. What am I?',
-    hintText: 'Look at my spinning blades atop a cozy tower!',
+    hintText: 'Look at my spinning blades atop a cosy tower!',
     hintIllustration: 'windmill',
     choices: [
       { label: 'Castle', illustration: 'castle' },
@@ -1315,7 +1315,7 @@ const RIDDLE_BANK: RiddleItem[] = [
   },
   {
     id: 'rb-42',
-    question: 'I sleep inside cozy oak hollows by day and hoot wisely through the forest night. What am I?',
+    question: 'I sleep inside cosy oak hollows by day and hoot wisely through the forest night. What am I?',
     hintText: 'I can swivel my head almost all the way around!',
     hintIllustration: 'owl',
     choices: [
@@ -1360,7 +1360,7 @@ const RIDDLE_BANK: RiddleItem[] = [
   {
     id: 'rb-45',
     question: 'I have eight bendy suction-cup arms and glide softly around deep coral caves. What am I?',
-    hintText: 'I can change color to blend into sea rocks!',
+    hintText: 'I can change colour to blend into sea rocks!',
     hintIllustration: 'octopus',
     choices: [
       { label: 'Octopus', illustration: 'octopus' },
@@ -1808,7 +1808,7 @@ const RIDDLE_BANK: RiddleItem[] = [
   },
   {
     id: 'rb-86',
-    question: 'Zip open my fabric doorway and peg my poles in the meadow for a cozy starry sleepover. What am I?',
+    question: 'Zip open my fabric doorway and peg my poles in the meadow for a cosy starry sleepover. What am I?',
     hintText: 'Campers carry me folded inside a pack!',
     hintIllustration: 'tent',
     choices: [
@@ -1929,7 +1929,7 @@ const ODD_BANK: OddOneOutRound[] = [
   // Intermediate 10..24 (ob-21..ob-40 existing + ob-61..ob-70 new)
   { id: 'ob-21', prompt: 'Spot the fruit that is NOT orange or yellow!', items: [{ label: 'Banana', illustration: 'banana' }, { label: 'Orange', illustration: 'orange' }, { label: 'Pear', illustration: 'pear' }, { label: 'Grapes', illustration: 'grapes' }], oddIndex: 3, explanation: 'Purple grapes stand out from yellow/golden fruits!' },
   { id: 'ob-22', prompt: 'Spot what CANNOT fly up into the sky!', items: [{ label: 'Airplane', illustration: 'airplane' }, { label: 'Helicopter', illustration: 'helicopter' }, { label: 'Rocket', illustration: 'rocket' }, { label: 'Train', illustration: 'train' }], oddIndex: 3, explanation: 'Trains stay on iron tracks on the ground!' },
-  { id: 'ob-23', prompt: 'Spot the friend that has NO stripes or spots!', items: [{ label: 'Zebra', illustration: 'zebra' }, { label: 'Giraffe', illustration: 'giraffe' }, { label: 'Ladybug', illustration: 'ladybug' }, { label: 'Elephant', illustration: 'elephant' }], oddIndex: 3, explanation: 'Elephants have smooth gray skin without stripes or spots!' },
+  { id: 'ob-23', prompt: 'Spot the friend that has NO stripes or spots!', items: [{ label: 'Zebra', illustration: 'zebra' }, { label: 'Giraffe', illustration: 'giraffe' }, { label: 'Ladybug', illustration: 'ladybug' }, { label: 'Elephant', illustration: 'elephant' }], oddIndex: 3, explanation: 'Elephants have smooth grey skin without stripes or spots!' },
   { id: 'ob-24', prompt: 'Spot the creature that does NOT crawl on the ground!', items: [{ label: 'Snail', illustration: 'snail' }, { label: 'Ladybug', illustration: 'ladybug' }, { label: 'Frog', illustration: 'frog' }, { label: 'Dolphin', illustration: 'dolphin' }], oddIndex: 3, explanation: 'Dolphins swim underwater in ocean waves!' },
   { id: 'ob-25', prompt: 'Spot the item from a fairytale castle, NOT a fruit basket!', items: [{ label: 'Apple', illustration: 'apple' }, { label: 'Cherry', illustration: 'cherry' }, { label: 'Orange', illustration: 'orange' }, { label: 'Crown', illustration: 'crown' }], oddIndex: 3, explanation: 'A golden crown belongs to a king or queen, not a picnic basket!' },
   { id: 'ob-26', prompt: 'Spot the one that does NOT stay awake mainly at night!', items: [{ label: 'Owl', illustration: 'owl' }, { label: 'Moon', illustration: 'moon' }, { label: 'Star', illustration: 'star' }, { label: 'Sun', illustration: 'sun' }], oddIndex: 3, explanation: 'The sun rules bright daytime while moon, stars, and owls love night!' },
@@ -1983,7 +1983,7 @@ const ODD_BANK: OddOneOutRound[] = [
   // New Difficult Packs 35..44 (ob-71..ob-90)
   { id: 'ob-71', prompt: 'Spot the marine creature that is a warm-blooded MAMMAL!', items: [{ label: 'Whale', illustration: 'whale' }, { label: 'Crab', illustration: 'crab' }, { label: 'Seahorse', illustration: 'seahorse' }, { label: 'Clownfish', illustration: 'clownfish' }], oddIndex: 0, explanation: 'Whales are ocean mammals that nurse calves and breathe air!' },
   { id: 'ob-72', prompt: 'Spot the ocean animal that walks on TEN jointed legs with pincer claws!', items: [{ label: 'Crab', illustration: 'crab' }, { label: 'Whale', illustration: 'whale' }, { label: 'Dolphin', illustration: 'dolphin' }, { label: 'Seahorse', illustration: 'seahorse' }], oddIndex: 0, explanation: 'Crabs are crustaceans with hard shells and ten legs!' },
-  { id: 'ob-73', prompt: 'Spot the marsupial mammal that carries its baby joey in a pouch!', items: [{ label: 'Koala', illustration: 'koala' }, { label: 'Deer', illustration: 'deer' }, { label: 'Squirrel', illustration: 'squirrel' }, { label: 'Hedgehog', illustration: 'hedgehog' }], oddIndex: 0, explanation: 'Koalas are Australian marsupials raising tiny joeys inside a cozy pouch!' },
+  { id: 'ob-73', prompt: 'Spot the marsupial mammal that carries its baby joey in a pouch!', items: [{ label: 'Koala', illustration: 'koala' }, { label: 'Deer', illustration: 'deer' }, { label: 'Squirrel', illustration: 'squirrel' }, { label: 'Hedgehog', illustration: 'hedgehog' }], oddIndex: 0, explanation: 'Koalas are Australian marsupials raising tiny joeys inside a cosy pouch!' },
   { id: 'ob-74', prompt: 'Spot the feathered bird among woodland mammals!', items: [{ label: 'Flamingo', illustration: 'flamingo' }, { label: 'Koala', illustration: 'koala' }, { label: 'Hedgehog', illustration: 'hedgehog' }, { label: 'Squirrel', illustration: 'squirrel' }], oddIndex: 0, explanation: 'Flamingos have pink feathers and hatch from eggs — the others are mammals!' },
   { id: 'ob-75', prompt: 'Spot the only science tool that bends starlight through lenses!', items: [{ label: 'Telescope', illustration: 'telescope' }, { label: 'Violin', illustration: 'violin' }, { label: 'Trumpet', illustration: 'trumpet' }, { label: 'Drum', illustration: 'drum' }], oddIndex: 0, explanation: 'A telescope magnifies faraway planets and moons with optical lenses!' },
   { id: 'ob-76', prompt: 'Spot the instrument played by BLOWING air rather than touching strings!', items: [{ label: 'Trumpet', illustration: 'trumpet' }, { label: 'Violin', illustration: 'violin' }, { label: 'Guitar', illustration: 'guitar' }, { label: 'Harp/Key', illustration: 'key' }], oddIndex: 0, explanation: 'Trumpets create brassy notes when players buzz air through a mouthpiece!' },
@@ -2220,7 +2220,7 @@ export const STORY_DECKS: StoryDeck[] = [
   },
   {
     title: 'Meadow Picnic Basket',
-    opener: 'Leo spread out a cozy red checkered blanket on the clover meadow.',
+    opener: 'Leo spread out a cosy red checked blanket on the clover meadow.',
     ending: 'What a delicious afternoon picnic with friends!',
     cards: [
       { id: 'st1-1', title: 'Apple', illustration: 'apple', sentence: 'Crisp red apples rolled gently out of the basket.' },
@@ -2236,11 +2236,11 @@ export const STORY_DECKS: StoryDeck[] = [
     opener: 'Gentle raindrops tapped along the cobblestones as bright umbrellas opened.',
     ending: 'Soon the clouds parted and a bright rainbow stretched across town!',
     cards: [
-      { id: 'st2-1', title: 'Umbrella', illustration: 'umbrella', sentence: 'A shiny umbrella kept everyone cozy and dry.' },
+      { id: 'st2-1', title: 'Umbrella', illustration: 'umbrella', sentence: 'A shiny umbrella kept everyone cosy and dry.' },
       { id: 'st2-2', title: 'Frog', illustration: 'frog', sentence: 'A little green frog cheered beside a sparkling puddle.' },
       { id: 'st2-3', title: 'Duck', illustration: 'duck', sentence: 'Yellow ducks paddled happily along the rain stream.' },
       { id: 'st2-4', title: 'Bus', illustration: 'bus', sentence: 'A bright bus splashed gently past the streetlamps.' },
-      { id: 'st2-5', title: 'Rainbow', illustration: 'rainbow', sentence: 'A seven-color rainbow arched over the rooftops.' },
+      { id: 'st2-5', title: 'Rainbow', illustration: 'rainbow', sentence: 'A seven-colour rainbow arched over the rooftops.' },
       { id: 'st2-6', title: 'Sun', illustration: 'sun', sentence: 'Warm sunlight peeked out to dry the puddles.' },
     ],
   },
@@ -2273,7 +2273,7 @@ export const STORY_DECKS: StoryDeck[] = [
   {
     title: 'Autumn Acorn Squirrel',
     opener: 'Golden maple leaves drifted down as autumn arrived in the oak woods.',
-    ending: 'The cozy tree hollow was stocked full for snowy days ahead!',
+    ending: 'The cosy tree hollow was stocked full for snowy days ahead!',
     cards: [
       { id: 'st5-1', title: 'Tree', illustration: 'tree', sentence: 'Tall orange oak trees rustled in the crisp breeze.' },
       { id: 'st5-2', title: 'Mushroom', illustration: 'mushroom', sentence: 'Spotted forest mushrooms sprouted beside mossy roots.' },
@@ -2314,7 +2314,7 @@ export const STORY_DECKS: StoryDeck[] = [
     opener: 'Beneath a giant polka-dot mushroom umbrella, a tiny hedgehog opened his storybook.',
     ending: 'Every forest friend listened happily until the moon rose bright!',
     cards: [
-      { id: 'st8-1', title: 'Mushroom', illustration: 'mushroom', sentence: 'The red dotted mushroom made a cozy reading roof.' },
+      { id: 'st8-1', title: 'Mushroom', illustration: 'mushroom', sentence: 'The red dotted mushroom made a cosy reading roof.' },
       { id: 'st8-2', title: 'Book', illustration: 'book', sentence: 'Hedgehog turned colourful pages full of forest tales.' },
       { id: 'st8-3', title: 'Snail', illustration: 'snail', sentence: 'A gentle snail crept up to hear the adventure.' },
       { id: 'st8-4', title: 'Rabbit', illustration: 'rabbit', sentence: 'Long-eared bunny sat neatly on mossy clover.' },
@@ -2324,7 +2324,7 @@ export const STORY_DECKS: StoryDeck[] = [
   },
   {
     title: 'Eucalyptus Koala Nap',
-    opener: 'High up in the leafy eucalyptus canopy, a cuddly gray koala blinked into the sunlight.',
+    opener: 'High up in the leafy eucalyptus canopy, a cuddly grey koala blinked into the sunlight.',
     ending: 'Rocked gently by the breeze, koala drifted into sweet treehouse dreams!',
     cards: [
       { id: 'st9-1', title: 'Tree', illustration: 'tree', sentence: 'Tall silver-green leaves swayed in the warm breeze.' },
@@ -2353,7 +2353,7 @@ export const STORY_DECKS: StoryDeck[] = [
   {
     title: 'Snowman Village Morning',
     opener: 'Fresh fluffy snow blanketed the rooftops as kids built a smiling snowman in the square.',
-    ending: 'Inside the cozy cottage, warm cocoa greeted everyone after sledding!',
+    ending: 'Inside the cosy cottage, warm cocoa greeted everyone after sledding!',
     cards: [
       { id: 'st11-1', title: 'Snowman', illustration: 'snowman', sentence: 'The snowman beamed proudly in his bright red scarf.' },
       { id: 'st11-2', title: 'Carrot', illustration: 'carrot', sentence: 'A crunchy orange carrot became his cheerful nose.' },
@@ -2434,7 +2434,7 @@ export const STORY_DECKS: StoryDeck[] = [
     ending: 'Snuggled under wool blankets, everyone drifted calmly to sleep.',
     cards: [
       { id: 'st17-1', title: 'Tree', illustration: 'tree', sentence: 'Tall snow-laden pines sheltered the little wooden cabin.' },
-      { id: 'st17-2', title: 'Bear', illustration: 'bear', sentence: 'A cozy plush bear sat tucked beside the fireplace.' },
+      { id: 'st17-2', title: 'Bear', illustration: 'bear', sentence: 'A cosy plush bear sat tucked beside the fireplace.' },
       { id: 'st17-3', title: 'Book', illustration: 'book', sentence: 'Grandpa read aloud from an illustrated winter tale.' },
       { id: 'st17-4', title: 'Snowman', illustration: 'snowman', sentence: 'A smiling snowman stood guard beside the porch steps.' },
       { id: 'st17-5', title: 'Moon', illustration: 'moon', sentence: 'Crisp moonlight turned the snowy peaks silver.' },
@@ -2460,7 +2460,7 @@ export const STORY_DECKS: StoryDeck[] = [
     ending: 'Mission accomplished — time to blast safely back to Earth!',
     cards: [
       { id: 'st19-1', title: 'Rocket', illustration: 'rocket', sentence: 'The silver rocket rested upright beside the crater.' },
-      { id: 'st19-2', title: 'Moon', illustration: 'moon', sentence: 'Soft gray moon dust sparkled like silver powder.' },
+      { id: 'st19-2', title: 'Moon', illustration: 'moon', sentence: 'Soft grey moon dust sparkled like silver powder.' },
       { id: 'st19-3', title: 'Star', illustration: 'star', sentence: 'A bright star flag stood proud against starry space.' },
       { id: 'st19-4', title: 'Sun', illustration: 'sun', sentence: 'Distant sunlight lit one side of the lunar hills.' },
       { id: 'st19-5', title: 'Balloon', illustration: 'balloon', sentence: 'Science weather balloons drifted below Earth’s clouds.' },
@@ -2496,7 +2496,7 @@ export const STORY_DECKS: StoryDeck[] = [
   },
   {
     title: 'Koala Park Picnic',
-    opener: 'Under wide park trees, cozy friends unrolled a sunny plaid blanket for lunch.',
+    opener: 'Under wide park trees, cosy friends unrolled a sunny plaid blanket for lunch.',
     ending: 'With full tummies and smiles, everyone cheered a happy picnic day!',
     cards: [
       { id: 'st32-1', title: 'Koala', illustration: 'koala', sentence: 'Cuddly koala waved hello beside the wicker basket.' },
@@ -2523,7 +2523,7 @@ export const STORY_DECKS: StoryDeck[] = [
   {
     title: 'Autumn Pumpkin Cart',
     opener: 'Crisp October air rustled maple leaves as friends loaded pumpkins onto the garden cart.',
-    ending: 'Warm cinnamon pies awaited back inside the cozy kitchen!',
+    ending: 'Warm cinnamon pies awaited back inside the cosy kitchen!',
     cards: [
       { id: 'st34-1', title: 'Pumpkin', illustration: 'pumpkin', sentence: 'Biggest orange pumpkins filled the wooden wagon.' },
       { id: 'st34-2', title: 'Hedgehog', illustration: 'hedgehog', sentence: 'A friendly hedgehog peeked from golden oak leaves.' },
@@ -2563,7 +2563,7 @@ export const STORY_DECKS: StoryDeck[] = [
   },
   {
     title: 'Milky Way Campfire',
-    opener: 'As twilight deepened into starry purple, the campfire crackled brightly beside our cozy tent.',
+    opener: 'As twilight deepened into starry purple, the campfire crackled brightly beside our cosy tent.',
     ending: 'Wrapped in sleeping bags, we drifted off beneath shooting stars!',
     cards: [
       { id: 'st22-1', title: 'Star', illustration: 'star', sentence: 'Millions of twinkling stars stretched across the Milky Way.' },
@@ -2644,7 +2644,7 @@ export const STORY_DECKS: StoryDeck[] = [
     opener: 'High inside a giant oak canopy, warm string lanterns lit our wooden treehouse clubhouse.',
     ending: 'Up in the quiet branches, our secret club promised new adventures tomorrow!',
     cards: [
-      { id: 'st28-1', title: 'Tree', illustration: 'tree', sentence: 'Sturdy oak branches held the cozy rope ladder.' },
+      { id: 'st28-1', title: 'Tree', illustration: 'tree', sentence: 'Sturdy oak branches held the cosy rope ladder.' },
       { id: 'st28-2', title: 'Book', illustration: 'book', sentence: 'Secret adventure journals sat piled on wooden cushions.' },
       { id: 'st28-3', title: 'Owl', illustration: 'owl', sentence: 'Our friendly owl neighbour hooted good evening.' },
       { id: 'st28-4', title: 'Cherry', illustration: 'cherry', sentence: 'Sweet cherries and fruits filled the snack tin.' },
@@ -2681,7 +2681,7 @@ export const STORY_DECKS: StoryDeck[] = [
   },
   {
     title: 'Rainy Corner Bookshop',
-    opener: 'Raindrops shimmered down shop panes while cozy lamps warmed a wooden corner bookshop.',
+    opener: 'Raindrops shimmered down shop panes while cosy lamps warmed a wooden corner bookshop.',
     ending: 'With fresh stories tucked inside packs, readers stepped happily onto sunny sidewalks!',
     cards: [
       { id: 'st36-1', title: 'Book', illustration: 'book', sentence: 'Shelves of picture tales reached high to the rafters.' },
@@ -2802,7 +2802,7 @@ export function getStoryDeckForPack(variantSeed: number): StoryDeck {
   return STORY_DECKS[variantSeed % STORY_DECKS.length];
 }
 
-// 8. Recognize & Name — 45 completely distinct themed 4-item vocabulary boards
+// 8. Recognise & Name — 45 completely distinct themed 4-item vocabulary boards
 export interface RecognizeItem {
   id: string;
   name: string;

@@ -52,7 +52,7 @@ export const CelebrationSprinkles: React.FC = () => (
         style={
           {
             left: s.left,
-            backgroundColor: s.color,
+            backgroundColor: s.colour,
             animationDelay: s.delay,
             '--sprinkle-rotate': s.rotate,
           } as React.CSSProperties

@@ -79,12 +79,17 @@ export const soundFX = {
 export function speakText(text: string, enabled: boolean) {
   if (!enabled || typeof window === 'undefined' || !('speechSynthesis' in window)) return;
   try {
+    const wasSpeaking = window.speechSynthesis.speaking || window.speechSynthesis.pending;
     window.speechSynthesis.cancel();
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.rate = 0.92;
     utterance.pitch = 1.08;
-    utterance.lang = 'en-US';
-    window.speechSynthesis.speak(utterance);
+    utterance.lang = 'en-GB';
+    const voice = window.speechSynthesis.getVoices().find((v) => v.lang.toLowerCase().startsWith('en-gb'));
+    if (voice) utterance.voice = voice;
+    // Chrome drops an utterance spoken immediately after cancel(); defer briefly.
+    if (wasSpeaking) window.setTimeout(() => window.speechSynthesis.speak(utterance), 80);
+    else window.speechSynthesis.speak(utterance);
   } catch {
     // Speech synthesis unavailable
   }
@@ -98,4 +103,11 @@ export function stopSpeaking() {
       // Ignore
     }
   }
+}
+
+const LETTER_SOUNDS: Record<string, string> = { A:'ah', B:'buh', C:'kuh', D:'duh', E:'eh', F:'fff', G:'guh', H:'huh', I:'ih', J:'juh', K:'kuh', L:'lll', M:'mmm', N:'nnn', O:'oh', P:'puh', Q:'kwuh', R:'rrr', S:'sss', T:'tuh', U:'uh', V:'vvv', W:'wuh', X:'ks', Y:'yuh', Z:'zzz' };
+export function speakLetterSound(letter: string) {
+  const key = letter.trim().toUpperCase();
+  const sound = LETTER_SOUNDS[key];
+  speakText(sound ? `${key}. ${key} says ${sound}.` : letter, true);
 }

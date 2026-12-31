@@ -57,7 +57,7 @@ const CluePicture: React.FC<{ clue: CrosswordClue; size?: 'sm' | 'lg' }> = ({
     );
   }
 
-  if (clue.pictureType === 'color') {
+  if (clue.pictureType === 'colour') {
     return (
       <div
         className={`${boxClass} bg-white border border-slate-200 shadow-xs shrink-0 flex items-center justify-center p-2`}

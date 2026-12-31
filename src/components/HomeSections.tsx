@@ -22,7 +22,7 @@ import {
 } from '../types/puzzle';
 import { PWAInstallButton } from './PWAInstallButton'; import { ShapesBanner3D } from './PremiumShapes3D';
 
-const PuzzlePieceSvg: React.FC<{ color: string; className?: string }> = ({ color, className = '' }) => (
+const PuzzlePieceSvg: React.FC<{ color: string; className?: string }> = ({ colour, className = '' }) => (
   <svg
     viewBox="0 0 64 64"
     fill="none"
@@ -32,7 +32,7 @@ const PuzzlePieceSvg: React.FC<{ color: string; className?: string }> = ({ color
   >
     <path
       d="M14 16C14 13.79 15.79 12 18 12H26C26 8.69 28.69 6 32 6C35.31 6 38 8.69 38 12H46C48.21 12 50 13.79 50 16V25C53.31 25 56 27.69 56 31C56 34.31 53.31 37 50 37V46C50 48.21 48.21 50 46 50H37C37 46.69 34.31 44 31 44C27.69 44 25 46.69 25 50H18C15.79 50 14 48.21 14 46V37C10.69 37 8 34.31 8 31C8 27.69 10.69 25 14 25V16Z"
-      fill={color}
+      fill={colour}
       stroke="#0F172A"
       strokeOpacity="0.16"
       strokeWidth="2.5"

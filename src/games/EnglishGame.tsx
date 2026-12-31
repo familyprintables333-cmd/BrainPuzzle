@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { CheckCircle2, XCircle } from 'lucide-react';
 import { DifficultyLevel } from '../types/puzzle';
-import { soundFX, stopSpeaking } from '../utils/sound';
+import { soundFX, stopSpeaking, speakLetterSound } from '../utils/sound';
 
 interface EnglishGameProps {
   puzzleId: string;
@@ -166,7 +166,7 @@ export const EnglishGame: React.FC<EnglishGameProps> = ({
                   : 'bg-slate-50 border-slate-200 hover:bg-sky-50 hover:border-sky-300 text-slate-800'
               }`}
             >
-              <span className="flex-1 text-center">{opt}</span>
+              <span className="flex-1 text-center">{opt}</span>{/^[A-Za-z]$/.test(opt.trim()) && (<span role="button" aria-label={`Hear the letter ${opt} sound`} title="Hear the letter sound" onClick={(e) => { e.stopPropagation(); speakLetterSound(opt); }} className="shrink-0 rounded-full bg-white/80 px-2 py-1 text-base shadow">🔊</span>)}
               {showSuccess && <CheckCircle2 className="w-5 h-5 shrink-0" />}
               {showError && <XCircle className="w-5 h-5 shrink-0" />}
             </button>

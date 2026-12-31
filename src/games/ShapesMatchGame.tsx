@@ -93,7 +93,7 @@ export const ShapesMatchGame: React.FC<Props> = ({puzzleId,variantSeed,level,sou
       {options.map(shape=>{const used=matched.includes(shape.id);return (
         <button key={shape.id} type="button" disabled={used} onClick={()=>{soundFX.tap(soundEnabled);setSelected(shape.id);setMessage(`You picked the ${shape.name}. Now tap its outline above.`);}} aria-label={`Shape ${shape.name}`}
           className={`aspect-square rounded-3xl border-2 p-3 bg-gradient-to-b from-white to-violet-50 shadow-[inset_0_2px_0_rgba(255,255,255,0.95),0_12px_22px_rgba(124,58,237,0.16)] flex flex-col items-center justify-center transition ${used?'opacity-25 border-slate-200':selected===shape.id?'border-yellow-400 ring-4 ring-yellow-200 scale-105':'border-sky-100'}`}>
-          <div className="w-full flex-1 min-h-0"><ShapeSvg id={shape.id} fill={shape.color}/></div>
+          <div className="w-full flex-1 min-h-0"><ShapeSvg id={shape.id} fill={shape.colour}/></div>
           {level==='basic'&&<span className="text-xs font-bold text-slate-600">{shape.name}</span>}
         </button>);})}
     </div>

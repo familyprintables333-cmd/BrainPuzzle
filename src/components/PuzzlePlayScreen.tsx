@@ -471,7 +471,7 @@ export const PuzzlePlayScreen: React.FC<PuzzlePlayScreenProps> = ({
         ) : blockedOffline ? (
           <OfflineNoticeCard
             title={`${levelDisplayTitle} Level Needs Internet`}
-            description="Intermediate and Difficult puzzles need an internet connection. Basic puzzles, Crossword Fun, Picture Story Builder, and Recognize & Name work offline anytime!"
+            description="Intermediate and Difficult puzzles need an internet connection. Basic puzzles, Crossword Fun, Picture Story Builder, and Recognise & Name work offline anytime!"
             onSwitchToBasic={() => handleSwitchLevel('basic')}
             basicButtonLabel="Play Basic Offline"
           />
